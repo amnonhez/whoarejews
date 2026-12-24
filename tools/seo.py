@@ -5,11 +5,11 @@ from playwright.sync_api import sync_playwright as PW
 SRC=Path(sys.argv[1]);OUT=Path(sys.argv[2]);D='https://whoarejews.com';DAY=datetime.date.today().isoformat()
 LANGS=['en','he','ar','es','zh'];LN=dict(en='EN',he='עברית',ar='العربية',es='Español',zh='中文');LOC=dict(en='en_US',he='he_IL',ar='ar_AR',es='es_ES',zh='zh_CN')
 HOME=dict(
- en=('Who are the Jews? Judaism explained, with sources','What Judaism is, who Jews are, how a person joins, and what the evidence says about common myths. Every claim has a source you can check.'),
- he=('מי הם היהודים ומהי יהדות? הסבר עם מקורות','מהי יהדות, מי הם היהודים, איך מצטרפים, ומה אומרות הראיות על מיתוסים נפוצים. לכל טענה יש מקור שאפשר לבדוק.'),
- ar=('من هم اليهود وما هي اليهودية؟ شرح موثّق بالمصادر','ما هي اليهودية، ومن هم اليهود، وكيف ينضم المرء إليهم، وماذا تقول الأدلة عن الخرافات الشائعة. لكل معلومة مصدر يمكنك التحقق منه.'),
- es=('¿Quiénes son los judíos? El judaísmo, con fuentes','Qué es el judaísmo, quiénes son los judíos, cómo se entra y qué dicen las pruebas sobre los mitos más comunes. Cada dato tiene una fuente que puedes comprobar.'),
- zh=('犹太人是谁？什么是犹太教？有据可查的介绍','犹太教是什么，犹太人是谁，怎样成为犹太人，常见的说法是否有证据。每一项内容都附有可以查证的来源。'))
+ en=('Who are the Jews? Judaism explained, with sources','What Judaism is, who Jews are, how a person joins, and what the evidence says about common myths. With numbered sources you can check.'),
+ he=('מי הם היהודים ומהי יהדות? הסבר עם מקורות','מהי יהדות, מי הם היהודים, איך מצטרפים, ומה אומרות הראיות על מיתוסים נפוצים. עם מקורות ממוספרים שאפשר לבדוק.'),
+ ar=('من هم اليهود وما هي اليهودية؟ شرح موثّق بالمصادر','ما هي اليهودية، ومن هم اليهود، وكيف ينضم المرء إليهم، وماذا تقول الأدلة عن الخرافات الشائعة. مع مصادر مرقّمة يمكنك التحقق منها.'),
+ es=('¿Quiénes son los judíos? El judaísmo, con fuentes','Qué es el judaísmo, quiénes son los judíos, cómo se entra y qué dicen las pruebas sobre los mitos más comunes. Con fuentes numeradas que puedes comprobar.'),
+ zh=('犹太人是谁？什么是犹太教？有据可查的介绍','犹太教是什么，犹太人是谁，怎样成为犹太人，常见的说法是否有证据。附有可以查证的编号来源。'))
 MORE=dict(en='Topics, one page each',he='נושאים, כל אחד בדף משלו',ar='موضوعات، لكل منها صفحة',es='Temas, cada uno en su página',zh='分主题阅读')
 FULL=dict(en='The full site',he='האתר המלא',ar='الموقع الكامل',es='El sitio completo',zh='完整网站')
 SRCH=dict(en='Sources',he='מקורות',ar='المصادر',es='Fuentes',zh='资料来源')
