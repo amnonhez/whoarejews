@@ -1,6 +1,6 @@
 /* Updated automatically every few days. Plain text only, no HTML. Dates are YYYY-MM-DD. Newest item first. */
 T.news={
-"updated":"2026-12-24",
+"updated":"2026-12-25",
 "facts":[
 {"asOf":"2026-01-01","url":"https://israel365news.com/421244/as-israels-population-nears-10-3-million-the-ingathering-of-the-exiles-advances-toward-a-messianic-threshold/","src":"CBS via Israel365 News",
 "he":["15.9 מיליון","יהודים בעולם"],"en":["15.9 million","Jews in the world"],"ar":["15.9 مليون","يهودي في العالم"],"es":["15,9 millones","judíos en el mundo"],"zh":["1590万","全世界的犹太人"]},
@@ -10,12 +10,24 @@ T.news={
 "he":["10.3 מיליון","תושבים בישראל, כחמישית מהם ערבים"],"en":["10.3 million","people live in Israel, about a fifth of them Arab"],"ar":["10.3 مليون","نسمة في إسرائيل، نحو خُمسهم عرب"],"es":["10,3 millones","de habitantes en Israel, cerca de una quinta parte árabes"],"zh":["1030万","以色列人口，其中约五分之一是阿拉伯人"]}
 ],
 "items":[
+{"date":"2026-12-23","url":"https://hayadan.com/cell-identity-aging-technion-gut","src":"Hayadan",
+"he":["מחקר בטכניון: למה תאים שוכחים את זהותם בגיל מבוגר","החוקרים מצאו במעי של זבובי פירות מנגנון ששומר על זהות התאים ונחלש עם הגיל. כשדיכאו חלבון אחד, הזבובים חיו כ-23% יותר. המחקר נעשה בזבובים בלבד ולא נבדק בבני אדם."],
+"en":["Technion study: why cells forget their identity with age","In the gut of fruit flies, researchers found a mechanism that protects cell identity and weakens with age. When they suppressed one protein, the flies survived about 23% longer. The work was done only in flies and has not been tested in humans."],
+"ar":["دراسة في التخنيون: لماذا تنسى الخلايا هويتها مع التقدم في العمر","وجد الباحثون في أمعاء ذباب الفاكهة آلية تحمي هوية الخلايا وتضعف مع العمر. وعند تثبيط بروتين واحد عاش الذباب مدة أطول بنحو 23%. أُجري البحث على الذباب فقط ولم يُختبر على البشر."],
+"es":["Estudio del Technion: por qué las células olvidan su identidad con la edad","En el intestino de moscas de la fruta, los investigadores hallaron un mecanismo que protege la identidad celular y se debilita con la edad. Al inhibir una proteína, las moscas vivieron cerca de un 23 % más. El trabajo se hizo solo en moscas y no se ha probado en humanos."],
+"zh":["以色列理工学院研究：细胞为何随年龄忘记自己的身份","研究者在果蝇肠道中发现了一种保护细胞身份的机制，它会随年龄减弱。抑制一种蛋白质后，果蝇的存活时间延长了约23%。研究仅在果蝇中进行，尚未在人体中验证。"]},
 {"date":"2026-12-23","url":"https://archaeology.org/news/2026/12/23/750-year-old-persian-lime-identified-in-israel/","src":"Archaeology Magazine",
 "he":["לימון פרסי בן 750 שנה זוהה במדבר יהודה","חוקרים מאוניברסיטת בר-אילן זיהו פרי הדר שנמצא במערה ב-1953. הוא מהמאה ה-13, ומלמד על קשרי מסחר עם המזרח הרחוק בימי הביניים."],
 "en":["A 750-year-old Persian lime from the Judean Desert","Bar-Ilan University researchers identified a citrus fruit found in a cave in 1953. It dates to the 13th century and points to medieval trade links with the Far East."],
 "ar":["ليمونة فارسية عمرها 750 عامًا من صحراء يهودا","تعرّف باحثون من جامعة بار إيلان على ثمرة حمضيات عُثر عليها في كهف عام 1953. تعود إلى القرن الثالث عشر وتدل على صلات تجارية مع الشرق الأقصى في العصور الوسطى."],
 "es":["Una lima persa de 750 años en el desierto de Judea","Investigadores de la Universidad Bar-Ilán identificaron un cítrico hallado en una cueva en 1953. Es del siglo XIII y apunta a vínculos comerciales medievales con el Lejano Oriente."],
 "zh":["犹大沙漠中750年前的波斯青柠","巴伊兰大学的研究者鉴定了1953年在山洞中发现的一枚柑橘类果实。它属于13世纪，反映了中世纪与远东的贸易往来。"]},
+{"date":"2026-12-19","url":"https://hayadan.com/tel-nami-submerged-bronze-age-neve-yam","src":"Hayadan",
+"he":["שרידי יישוב מתקופת הברונזה מופו מתחת לים ליד תל נמי","צוללים מאוניברסיטת חיפה תיעדו במפרץ נווה ים יסודות של מבנים, 3 קברי אבן ו-10 עוגני אבן. לפי החוקרים, מפלס הים גבוה היום בלפחות 2 מטרים מאשר בסוף תקופת הברונזה."],
+"en":["Bronze Age settlement remains mapped under the sea near Tel Nami","In Neve Yam Bay, University of Haifa divers documented building foundations, 3 stone graves and 10 stone anchors. The researchers estimate that the sea is at least 2 metres higher today than at the end of the Bronze Age."],
+"ar":["رسم خريطة لبقايا بلدة من العصر البرونزي تحت البحر قرب تل نامي","وثّق غواصون من جامعة حيفا في خليج نافيه يام أساسات مبانٍ و3 قبور حجرية و10 مراسٍ حجرية. ويقدّر الباحثون أن مستوى البحر اليوم أعلى بما لا يقل عن 2 متر مما كان عليه في نهاية العصر البرونزي."],
+"es":["Cartografían bajo el mar restos de un asentamiento de la Edad del Bronce junto a Tel Nami","En la bahía de Neve Yam, buzos de la Universidad de Haifa documentaron cimientos de edificios, 3 tumbas de piedra y 10 anclas de piedra. Los investigadores calculan que el mar está hoy al menos 2 metros más alto que al final de la Edad del Bronce."],
+"zh":["特拉纳米附近海底的青铜时代聚落遗迹完成测绘","海法大学的潜水员在内韦亚姆湾记录了建筑地基、3座石墓和10个石锚。研究者估计，如今的海平面比青铜时代末期至少高2米。"]},
 {"date":"2026-12-17","url":"https://www.friendsofiaa.org/news-in-antiquities/2026/12/17/a-2800-year-old-royal-waterworks-has-been-uncovered-attesting-to-knowledge-ability-and-advanced-urban-planning-in-jerusalem-during-the-reign-of-the-kings-of-judah","src":"Friends of the Israel Antiquities Authority",
 "he":["מפעל מים בן 2,800 שנה נחשף בירושלים","בעיר דוד תועדו 156 מטרים של תעלה מימי מלכי יהודה. היא אספה מי גשמים והובילה אותם למאגר. חפרו רשות העתיקות ואוניברסיטת תל אביב."],
 "en":["A 2,800-year-old waterworks uncovered in Jerusalem","In the City of David, 156 metres of a channel from the time of the kings of Judah have been documented. It gathered rainwater and carried it to a reservoir. The dig is by the Israel Antiquities Authority and Tel Aviv University."],
@@ -28,22 +40,10 @@ T.news={
 "ar":["بمناسبة الحانوكا: عملة لأنطيوخوس في نيس تسيونا","عثر متطوع مخضرم على عملة برونزية عليها رأس فيل، سكّها الملك المذكور في قصة الحانوكا. تعود إلى نحو 175 حتى 172 قبل الميلاد، قبل سنوات قليلة من ثورة الحشمونيين."],
 "es":["Por Janucá: hallan en Ness Ziona una moneda de Antíoco","Un voluntario veterano encontró una moneda de bronce con una cabeza de elefante, acuñada por el rey de la historia de Janucá. Es de hacia 175 a 172 a. e. c., pocos años antes de la revuelta asmonea."],
 "zh":["光明节之际：内斯齐奥纳发现安条克的钱币","一位资深志愿者发现了一枚带有象头图案的青铜币，由光明节故事中的国王铸造，年代约为公元前175至前172年，在哈斯蒙尼起义前几年。"]},
-{"date":"2026-12-04","url":"https://www.bgu.ac.il/en/news-and-articles/low-cost-blood-probe-targets-rheumatic-heart-disease","src":"Ben-Gurion University",
-"he":["אב-טיפוס לבדיקת דם זולה למחלת לב נפוצה בעולם המתפתח","אוניברסיטת בן-גוריון פיתחה עם הרווארד בדיקה למחלת לב ראומטית, שממנה סובלים כ-55 מיליון בני אדם. היא לא דורשת קירור. עדיין מדובר במחקר, לא במוצר."],
-"en":["A prototype low-cost blood test for a heart disease of poorer countries","Ben-Gurion University, working with Harvard, developed a test for rheumatic heart disease, which affects about 55 million people. It needs no refrigeration. It is still research, not a product."],
-"ar":["نموذج أولي لفحص دم رخيص لمرض قلب شائع في البلدان الفقيرة","طوّرت جامعة بن غوريون مع هارفارد فحصًا لمرض القلب الروماتيزمي الذي يصيب نحو 55 مليون إنسان. لا يحتاج إلى تبريد. وهو ما زال بحثًا لا منتجًا."],
-"es":["Prototipo de análisis de sangre barato para una cardiopatía de países pobres","La Universidad Ben-Gurión, con Harvard, desarrolló una prueba para la cardiopatía reumática, que afecta a unos 55 millones de personas. No necesita refrigeración. Aún es investigación, no un producto."],
-"zh":["针对贫困地区常见心脏病的低成本验血原型","本-古里安大学与哈佛合作，研发了风湿性心脏病的检测方法。全球约有5500万人患此病。它无需冷藏，目前仍是研究，不是产品。"]},
 {"date":"2026-12-04","url":"https://www.onmanorama.com/travel/kerala/2026/12/04/kochi-jew-history-kerala-tourism.html","src":"Onmanorama",
 "he":["מוזיאון יהודי חדש בקוצ׳י שבהודו","המוזיאון שליד בית הכנסת הפרדסי מספר על קהילה בת מאות שנים. הטקס הרשמי נקבע ל-8 בדצמבר, בחנוכה, עם שירים במליאלאם ששרו יהודי המקום."],
 "en":["A new Jewish museum in Kochi, India","The museum beside the Paradesi Synagogue tells the story of a centuries-old community. Its official ceremony was set for 8 December, during Hanukkah, with the Malayalam songs that local Jews used to sing."],
 "ar":["متحف يهودي جديد في كوتشي بالهند","يروي المتحف المجاور لكنيس باراديسي قصة جالية عمرها قرون. وتحدد الاحتفال الرسمي في 8 ديسمبر، خلال الحانوكا، مع أغانٍ بالمالايالامية كان يهود المكان يغنونها."],
 "es":["Un nuevo museo judío en Kochi, India","El museo junto a la sinagoga Paradesi cuenta la historia de una comunidad de siglos. La ceremonia oficial se fijó para el 8 de diciembre, en Janucá, con las canciones en malayalam que cantaban los judíos del lugar."],
-"zh":["印度科钦的新犹太博物馆","博物馆紧邻帕拉德锡犹太会堂，讲述一个数百年历史的社区。正式典礼定于12月8日光明节期间举行，并演唱当地犹太人昔日所唱的马拉雅拉姆语歌曲。"]},
-{"date":"2026-11-18","url":"https://www.jewishnews.co.uk/dangoor-heritage-centre-opens-at-bevis-marks-britains-oldest-synagogue/","src":"Jewish News",
-"he":["מרכז מורשת נפתח בבית הכנסת העתיק בבריטניה","בביוויס מרקס בלונדון, שנפתח ב-1701, מוצגים עכשיו יותר מ-300 פריטים של הקהילה הספרדית. השיקום עלה 9 מיליון ליש״ט."],
-"en":["A heritage centre opens at Britain's oldest synagogue","Bevis Marks in London, opened in 1701, now shows more than 300 objects of the Sephardi community, after a £9 million restoration."],
-"ar":["افتتاح مركز تراث في أقدم كنيس في بريطانيا","يعرض كنيس بيفيس ماركس في لندن، الذي افتُتح عام 1701، أكثر من 300 قطعة من تراث الجالية السفاردية بعد ترميم كلّف 9 ملايين جنيه إسترليني."],
-"es":["Abre un centro de patrimonio en la sinagoga más antigua de Gran Bretaña","Bevis Marks, en Londres, abierta en 1701, muestra ahora más de 300 objetos de la comunidad sefardí, tras una restauración de 9 millones de libras."],
-"zh":["英国最古老的犹太会堂开设遗产中心","伦敦的贝维斯·马克斯会堂于1701年启用，经900万英镑修缮后，现展出塞法迪社区的300多件物品。"]}
+"zh":["印度科钦的新犹太博物馆","博物馆紧邻帕拉德锡犹太会堂，讲述一个数百年历史的社区。正式典礼定于12月8日光明节期间举行，并演唱当地犹太人昔日所唱的马拉雅拉姆语歌曲。"]}
 ]};
