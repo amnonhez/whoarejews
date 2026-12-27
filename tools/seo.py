@@ -28,6 +28,7 @@ TOP={
 'talmud-and-kabbalah':(['talmud'],dict(en='What are the Talmud and Kabbalah?',he='מהם התלמוד והקבלה?',ar='ما هو التلمود وما هي القبالاه؟',es='¿Qué son el Talmud y la Cábala?',zh='什么是《塔木德》和卡巴拉？')),
 'judaism-christianity-islam':(['faiths'],dict(en='Judaism, Christianity and Islam: the shared root',he='יהדות, נצרות ואסלאם: השורש המשותף',ar='اليهودية والمسيحية والإسلام: الجذر المشترك',es='Judaísmo, cristianismo e islam: la raíz común',zh='犹太教、基督教与伊斯兰教的共同根源')),
 'judaism-and-racism':(['racism'],dict(en='What does Judaism say about racism?',he='מה היהדות אומרת על גזענות?',ar='ماذا تقول اليهودية عن العنصرية؟',es='¿Qué dice el judaísmo sobre el racismo?',zh='犹太教如何看待种族主义？')),
+'about':(['about'],dict(en='About this site and who is behind it',he='על האתר ומי עומד מאחוריו',ar='عن الموقع ومن يقف وراءه',es='Sobre este sitio y quién está detrás',zh='关于本站及其负责人')),
 'questions-about-judaism':(['faq'],dict(en='Questions about Judaism: Jesus, kosher, the messiah',he='שאלות על יהדות: ישו, כשרות, משיח ועוד',ar='أسئلة عن اليهودية: يسوع والكاشير والمسيح المنتظر',es='Preguntas sobre el judaísmo: Jesús, kósher, el mesías',zh='关于犹太教的问题：耶稣、洁食、弥赛亚')),
 }
 DESC={'jewish-holidays':dict(en='Rosh Hashanah, Yom Kippur, Sukkot, Hanukkah, Purim, Passover and more, and the moments that mark a Jewish life, each in a few plain lines.',he='ראש השנה, יום כיפור, סוכות, חנוכה, פורים, פסח ועוד, והתחנות שמלוות חיים יהודיים. כל אחד בכמה שורות פשוטות.',ar='رأس السنة ويوم الغفران والمظال والحانوكا والبوريم والفصح وغيرها، ومحطات الحياة اليهودية، كل منها في أسطر بسيطة.',es='Rosh Hashaná, Yom Kipur, Sucot, Janucá, Purim, Pésaj y más, y los momentos que marcan una vida judía, en pocas líneas claras.',zh='犹太新年、赎罪日、住棚节、光明节、普珥节、逾越节等节日，以及犹太人生的重要时刻，用几句话讲清楚。'),
@@ -89,7 +90,7 @@ with PW() as p:
         NAME[l]=got['name'];title,desc=HOME[l];rtl='rtl' if l in('he','ar') else 'ltr'
         n=tpl;n=re.sub(r'<html[^>]*>',f'<html lang="{l}" dir="{rtl}">',n,count=1)
         h0=n.index('<head>')+6;h1=n.index('<meta name="viewport"')
-        site={"@type":"WebSite","@id":D+"/#site","url":D+"/","name":NAME[l],"alternateName":["Who Are Jews","whoarejews.com"],"inLanguage":LANGS}
+        site={"@type":"WebSite","@id":D+"/#site","url":D+"/","name":NAME[l],"alternateName":["Who Are Jews","whoarejews.com"],"inLanguage":LANGS,"publisher":{"@type":"Person","name":"Amnon Hezkiya"}}
         n=n[:h0]+head(l,title,desc,'',[site,{"@type":"WebPage","url":D+url(l),"name":title,"description":desc,"inLanguage":l,"isPartOf":{"@id":D+"/#site"}}])+n[h1:]
         n=n.replace('</head>',CSS+'</head>',1)
         n=re.sub(r'(<a id="skip"[^>]*>)',lambda m:m[1]+got['skip'],n,count=1)
@@ -109,7 +110,7 @@ with PW() as p:
         for s,(secs,tt) in TOP.items():
             r=g.evaluate(JS,[s,secs,tt[l]]);assert not r['bad'],(l,s,r['bad']);assert not r['btn'],(l,s,r['btn'])
             ti=tt[l];de=DESC[s][l] if s in DESC else cut(r['text'],80 if l=='zh' else 158);u=D+url(l,s)
-            ld=[{"@type":"FAQPage" if s.startswith('questions') else "WebPage","url":u,"name":ti,"description":de,"inLanguage":l,"dateModified":DAY,"isPartOf":{"@id":D+"/#site"}},site,{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":NAME[l],"item":D+url(l)},{"@type":"ListItem","position":2,"name":ti,"item":u}]}]
+            ld=[{"@type":"FAQPage" if s.startswith('questions') else "AboutPage" if s=='about' else "WebPage","url":u,"name":ti,"description":de,"inLanguage":l,"dateModified":DAY,"isPartOf":{"@id":D+"/#site"}},site,{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":NAME[l],"item":D+url(l)},{"@type":"ListItem","position":2,"name":ti,"item":u}]}]
             if s.startswith('questions'):ld[0]["mainEntity"]=[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in got['faq']]
             src=''.join(f'<li id="s{k}">[{k}] <a href="{e(v)}">{e(x)}</a></li>' for k,x,v in r['src'])
             src=f'<section class="band"><div class="in"><h2>{SRCH[l]}</h2><ol class="srcs">{src}</ol></div></section>' if src else ''
@@ -121,7 +122,7 @@ with PW() as p:
 <link rel="stylesheet" href="/fonts/fonts.css">
 {styles}
 {CSS}</head><body class="topic"><a id="skip" href="#content">{got['skip']}</a><header><div><b><a href="{url(l)}">{e(NAME[l])}</a></b><div id="langs">{langs(l,s)}</div></div></header>
-<main id="content" tabindex="-1">{body}{src}{topics(l,s)}</main><footer class="band"><div class="in"><p><a class="src" href="{url(l)}">{FULL[l]}</a> &nbsp; <a class="src" href="{url(l)}#accessibility">{ACC[l] if 0 else ''}</a></p></div></footer></body></html>'''
+<main id="content" tabindex="-1">{body}{src}{topics(l,s)}</main><footer class="band"><div class="in"><p><a class="src" href="{url(l)}">{FULL[l]}</a> &nbsp; <a class="src" href="{url(l,'about')}">{e(TOP['about'][1][l])}</a></p></div></footer></body></html>'''
             pg=re.sub(r' &nbsp; <a class="src" href="[^"]*#accessibility"></a>','',pg)
             d=OUT/url(l,s).strip('/');d.mkdir(parents=True,exist_ok=True);(d/'index.html').write_text(pg,encoding='utf8')
             if l in('en','he'):print(l,s,len(ti),'|',r['h1'],'|',de)
