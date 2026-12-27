@@ -1,13 +1,25 @@
 /* Updated automatically every few days. Plain text only, no HTML. Dates are YYYY-MM-DD. Newest item first. */
 T.news={
-"updated":"2026-12-25",
+"updated":"2026-12-27",
 "facts":[
 {"asOf":"2026-01-01","url":"https://israel365news.com/421244/as-israels-population-nears-10-3-million-the-ingathering-of-the-exiles-advances-toward-a-messianic-threshold/","src":"CBS via Israel365 News",
-"he":["15.9 מיליון","יהודים בעולם"],"en":["15.9 million","Jews in the world"],"ar":["15.9 مليون","يهودي في العالم"],"es":["15,9 millones","judíos en el mundo"],"zh":["1590万","全世界的犹太人"]},
+"he":["15.9 מיליון","יהודים בעולם"],
+"en":["15.9 million","Jews in the world"],
+"ar":["15.9 مليون","يهودي في العالم"],
+"es":["15,9 millones","judíos en el mundo"],
+"zh":["1590万","全世界的犹太人"]},
 {"asOf":"2026-01-01","url":"https://israel365news.com/421244/as-israels-population-nears-10-3-million-the-ingathering-of-the-exiles-advances-toward-a-messianic-threshold/","src":"CBS via Israel365 News",
-"he":["כ-46%","מיהודי העולם חיים בישראל"],"en":["About 46%","of the world's Jews live in Israel"],"ar":["نحو 46%","من يهود العالم يعيشون في إسرائيل"],"es":["Cerca del 46 %","de los judíos del mundo viven en Israel"],"zh":["约46%","的犹太人生活在以色列"]},
+"he":["כ-46%","מיהודי העולם חיים בישראל"],
+"en":["About 46%","of the world's Jews live in Israel"],
+"ar":["نحو 46%","من يهود العالم يعيشون في إسرائيل"],
+"es":["Cerca del 46 %","de los judíos del mundo viven en Israel"],
+"zh":["约46%","的犹太人生活在以色列"]},
 {"asOf":"2026-09-15","url":"https://israel365news.com/421244/as-israels-population-nears-10-3-million-the-ingathering-of-the-exiles-advances-toward-a-messianic-threshold/","src":"CBS via Israel365 News",
-"he":["10.3 מיליון","תושבים בישראל, כחמישית מהם ערבים"],"en":["10.3 million","people live in Israel, about a fifth of them Arab"],"ar":["10.3 مليون","نسمة في إسرائيل، نحو خُمسهم عرب"],"es":["10,3 millones","de habitantes en Israel, cerca de una quinta parte árabes"],"zh":["1030万","以色列人口，其中约五分之一是阿拉伯人"]}
+"he":["10.3 מיליון","תושבים בישראל, כחמישית מהם ערבים"],
+"en":["10.3 million","people live in Israel, about a fifth of them Arab"],
+"ar":["10.3 مليون","نسمة في إسرائيل، نحو خُمسهم عرب"],
+"es":["10,3 millones","de habitantes en Israel, cerca de una quinta parte árabes"],
+"zh":["1030万","以色列人口，其中约五分之一是阿拉伯人"]}
 ],
 "items":[
 {"date":"2026-12-23","url":"https://hayadan.com/cell-identity-aging-technion-gut","src":"Hayadan",
@@ -22,6 +34,12 @@ T.news={
 "ar":["ليمونة فارسية عمرها 750 عامًا من صحراء يهودا","تعرّف باحثون من جامعة بار إيلان على ثمرة حمضيات عُثر عليها في كهف عام 1953. تعود إلى القرن الثالث عشر وتدل على صلات تجارية مع الشرق الأقصى في العصور الوسطى."],
 "es":["Una lima persa de 750 años en el desierto de Judea","Investigadores de la Universidad Bar-Ilán identificaron un cítrico hallado en una cueva en 1953. Es del siglo XIII y apunta a vínculos comerciales medievales con el Lejano Oriente."],
 "zh":["犹大沙漠中750年前的波斯青柠","巴伊兰大学的研究者鉴定了1953年在山洞中发现的一枚柑橘类果实。它属于13世纪，反映了中世纪与远东的贸易往来。"]},
+{"date":"2026-12-22","url":"https://www.youtube.com/watch?v=xS_ByguqYf4","src":"YouTube",
+"he":["שיר חדש: \"It's my Christmas. It's my Europe\"","סשה רויטמן, יהודי שגדל בבלגיה ומנהל את התנועה למאבק באנטישמיות (CAM), יצר שיר בעזרת בינה מלאכותית. בסרטון גבר עומד מול מפגינים פרו-פלסטינים בשוקי חג המולד, ובסוף מגלה שהוא יהודי שאוהב את החג. כדאי לצפות."],
+"en":["A new song: \"It's my Christmas. It's my Europe\"","Sacha Roytman, a Jew who grew up in Belgium and heads the Combat Antisemitism Movement, made the song with AI. In the video a man faces pro-Palestinian protesters at Christmas markets, and at the end reveals that he is a Jew who loves the holiday. Worth watching."],
+"ar":["أغنية جديدة: \"It's my Christmas. It's my Europe\"","ساشا رويتمان، يهودي نشأ في بلجيكا ويرأس حركة مكافحة معاداة السامية (CAM)، أنتج الأغنية بالذكاء الاصطناعي. يظهر في الفيديو رجل يواجه متظاهرين مؤيدين للفلسطينيين في أسواق عيد الميلاد، ثم يكشف في النهاية أنه يهودي يحب هذا العيد. يستحق المشاهدة."],
+"es":["Una canción nueva: \"It's my Christmas. It's my Europe\"","Sacha Roytman, judío criado en Bélgica y director del Combat Antisemitism Movement, hizo la canción con IA. En el vídeo un hombre se enfrenta a manifestantes propalestinos en mercados navideños y al final revela que es un judío que ama esa fiesta. Vale la pena verlo."],
+"zh":["新歌：\"It's my Christmas. It's my Europe\"","萨沙·罗伊特曼是在比利时长大的犹太人，现任“打击反犹主义运动”（CAM）负责人，他用人工智能制作了这首歌。视频中，一名男子在圣诞市集面对亲巴勒斯坦的抗议者，最后表明自己是热爱这个节日的犹太人。值得一看。"]},
 {"date":"2026-12-19","url":"https://hayadan.com/tel-nami-submerged-bronze-age-neve-yam","src":"Hayadan",
 "he":["שרידי יישוב מתקופת הברונזה מופו מתחת לים ליד תל נמי","צוללים מאוניברסיטת חיפה תיעדו במפרץ נווה ים יסודות של מבנים, 3 קברי אבן ו-10 עוגני אבן. לפי החוקרים, מפלס הים גבוה היום בלפחות 2 מטרים מאשר בסוף תקופת הברונזה."],
 "en":["Bronze Age settlement remains mapped under the sea near Tel Nami","In Neve Yam Bay, University of Haifa divers documented building foundations, 3 stone graves and 10 stone anchors. The researchers estimate that the sea is at least 2 metres higher today than at the end of the Bronze Age."],
@@ -39,11 +57,5 @@ T.news={
 "en":["For Hanukkah: a coin of Antiochus found in Ness Ziona","A veteran volunteer found a bronze coin with an elephant's head, struck by the king of the Hanukkah story. It dates to about 175 to 172 BCE, a few years before the Hasmonean revolt."],
 "ar":["بمناسبة الحانوكا: عملة لأنطيوخوس في نيس تسيونا","عثر متطوع مخضرم على عملة برونزية عليها رأس فيل، سكّها الملك المذكور في قصة الحانوكا. تعود إلى نحو 175 حتى 172 قبل الميلاد، قبل سنوات قليلة من ثورة الحشمونيين."],
 "es":["Por Janucá: hallan en Ness Ziona una moneda de Antíoco","Un voluntario veterano encontró una moneda de bronce con una cabeza de elefante, acuñada por el rey de la historia de Janucá. Es de hacia 175 a 172 a. e. c., pocos años antes de la revuelta asmonea."],
-"zh":["光明节之际：内斯齐奥纳发现安条克的钱币","一位资深志愿者发现了一枚带有象头图案的青铜币，由光明节故事中的国王铸造，年代约为公元前175至前172年，在哈斯蒙尼起义前几年。"]},
-{"date":"2026-12-04","url":"https://www.onmanorama.com/travel/kerala/2026/12/04/kochi-jew-history-kerala-tourism.html","src":"Onmanorama",
-"he":["מוזיאון יהודי חדש בקוצ׳י שבהודו","המוזיאון שליד בית הכנסת הפרדסי מספר על קהילה בת מאות שנים. הטקס הרשמי נקבע ל-8 בדצמבר, בחנוכה, עם שירים במליאלאם ששרו יהודי המקום."],
-"en":["A new Jewish museum in Kochi, India","The museum beside the Paradesi Synagogue tells the story of a centuries-old community. Its official ceremony was set for 8 December, during Hanukkah, with the Malayalam songs that local Jews used to sing."],
-"ar":["متحف يهودي جديد في كوتشي بالهند","يروي المتحف المجاور لكنيس باراديسي قصة جالية عمرها قرون. وتحدد الاحتفال الرسمي في 8 ديسمبر، خلال الحانوكا، مع أغانٍ بالمالايالامية كان يهود المكان يغنونها."],
-"es":["Un nuevo museo judío en Kochi, India","El museo junto a la sinagoga Paradesi cuenta la historia de una comunidad de siglos. La ceremonia oficial se fijó para el 8 de diciembre, en Janucá, con las canciones en malayalam que cantaban los judíos del lugar."],
-"zh":["印度科钦的新犹太博物馆","博物馆紧邻帕拉德锡犹太会堂，讲述一个数百年历史的社区。正式典礼定于12月8日光明节期间举行，并演唱当地犹太人昔日所唱的马拉雅拉姆语歌曲。"]}
+"zh":["光明节之际：内斯齐奥纳发现安条克的钱币","一位资深志愿者发现了一枚带有象头图案的青铜币，由光明节故事中的国王铸造，年代约为公元前175至前172年，在哈斯蒙尼起义前几年。"]}
 ]};
