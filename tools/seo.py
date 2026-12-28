@@ -19,6 +19,13 @@ TOP={
 'what-is-judaism':(['judaism','ideas'],dict(en='What is Judaism? Beliefs and core ideas',he='מהי יהדות? אמונות ורעיונות מרכזיים',ar='ما هي اليهودية؟ المعتقدات والأفكار الأساسية',es='¿Qué es el judaísmo? Creencias e ideas centrales',zh='什么是犹太教？信仰与核心理念')),
 'how-to-become-jewish':(['joining'],dict(en='How to become Jewish: conversion step by step',he='איך מתגיירים? הגיור שלב אחר שלב',ar='كيف تصبح يهوديًا؟ خطوات اعتناق اليهودية',es='Cómo hacerse judío: la conversión paso a paso',zh='怎样成为犹太人？皈依的步骤')),
 'myths-about-jews':(['myths','check'],dict(en='Myths about Jews, and what the evidence says',he='מיתוסים על יהודים, ומה אומרות הראיות',ar='خرافات عن اليهود وما تقوله الأدلة',es='Mitos sobre los judíos y lo que dicen las pruebas',zh='关于犹太人的谣言与证据')),
+'holocaust-denial':(['holocaust-denial'],{'en': 'Holocaust denial: how we know what happened', 'he': 'הכחשת השואה: איך יודעים מה קרה', 'ar': 'إنكار المحرقة: كيف نعرف ما حدث', 'es': 'Negación del Holocausto: cómo sabemos lo que ocurrió', 'zh': '否认大屠杀：我们如何知道真相'}),
+'blood-libel':(['blood-libel'],{'en': 'Blood libel: what it is and why it is false', 'he': 'עלילת הדם: מה זה ולמה זה שקר', 'ar': 'فرية الدم: ما هي ولماذا هي كذب', 'es': 'Libelo de sangre: qué es y por qué es falso', 'zh': '血祭诽谤：它是什么，为什么是谎言'}),
+'protocols-of-the-elders-of-zion':(['protocols-of-the-elders-of-zion'],{'en': 'Protocols of the Elders of Zion: the forgery explained', 'he': 'הפרוטוקולים של זקני ציון: סיפור הזיוף', 'ar': 'بروتوكولات حكماء صهيون: قصة التزوير', 'es': 'Protocolos de los Sabios de Sion: historia de una falsificación', 'zh': '《锡安长老会纪要》：一份伪造品的来历'}),
+'rothschild-conspiracy-theory':(['rothschild-conspiracy-theory'],{'en': 'The Rothschild conspiracy theory: fact and legend', 'he': 'משפחת רוטשילד: העובדות והאגדה', 'ar': 'عائلة روتشيلد: الحقائق والأسطورة', 'es': 'Los Rothschild: hechos y leyenda', 'zh': '罗斯柴尔德家族：事实与传说'}),
+'khazar-theory':(['khazar-theory'],{'en': 'Are Ashkenazi Jews Khazars? What the evidence says', 'he': 'האם האשכנזים הם כוזרים? מה אומרות הראיות', 'ar': 'هل الأشكناز من الخزر؟ ماذا تقول الأدلة', 'es': '¿Son jázaros los asquenazíes? Qué dicen las pruebas', 'zh': '阿什肯纳兹犹太人是哈扎尔人吗？证据怎么说'}),
+'jews-from-arab-countries':(['jews-from-arab-countries'],{'en': 'Jews from Arab countries: why almost 900,000 left', 'he': 'היהודים מארצות ערב: למה עזבו כמעט 900,000', 'ar': 'يهود البلدان العربية: لماذا غادر نحو 900,000', 'es': 'Los judíos de los países árabes: por qué se fueron casi 900 000', 'zh': '阿拉伯国家的犹太人：近90万人为何离开'}),
+'antisemitism-today':(['antisemitism-today'],{'en':'Antisemitism today: codes, symbols and old myths','he':'אנטישמיות היום: קודים, סמלים ומיתוסים ישנים','ar':'معاداة السامية اليوم: رموز وخرافات قديمة','es':'El antisemitismo hoy: códigos, símbolos y viejos mitos','zh':'今天的反犹主义：暗语、符号与旧谣言'}),
 'why-are-jews-successful':(['success'],dict(en='Why are Jews successful? What the research shows',he='למה יהודים מצליחים? מה מראה המחקר',ar='لماذا ينجح اليهود؟ ماذا تُظهر الأبحاث',es='¿Por qué tienen éxito los judíos? Qué muestran los estudios',zh='为什么犹太人成功？研究怎么说')),
 'jewish-genetics':(['genetics'],dict(en='Jewish DNA: what genetic studies say about origins',he='DNA יהודי: מה אומרים מחקרי הגנטיקה על המוצא',ar='الحمض النووي لليهود: ماذا تقول الدراسات الوراثية',es='ADN judío: qué dicen los estudios genéticos',zh='犹太人的DNA：基因研究怎么说')),
 'jewish-history':(['history'],dict(en='Jewish history timeline: 3,200 years in brief',he='ציר הזמן של ההיסטוריה היהודית: 3,200 שנה בקצרה',ar='التاريخ اليهودي: خط زمني لـ3200 عام',es='Historia judía: cronología de 3200 años',zh='犹太历史年表：3200年简史')),
@@ -33,11 +40,17 @@ TOP={
 }
 DESC={'jewish-holidays':dict(en='Rosh Hashanah, Yom Kippur, Sukkot, Hanukkah, Purim, Passover and more, and the moments that mark a Jewish life, each in a few plain lines.',he='ראש השנה, יום כיפור, סוכות, חנוכה, פורים, פסח ועוד, והתחנות שמלוות חיים יהודיים. כל אחד בכמה שורות פשוטות.',ar='رأس السنة ويوم الغفران والمظال والحانوكا والبوريم والفصح وغيرها، ومحطات الحياة اليهودية، كل منها في أسطر بسيطة.',es='Rosh Hashaná, Yom Kipur, Sucot, Janucá, Purim, Pésaj y más, y los momentos que marcan una vida judía, en pocas líneas claras.',zh='犹太新年、赎罪日、住棚节、光明节、普珥节、逾越节等节日，以及犹太人生的重要时刻，用几句话讲清楚。'),
 'questions-about-judaism':dict(en='Short, direct answers: pork, Jesus, heaven and hell, the messiah, Zionism, mixed marriage, women rabbis, and how to visit a synagogue.',he='תשובות קצרות וישירות: חזיר, ישו, גן עדן וגיהינום, משיח, ציונות, נישואים מעורבים, רבות נשים, ואיך מבקרים בבית כנסת.',ar='إجابات قصيرة ومباشرة: لحم الخنزير ويسوع والجنة والنار والمسيح المنتظر والصهيونية والزواج المختلط والحاخامات النساء وزيارة الكنيس.',es='Respuestas breves y directas: el cerdo, Jesús, cielo e infierno, el mesías, el sionismo, matrimonios mixtos, mujeres rabinas y cómo visitar una sinagoga.',zh='简短直接的回答：猪肉、耶稣、天堂与地狱、弥赛亚、锡安主义、通婚、女拉比，以及如何参观犹太会堂。')}
+import langs6 as X6
+LANGS+=X6.N
+for d,x in((LN,X6.LN),(LOC,X6.LOC),(HOME,X6.HOME),(MORE,X6.MORE),(FULL,X6.FULL),(SRCH,X6.SRCH)):d.update(x)
+for s,t in X6.TOP.items():TOP[s][1].update(t)
+for s,t in X6.DESC.items():DESC[s].update(t)
+assert all(len(v[1])==len(LANGS) for v in TOP.values()),[k for k,v in TOP.items() if len(v[1])!=len(LANGS)]
 e=html.escape
 def url(l,s=''):return ('/' if l=='en' else f'/{l}/')+(s+'/' if s else '')
 tpl=(SRC/'index.html').read_text(encoding='utf8')
 # paths work from any folder
-tpl=re.sub(r'(href|src)="(fonts/|favicon|lang/|chat\.js)',r'\1="/\2',tpl).replace('src="img/','src="/img/')
+tpl=re.sub(r'(href|src)="(fonts/|favicon|lang/|chat\.js|acc\.js)',r'\1="/\2',tpl).replace('src="img/','src="/img/').replace('="vid/','="/vid/')
 styles='\n'.join(re.findall(r'<style>.*?</style>',tpl,flags=re.S))
 assert '#langs button' in styles
 CSS='''<style>#langs a{color:var(--pale);font:600 15px/44px var(--body);padding:0 9px;border-radius:6px;text-decoration:none}#langs a[aria-current]{background:#fff;color:var(--deep)}@media(max-width:480px){#langs a{padding:0 8px}}header b a{color:inherit;text-decoration:none}
@@ -60,12 +73,13 @@ NAME={}
 JS=r'''([slug,secs,title])=>{const l=document.documentElement.lang,t=T[l],X=t.x,F=s=>s.replace(/\{(\d+)\}/g,(m,n)=>`<a class="r" href="#s${n}">${n}</a>`);
 const w=document.createElement("div");
 for(const id of secs){const c=document.getElementById(id).cloneNode(true),q=s=>c.querySelector(s);c.removeAttribute("style");
+ if(c.tagName==="DETAILS"){const g=document.createElement("section");g.className="band";g.innerHTML=`<div class="in"><h2>${q("summary b").innerHTML}</h2>${q(".dpb").innerHTML}</div>`;w.append(g);continue}
  if(id==="history"){const g=document.createElement("div");g.className="fac";g.innerHTML=X.hi.i.map(x=>`<article><div><h3>${x[1]}</h3><small>${x[0]}</small></div><p>${F(x[2])}</p></article>`).join("");q("#tl").replaceWith(g);q("#ep").remove();q("#e-prev").parentElement.remove();q(".lead").remove()}
  if(id==="year"){const g=document.createElement("div");g.className="grid";g.innerHTML=X.yr.i.map(x=>`<article><h3>${x[0]}</h3><p>${F(x[1])}</p></article>`).join("");q(".wheel").replaceWith(g);q(".lead").remove()}
  if(id==="who"){const cb=q("#cb"),g=document.createElement("div");g.className="grid";g.innerHTML=[...cb.children].map((b,i)=>`<article><h3>${b.firstChild.textContent}: <bdi>${b.querySelector("span").textContent}</bdi></h3><p>${F(X.co.i[i])}</p></article>`).join("");const h=cb.parentElement;h.previousElementSibling.innerHTML=F(X.co.p.replace(/^.*?[.。]\s*/,""));h.replaceWith(g)}
  if(id==="faq")c.querySelectorAll("details").forEach(d=>{d.open=true});
  if(id==="calendar")q(".today")?.remove();
- c.querySelectorAll("[id]").forEach(x=>x.removeAttribute("id"));w.append(c)}
+ c.querySelectorAll('[id]:not([id^="myth-"])').forEach(x=>x.removeAttribute("id"));w.append(c)}
 const h=w.querySelector("h2"),n=document.createElement("h1");n.innerHTML=h.innerHTML;h.replaceWith(n);
 const used=[...new Set([...w.querySelectorAll("a.r")].map(a=>+a.textContent))].sort((a,b)=>a-b);
 const lead=(w.querySelector(".lead")||w.querySelector("p")).cloneNode(true);lead.querySelectorAll(".r").forEach(a=>a.remove());
@@ -97,31 +111,32 @@ with PW() as p:
         for a,c in(('<b id="name">',e(got['name'])),('<nav id="nav">',got['nav']),('<div id="langs">',langs(l,'')),('<h1 id="h1">',got['h1']),('<p id="hl">',got['hl']),('<div class="pick" id="pick">',got['pick']),('<div id="cap" aria-live="polite">',got['cap'])):
             assert n.count(a)==1,a;n=n.replace(a,a+c)
         assert n.count('<div id="main"></div></main>')==1
-        n=n.replace('<div id="main"></div></main>','<div id="main">'+got['main'].replace('src="img/','src="/img/')+'</div>'+topics(l)+'</main>')
+        n=n.replace('<div id="main"></div></main>','<div id="main">'+got['main'].replace('src="img/','src="/img/').replace('="vid/','="/vid/')+'</div>'+topics(l)+'</main>')
         # only the languages this page needs (English also feeds the assistant)
         keep={'en','en2','news',l,l+'2'};n=re.sub(r'<script src="/lang/(\w+)\.js"></script>',lambda m:m[0] if m[1] in keep else '',n)
         i=n.index('$("langs").innerHTML=');j=n.index('const pop=',i)
-        n=n[:i]+'$("langs").querySelectorAll("a").forEach(a=>a.onclick=()=>{try{localStorage.setItem("lang",a.lang)}catch(e){}});\n'+n[j:]
+        n=n[:i]+'$("langs").querySelectorAll("a").forEach(a=>a.onclick=()=>{try{localStorage.setItem("lang",a.lang)}catch(e){}});langSeen();\n'+n[j:]
         i=n.index('const set=(k,save)');j=n.index('}\n</script><script src="/chat.js">')
         n=n[:i]+'lang=document.documentElement.lang;render();if(location.hash.length>1)document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();\n'+n[j:]
-        go='''<script>(()=>{const L=["he","ar","es","zh"],h=location.hash.slice(1);let k=L.includes(h)?h:"";if(!k&&h!=="en"){try{k=localStorage.getItem("lang")||""}catch(e){}if(!k)k=(navigator.languages||[]).map(x=>x.slice(0,2).replace("iw","he")).find(x=>x==="en"||L.includes(x))||""}if(L.includes(k))location.replace("/"+k+"/"+(h&&h!==k?"#"+h:""))})()</script>\n'''
+        go='''<script>(()=>{const L=["he","ar","es","zh","fr","pt","it","el","ja","ko"],h=location.hash.slice(1);let k=L.includes(h)?h:"";if(!k&&h!=="en"){try{k=localStorage.getItem("lang")||""}catch(e){}if(!k)k=(navigator.languages||[]).map(x=>x.slice(0,2).replace("iw","he")).find(x=>x==="en"||L.includes(x))||""}if(L.includes(k))location.replace("/"+k+"/"+(h&&h!==k?"#"+h:""))})()</script>\n'''
         if l=='en':n=n.replace('<link rel="stylesheet"',go+'<link rel="stylesheet"',1)
         (OUT/url(l).strip('/')).mkdir(parents=True,exist_ok=True);(OUT/url(l).strip('/')/'index.html').write_text(n,encoding='utf8')
         for s,(secs,tt) in TOP.items():
             r=g.evaluate(JS,[s,secs,tt[l]]);assert not r['bad'],(l,s,r['bad']);assert not r['btn'],(l,s,r['btn'])
-            ti=tt[l];de=DESC[s][l] if s in DESC else cut(r['text'],80 if l=='zh' else 158);u=D+url(l,s)
+            ti=tt[l];de=DESC[s][l] if s in DESC else cut(r['text'],80 if l in('zh','ja','ko') else 158);u=D+url(l,s)
             ld=[{"@type":"FAQPage" if s.startswith('questions') else "AboutPage" if s=='about' else "WebPage","url":u,"name":ti,"description":de,"inLanguage":l,"dateModified":DAY,"isPartOf":{"@id":D+"/#site"}},site,{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":NAME[l],"item":D+url(l)},{"@type":"ListItem","position":2,"name":ti,"item":u}]}]
             if s.startswith('questions'):ld[0]["mainEntity"]=[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in got['faq']]
             src=''.join(f'<li id="s{k}">[{k}] <a href="{e(v)}">{e(x)}</a></li>' for k,x,v in r['src'])
             src=f'<section class="band"><div class="in"><h2>{SRCH[l]}</h2><ol class="srcs">{src}</ol></div></section>' if src else ''
-            body=r['html'].replace('src="img/','src="/img/')
+            body=r['html'].replace('src="img/','src="/img/').replace('="vid/','="/vid/')
             crumb=f'<p class="crumb"><a href="{url(l)}">{e(NAME[l])}</a> › {e(ti)}</p>'
             body=re.sub(r'(<div class="in">)',lambda m:m[1]+crumb,body,count=1)
             pg=f'''<!DOCTYPE html>
 <html lang="{l}" dir="{rtl}"><head>{head(l,ti,de,s,ld)}<meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="/fonts/fonts.css">
 {styles}
-{CSS}</head><body class="topic"><a id="skip" href="#content">{got['skip']}</a><header><div><b><a href="{url(l)}">{e(NAME[l])}</a></b><div id="langs">{langs(l,s)}</div></div></header>
+{CSS}<script src="/acc.js"></script></head><body class="topic"><a id="skip" href="#content">{got['skip']}</a><header><div><b><a href="{url(l)}">{e(NAME[l])}</a></b><div id="langs">{langs(l,s)}</div></div></header>
+<script>(()=>{{const e=document.getElementById("langs"),a=e.querySelector("[aria-current]"),r=a.getBoundingClientRect(),q=e.getBoundingClientRect();e.scrollLeft+=r.left+r.width/2-q.left-q.width/2}})()</script>
 <main id="content" tabindex="-1">{body}{src}{topics(l,s)}</main><footer class="band"><div class="in"><p><a class="src" href="{url(l)}">{FULL[l]}</a> &nbsp; <a class="src" href="{url(l,'about')}">{e(TOP['about'][1][l])}</a></p></div></footer></body></html>'''
             pg=re.sub(r' &nbsp; <a class="src" href="[^"]*#accessibility"></a>','',pg)
             d=OUT/url(l,s).strip('/');d.mkdir(parents=True,exist_ok=True);(d/'index.html').write_text(pg,encoding='utf8')

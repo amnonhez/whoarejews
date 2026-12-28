@@ -1,2 +1,3 @@
 Frank Ruhl Libre, Assistant, Amiri, IBM Plex Sans Arabic, Noto Serif SC and Noto Sans SC are licensed under the SIL Open Font License 1.1: https://openfontlicense.org
 Noto SC files are subsets of the originals.
+Noto Serif, Noto Sans, Noto Serif JP, Noto Sans JP, Noto Serif KR and Noto Sans KR are under the same licence; the JP and KR files are subsets.
