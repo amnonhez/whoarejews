@@ -113,7 +113,7 @@ with PW() as p:
         assert n.count('<div id="main"></div></main>')==1
         n=n.replace('<div id="main"></div></main>','<div id="main">'+got['main'].replace('src="img/','src="/img/').replace('="vid/','="/vid/')+'</div>'+topics(l)+'</main>')
         # only the languages this page needs (English also feeds the assistant)
-        keep={'en','en2','news',l,l+'2'};n=re.sub(r'<script src="/lang/(\w+)\.js"></script>',lambda m:m[0] if m[1] in keep else '',n)
+        keep={'en','en2','news','convert',l,l+'2'};n=re.sub(r'<script src="/lang/(\w+)\.js"></script>',lambda m:m[0] if m[1] in keep else '',n)
         i=n.index('$("langs").innerHTML=');j=n.index('const pop=',i)
         n=n[:i]+'$("langs").querySelectorAll("a").forEach(a=>a.onclick=()=>{try{localStorage.setItem("lang",a.lang)}catch(e){}});langSeen();\n'+n[j:]
         i=n.index('const set=(k,save)');j=n.index('}\n</script><script src="/chat.js">')
