@@ -5,7 +5,7 @@ h1:`Two people in a thousand are Jewish. Here is who they are.`,
 lead:`What Judaism is, who Jews are, how a person joins, and why some fields have so many Jews. No secrets and no superiority, only sources you can check.`,
 states:[
 [`People on Earth`,`2 in 1,000`,`About 15.8 million Jews were alive at the start of 2025, among more than 8 billion people. {4} Each seed is one person.`],
-[`Nobel laureates`,`220 in 1,000`,`About 22% of individual laureates had at least one Jewish parent or were Jewish. The exact number depends on who is counted. {5}`],
+[`Nobel laureates`,`220 in 1,000`,`About 22% of individual laureates were Jewish or had at least one Jewish parent. The exact number depends on who is counted. {5}`],
 [`NBA players`,`704 in 1,000`,`70.4% of players in 2022–23 were African American, in a country where about 14% of people are Black. {6}`],
 [`U.S. motels`,`500 in 1,000`,`Indian immigrants and their children, about 1% of Americans, own roughly half the motels. {7} Uneven patterns are common.`]],
 j:{h:`Judaism is a people, a faith, a law and a culture at once`,p:`That is why it confuses outsiders. You can be a Jew who never prays, and you can join by choice from any background.`,i:[
