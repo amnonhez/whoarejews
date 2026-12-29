@@ -1,12 +1,13 @@
 /* "Ask this site": answers come from Claude, grounded in the English text of the page. */
 (()=>{
 const SRC=window.SRC,cur=()=>document.documentElement.lang;
-const SEC={j:"judaism",b:"bible",w:"who",c:"joining",s:"success",n:"normal",m:"myths",k:"check",id:"ideas",yr:"year",hi:"history",pe:"people",vd:"videos",fa:"faiths",pl:"places",dn:"genetics",fq:"faq",gl:"glossary",co:"who",rd:"bible",tk:"talmud",cal:"calendar",tr:"success",bo:"books",rc:"racism",nw:"news"};
+const SEC={j:"judaism",b:"bible",w:"who",c:"joining",s:"success",n:"normal",m:"myths",k:"check",id:"ideas",yr:"year",hi:"history",pe:"people",vd:"videos",fa:"faiths",pl:"places",dn:"genetics",fq:"faq",gl:"glossary",co:"who",rd:"bible",tk:"talmud",cal:"calendar",tr:"success",bo:"books",rc:"racism",nw:"news",md:"inventions"};
 const IDS=new Set(Object.values(SEC)),NAMES={en:"English",ar:"Arabic",es:"Spanish",zh:"Simplified Chinese",he:"Hebrew",fr:"French",pt:"Brazilian Portuguese",it:"Italian",el:"Greek",ja:"Japanese",ko:"Korean"};
 const flat=v=>typeof v==="string"?[v]:Array.isArray(v)?[v.map(x=>typeof x==="object"&&x?flat(x).join(" "):x).join(" | ")]:v&&typeof v==="object"?Object.values(v).flatMap(flat):[];
 const corpus=()=>{const o=[];for(const src of [T.en,T.en.x])for(const k in src)if(SEC[k]&&src[k]&&typeof src[k]==="object"){o.push("## section "+SEC[k]);for(const v of Object.values(src[k]))Array.isArray(v)?v.forEach(x=>o.push(flat(x).join(" "))):o.push(flat(v).join(" "))}
 const nm=new Intl.DisplayNames(["en"],{type:"region"});o.push("## section history","Earliest dated evidence of Jews in lands once under Rome:",...window.ROM.map(([k])=>nm.of(k)+" | "+T.en.x.rm.d[k].join(" | ")),T.en.x.rm.n);
 const cv=T.convert;if(cv)o.push("## section joining",cv.t.en.h,cv.t.en.p,...cv.l.map(([k,l])=>cv.t.en.r[k]+": "+l.map(([n,s,u])=>(n[0]==="#"?cv.t.en.n[n.slice(1)]:n.split(" | ")[0])+" ("+[...s].map(z=>cv.t.en.s[z]).join(", ")+") "+(u.en||u)).join("; ")));
+const md=T.made;if(md){const x=md.t.en;o.push("## section inventions",x.h,x.p,...md.l.flatMap(([k,l])=>[x.g[k],...l.map(([id,y])=>x.i[id].join(" | ")+" | "+y)]),x.w,x.n)}
 return o.join("\n").replace(/<[^>]+>/g,"")};
 const rules=()=>`You are the question-and-answer assistant of a website that explains Judaism and the Jewish people to everyone, including readers who are curious, sceptical or hostile.
 

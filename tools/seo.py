@@ -27,6 +27,7 @@ TOP={
 'jews-from-arab-countries':(['jews-from-arab-countries'],{'en': 'Jews from Arab countries: why almost 900,000 left', 'he': 'היהודים מארצות ערב: למה עזבו כמעט 900,000', 'ar': 'يهود البلدان العربية: لماذا غادر نحو 900,000', 'es': 'Los judíos de los países árabes: por qué se fueron casi 900 000', 'zh': '阿拉伯国家的犹太人：近90万人为何离开'}),
 'antisemitism-today':(['antisemitism-today'],{'en':'Antisemitism today: codes, symbols and old myths','he':'אנטישמיות היום: קודים, סמלים ומיתוסים ישנים','ar':'معاداة السامية اليوم: رموز وخرافات قديمة','es':'El antisemitismo hoy: códigos, símbolos y viejos mitos','zh':'今天的反犹主义：暗语、符号与旧谣言'}),
 'why-are-jews-successful':(['success'],dict(en='Why are Jews successful? What the research shows',he='למה יהודים מצליחים? מה מראה המחקר',ar='لماذا ينجح اليهود؟ ماذا تُظهر الأبحاث',es='¿Por qué tienen éxito los judíos? Qué muestran los estudios',zh='为什么犹太人成功？研究怎么说')),
+'jewish-inventions':(['inventions'],dict(en='Jewish inventors, doctors, artists and musicians',he='המצאות, תרופות, אמנות ומוזיקה: מה יהודים תרמו לעולם',ar='مخترعون وأطباء وفنانون وموسيقيون يهود',es='Inventores, médicos, artistas y músicos judíos',zh='犹太发明家、医学家、艺术家和音乐家',fr='Inventeurs, médecins, artistes et musiciens juifs',pt='Inventores, médicos, artistas e músicos judeus',it='Inventori, medici, artisti e musicisti ebrei',el='Εβραίοι εφευρέτες, γιατροί, καλλιτέχνες και μουσικοί',ja='ユダヤ人の発明家、医学者、芸術家、音楽家',ko='유대인 발명가, 의학자, 예술가, 음악가')),
 'jewish-genetics':(['genetics'],dict(en='Jewish DNA: what genetic studies say about origins',he='DNA יהודי: מה אומרים מחקרי הגנטיקה על המוצא',ar='الحمض النووي لليهود: ماذا تقول الدراسات الوراثية',es='ADN judío: qué dicen los estudios genéticos',zh='犹太人的DNA：基因研究怎么说')),
 'jewish-history':(['history'],dict(en='Jewish history timeline: 3,200 years in brief',he='ציר הזמן של ההיסטוריה היהודית: 3,200 שנה בקצרה',ar='التاريخ اليهودي: خط زمني لـ3200 عام',es='Historia judía: cronología de 3200 años',zh='犹太历史年表：3200年简史')),
 'jewish-holidays':(['year'],dict(en='Jewish holidays and life events explained',he='חגי ישראל ומעגל החיים היהודי: הסבר קצר',ar='الأعياد اليهودية ومراحل الحياة',es='Fiestas judías y ciclo de la vida, explicados',zh='犹太节日与人生礼仪')),
@@ -79,6 +80,7 @@ for(const id of secs){const c=document.getElementById(id).cloneNode(true),q=s=>c
  if(id==="who"){const cb=q("#cb"),g=document.createElement("div");g.className="grid";g.innerHTML=[...cb.children].map((b,i)=>`<article><h3>${b.firstChild.textContent}: <bdi>${b.querySelector("span").textContent}</bdi></h3><p>${F(X.co.i[i])}</p></article>`).join("");const h=cb.parentElement;h.previousElementSibling.innerHTML=F(X.co.p.replace(/^.*?[.。]\s*/,""));h.replaceWith(g)}
  if(id==="faq")c.querySelectorAll("details").forEach(d=>{d.open=true});
  if(id==="calendar")q(".today")?.remove();
+ if(id==="inventions"){c.querySelectorAll("h3").forEach(h=>h.setAttribute("aria-level","2"));c.querySelectorAll("h4").forEach(h=>h.setAttribute("aria-level","3"))}
  c.querySelectorAll('[id]:not([id^="myth-"])').forEach(x=>x.removeAttribute("id"));w.append(c)}
 const h=w.querySelector("h2"),n=document.createElement("h1");n.innerHTML=h.innerHTML;h.replaceWith(n);
 const used=[...new Set([...w.querySelectorAll("a.r")].map(a=>+a.textContent))].sort((a,b)=>a-b);
@@ -113,7 +115,7 @@ with PW() as p:
         assert n.count('<div id="main"></div></main>')==1
         n=n.replace('<div id="main"></div></main>','<div id="main">'+got['main'].replace('src="img/','src="/img/').replace('="vid/','="/vid/')+'</div>'+topics(l)+'</main>')
         # only the languages this page needs (English also feeds the assistant)
-        keep={'en','en2','news','convert',l,l+'2'};n=re.sub(r'<script src="/lang/(\w+)\.js"></script>',lambda m:m[0] if m[1] in keep else '',n)
+        keep={'en','en2','news','convert','made',l,l+'2'};n=re.sub(r'<script src="/lang/(\w+)\.js"></script>',lambda m:m[0] if m[1] in keep else '',n)
         i=n.index('$("langs").innerHTML=');j=n.index('const pop=',i)
         n=n[:i]+'$("langs").querySelectorAll("a").forEach(a=>a.onclick=()=>{try{localStorage.setItem("lang",a.lang)}catch(e){}});langSeen();\n'+n[j:]
         i=n.index('const set=(k,save)');j=n.index('}\n</script><script src="/chat.js">')

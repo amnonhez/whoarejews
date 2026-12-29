@@ -2,8 +2,9 @@ import re,glob,subprocess
 from fontTools.ttLib import TTCollection
 O='/home/claude/deploy/fonts/';C='/usr/share/fonts/opentype/noto/'
 CV=open('/home/claude/deploy/lang/convert.js',encoding='utf8').read()
-CVL=lambda l:re.search(r'^'+l+r':(.*)$',CV,re.M)[1]
-base=open('/home/claude/deploy/index.html',encoding='utf8').read()+open('/home/claude/deploy/lang/news.js',encoding='utf8').read()+CV+open('/home/claude/film/tr6.txt',encoding='utf8').read()+''.join(chr(i) for i in range(32,383))+'日月火水木金土年曜午前後時分秒월일년요화수목금토오전후시분초한국어日本語‘’“”„«»…–—·×→←↑↓✓✗●○■□、。・「」『』（）！？：；％〜ー'
+CVL=lambda l:re.search(r'^'+l+r':(.*)$',CV,re.M)[1]+MD.split('\n'+l+':{')[1].split('\nko:{')[0]
+MD=open('/home/claude/deploy/lang/made.js',encoding='utf8').read()
+base=open('/home/claude/deploy/index.html',encoding='utf8').read()+open('/home/claude/deploy/lang/news.js',encoding='utf8').read()+CV+MD+open('/home/claude/film/tr6.txt',encoding='utf8').read()+''.join(chr(i) for i in range(32,383))+'日月火水木金土年曜午前後時分秒월일년요화수목금토오전후시분초한국어日本語‘’“”„«»…–—·×→←↑↓✓✗●○■□、。・「」『』（）！？：；％〜ー'
 for l,tag,pre in(('ja','JP','ja'),('ko','KR','ko')):
     t=set(base+open(f'/home/claude/deploy/lang/{l}.js',encoding='utf8').read());t={c for c in t if not 0x590<=ord(c)<0x700}
     if l=='ja':t|={chr(i) for i in range(0x3041,0x3100)}
