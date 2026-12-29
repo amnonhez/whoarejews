@@ -1,0 +1,349 @@
+1|Two in a thousand
+2|Judaism
+3|The Bible
+4|The Jews
+5|Becoming Jewish
+6|Success
+7|Myths
+8|Two people in a thousand are Jewish. Here is who they are.
+9|What Judaism is, who Jews are, how a person joins, and why some fields have so many Jews. No secrets and no superiority, only sources you can check.
+10|People on Earth
+11|2 in 1,000
+12|About 15.8 million Jews were alive at the start of 2025, among more than 8 billion people. {4} Each seed is one person.
+13|Nobel laureates
+14|220 in 1,000
+15|About 22% of individual laureates had at least one Jewish parent or were Jewish. The exact number depends on who is counted. {5}
+16|NBA players
+17|704 in 1,000
+18|70.4% of players in 2022–23 were African American, in a country where about 14% of people are Black. {6}
+19|U.S. motels
+20|500 in 1,000
+21|Indian immigrants and their children, about 1% of Americans, own roughly half the motels. {7} Uneven patterns are common.
+22|Judaism is a people, a faith, a law and a culture at once
+23|That is why it confuses outsiders. You can be a Jew who never prays, and you can join by choice from any background.
+24|A people
+25|Jews see themselves as an extended family with a shared story that begins in the Land of Israel. Belonging does not depend on belief.
+26|A faith in one God
+27|Judaism is among the oldest monotheistic traditions, and Christianity and Islam share many of its figures: Abraham, Moses, David.
+28|A way of living
+29|Tradition counts 613 commandments. They cover Sabbath rest, food, charity, honest weights in trade and care for the stranger.
+30|A library
+31|The Hebrew Bible comes first, then the Mishnah (about 200 CE) and the Talmud, which records arguments and keeps the losing opinions too.
+32|One rule above the rest
+33|Asked to teach the whole Torah on one foot, the sage Hillel answered: what is hateful to you, do not do to another. The rest is commentary; go and learn. (Talmud, Shabbat 31a)
+34|Many streams
+35|Orthodox, Conservative, Reform, secular and others disagree on law, prayer, gender and politics. No pope or council speaks for all Jews.
+36|The Bible's stories, and what the ground shows
+37|The Hebrew Bible is a library written over centuries. Some of its history is confirmed by enemies' inscriptions, some has no outside evidence, and some was never meant as a news report.
+38|Torah
+39|Five books: creation, the flood, Abraham and Sarah, Joseph in Egypt, Moses, the Exodus, Sinai and the laws. Every synagogue reads it aloud from a handwritten scroll through the year.
+40|Prophets
+41|Joshua, the judges, Kings Saul, David and Solomon, the split into two kingdoms and their fall. Isaiah, Jeremiah and Amos attack injustice, above all among their own people.
+42|Writings
+43|Psalms, Proverbs, Job, Ruth, Esther, Ecclesiastes and more: poetry, doubt, love and survival far from home.
+44|Who wrote the Torah?
+45|Tradition says Moses, from God. Most academic scholars see several authors and editors over a long period, and still argue about who and when. {39}
+46|Story by story
+47|Creation and the flood
+48|A story of meaning
+49|The flood account draws on older stories from Israel's neighbours in the ancient Near East. {40} Many Jews, including religious ones, read these chapters as teaching about humanity and not as science.
+50|Abraham, Isaac and Jacob
+51|No direct evidence
+52|No inscription from their time names them. That is what one would expect for a family of herders, so it neither proves nor disproves the story.
+53|The Exodus from Egypt
+54|No direct evidence; debated
+55|Most scholars do not accept the account as written. Many still think it holds a historical core, such as a smaller group that came out of Egypt. {33}
+56|The walls of Jericho
+57|Disputed
+58|Many archaeologists hold that the dates at the site do not fit the story in Joshua. A minority argues that they do. {34}
+59|A people called Israel
+60|Confirmed outside the Bible
+61|Pharaoh Merneptah's victory stone, from about 1208 BCE, claims to have destroyed Israel. It is the oldest known mention of the name. {31}
+62|King David
+63|Dynasty attested, size disputed
+64|A 9th-century BCE stone from Tel Dan, set up by an enemy king, mentions the "House of David". {32} How large David's kingdom was remains an open argument.
+65|Hezekiah and the Assyrian invasion
+66|Strongly documented
+67|The Assyrian king Sennacherib left his own record of the campaign of 701 BCE. {35} His palace reliefs show the fall of Lachish, a city named in the Bible. {36}
+68|Exile to Babylon
+69|A Babylonian chronicle records the capture of Jerusalem in 597 BCE. {37} Another tablet lists food rations for the exiled king Jehoiachin and his sons. {43}
+70|The text itself
+71|Preserved in the ground
+72|Two silver amulets from Jerusalem, about 2,600 years old, carry the priestly blessing that Jews still recite. {38} The Dead Sea Scrolls hold biblical books from the last centuries BCE. {39}
+73|Archaeology cannot prove or disprove God. It does show that the people of Israel lived in this land about 3,200 years ago, and that Jewish roots there are history and not invention. It does not settle today's political borders.
+74|Jews are a small, scattered and very mixed people
+75|Around 46% of the world's Jews live in Israel. {2} Most of the others live in the United States, with smaller communities in France, Canada, Britain, Argentina and elsewhere.
+76|They are not a race. There are Jews of European, Middle Eastern, North African, Ethiopian, Indian and many other backgrounds, and converts of every origin.
+77|Genetic studies find that Ashkenazi Jews descend mainly from Middle Eastern and European populations, and share much ancestry with other Jewish groups. {19}
+78|World Jewish population, in millions
+79|1939, before the Holocaust
+80|1945
+81|2025
+82|Eighty years later, the number has still not recovered. {1} {3} {4}
+83|Ashkenazi
+84|Communities formed in the Rhineland and later Eastern Europe. Historic language: Yiddish.
+85|Sephardi
+86|Descendants of the Jews expelled from Spain in 1492 and from Portugal soon after. Historic language: Ladino.
+87|Mizrahi
+88|Jews of Iraq, Iran, Yemen, Syria and other Middle Eastern lands. Many spoke Judeo-Arabic for centuries.
+89|Beta Israel and more
+90|Ethiopian Jews, the Jews of Cochin in India, Mountain Jews of the Caucasus and others.
+91|Anyone can become Jewish, but nobody is asked to
+92|Judaism does not send missionaries, and it holds that good people of any faith need not convert. Those who want to join go through a serious process that usually takes months or years. {15}
+93|Approach a rabbi
+94|By tradition the rabbi first makes sure the person understands the weight of the choice.
+95|Study and live it
+96|Sabbath, festivals, prayer, Hebrew basics and life inside a community.
+97|Face a rabbinic court
+98|Three members check sincerity, knowledge and free will. Traditional practice also requires circumcision for men. {15}
+99|Immerse in a mikveh
+100|After the ritual bath the person takes a Hebrew name and is a Jew. Reminding converts of their past is forbidden. (Mishnah, Bava Metzia 4:10)
+101|Orthodox
+102|Requires full acceptance of the commandments, circumcision, immersion and an Orthodox court.
+103|Conservative
+104|Requires study, a court, circumcision and immersion, with a less strict view of daily observance.
+105|Reform
+106|Centres on study and commitment. The individual rabbi decides whether the rituals are required or recommended. {16}
+107|In Israel
+108|Since a 2021 court ruling, Reform and Conservative conversions done in Israel count for citizenship. The Chief Rabbinate, which controls Jewish marriage, does not accept them. {17} {18} Check the current rules before acting.
+109|Why are Jews overrepresented in some fields?
+110|The gap is real. Jews make up about 0.2% of humanity and around 22% of Nobel laureates. {5} There is no official list of Jewish laureates: this count includes people with only one Jewish parent, whatever they believed. But most of humanity never had access to a research university, so the fairer comparison is within one country: about 2% of Americans and about 36% of American laureates. {5}
+111|History explains much of it. Here are the main explanations, with an honest label for how strong each one is.
+112|Reading as a religious duty
+113|Supported, still debated
+114|After the Temple fell in 70 CE, Jewish leaders pushed to make learning universal instead of keeping it to an elite. Economists Botticini and Eckstein argue that this moved Jews from farming to skilled city work. {12} Some historians dispute their reading of the evidence. {13}
+115|Life in cities
+116|Well documented
+117|By 1492 most Jews were literate town dwellers in crafts, trade and medicine. {12} When science and industry took off, they took off in cities.
+118|Doors that finally opened
+119|Emancipation in Europe and migration to America opened universities to people who were ready for them. By 1920 Columbia was almost 40% Jewish, and leading colleges then acted to cut the numbers. {8}
+120|Pressure and portable skills
+121|A minority facing expulsion invests in what it can carry: knowledge, professions, contacts. How far exclusion from land and guilds explains this is disputed. {14}
+122|A culture of argument
+123|Plausible, hard to measure
+124|Traditional study is done in pairs who challenge each other, and the Mishnah praises an argument for the sake of heaven. (Avot 5:17) That is good training for science and law.
+125|Genes
+126|Not established
+127|No accepted evidence shows that genes explain it. Outcomes differ sharply inside the same people: 64% of Reform Jews in the U.S. finished college, compared with 37% of the Orthodox. {10} That points to choices and surroundings.
+128|Most Jews are ordinary people, and many are poor
+129|33%
+130|of ultra-Orthodox families in Israel lived below the poverty line in 2023, compared with 14% of other Jews. {11}
+131|26%
+132|of American Jews had trouble paying for food, housing, medical care or other bills within a year. {9}
+133|10%
+134|of American Jews live in households earning under $30,000. The figure for all U.S. adults is 26%. {9}
+135|Every group stands out somewhere, and that is normal
+136|Most NBA players are Black, and nobody serious calls it a plot. The body is part of the story: height is largely inherited. But Black and white American men have almost the same average height, about 176 cm. {41} Black Americans do tend to have longer limbs for their height, {42} which probably helps. That alone does not explain the gap.
+137|In the decades before the Second World War, basketball was dominated by Jews. The first basket in NBA history was scored by a Jewish player, Ossie Schectman. {8} Sportswriters of the day claimed that Jews were naturally suited to the game.
+138|That was a poor explanation then, and the body alone is not enough today. Basketball was the sport of poor city neighbourhoods, and Jews lived there. Later Black Americans did, and built the greatest basketball culture on Earth. Champions come from a suitable body combined with place, access, role models and years of practice.
+139|The same holds for Vietnamese Americans in nail salons, a trade that began when an actress brought her manicurist to a refugee camp in 1975, or for Korean dry cleaners and Yemeni groceries. {30}
+140|With Jews and learning, the documented advantage is cultural and historical, with no proven physical one. In neither case is there a plot. Such an advantage is nothing to hide, to envy or to boast about.
+141|Jews and Nobel Prizes
+142|Share of world population
+143|Share of laureates
+144|Black Americans and the NBA
+145|Share of U.S. population
+146|Share of players
+147|Indian Americans and motels
+148|Share of motels owned
+149|Rounded figures. {5} {6} {7}
+150|False
+151|Nine old claims, and what the evidence says
+152|In a 2024 survey across 103 countries and territories, 46% of adults said that at least six of 11 negative statements about Jews were true or probably true. {27} The survey measures belief in stereotypes, not support for violence. Most of the ideas are far older than the internet.
+153|Jews use the blood of children
+154|England, 1144
+155|A boy named William was found dead near Norwich, and the Jews were falsely accused. The libel spread, and often led to mob violence. {20} Pope Innocent IV condemned the charge in 1247. {21} Jewish law forbids consuming any blood, even an animal's. The Nazis still used the lie. {20}
+156|The Jews killed Jesus
+157|Early Christian centuries
+158|Crucifixion was a Roman punishment carried out by Roman authority. Jesus and his first followers were Jews. In 1965 the Catholic Church rejected collective Jewish guilt. {22}
+159|Jews poisoned the wells
+160|The Black Death, 1348
+161|Jews were dying of the plague too. In 1348 Pope Clement VI urged church leaders to protect them against the charge. {21} The disease is caused by a bacterium.
+162|A secret council plans to rule the world
+163|The Protocols, Russia, early 1900s
+164|The Protocols are a forgery. In 1921 The Times of London showed they were copied from an 1864 satire about Napoleon III that never mentions Jews. {24} The meetings they describe never took place, and no such body ever existed.
+165|The Rothschilds own the banks
+166|A Paris pamphlet, 1846
+167|The author signed himself "Satan" and invented a story about Waterloo. Nathan Rothschild was not there, and no evidence shows that he tricked the market. {23} {26} The family bank really was the largest in the world in the 1800s. {136} That did not last: the Nazis took over its Vienna house, which was then sold. {137} The US Federal Reserve is not owned by anyone. {25} One rich Jewish family is not "the Jews".
+168|Today's Jews are really Khazars
+169|Popularised in the 20th century
+170|A 2013 study, using the largest dataset then available, compared 106 populations and found no sign of Khazar origin. {19} It would also say nothing about Jews from Yemen, Morocco or Iraq.
+171|Jews are loyal only to Israel
+172|An old charge in new clothes
+173|56% of adults surveyed believe this. {28} In the First World War about 100,000 Jews wore German uniform and about 12,000 of them died. {29} About 250,000 served in the US forces and about 40,000 in those of the British Empire. {138} Each fought for his own country, even against Jews on the other side. Like many diasporas, most Jews feel attached to another country and are citizens of their own.
+174|Jews are born good with money
+175|Medieval Europe
+176|This sounds like a compliment and works like an insult. Historian Julie Mell argues that professional lenders were a small elite among medieval Jews. {14} The poverty figures above speak for the present.
+177|"Chosen" means superior
+178|A misread verse
+179|In Jewish sources, being chosen means having more duties. The prophet Amos says it brings stricter judgment (3:2), and reminds Israel that God led other peoples out too (9:7).
+180|Four questions that expose a conspiracy theory
+181|Can anything disprove it?
+182|If every counter-argument becomes "proof" of the cover-up, it is not a theory. It is a closed loop.
+183|Does it contradict itself?
+184|Jews have been blamed for capitalism and communism, for keeping apart and for blending in.
+185|Does it say "the Jews"?
+186|Sixteen million people do not share one opinion, let alone one plan. Named people do specific things.
+187|Would you say it of another group?
+188|Swap in Catholics, Indians or doctors. If it now sounds absurd, it was absurd before.
+189|What about criticism of Israel?
+190|Criticising an Israeli government or its policies is legitimate, and Jews do it constantly. It turns into hatred of Jews when every Jew is blamed for it, or when the old myths above are reused with a new name.
+191|One human being was created first, for the sake of peace among people, so that no one could say to another: my father was greater than yours.
+192|Mishnah, Sanhedrin 4:5, about 1,800 years old
+193|Sources and limits
+194|Numbers are estimates and differ by who counts as Jewish. Translations of ancient texts are our own. Some links lead to news summaries or Wikipedia, which list the original studies. Where scholars disagree, the page says so.
+195|From a flawed world to a just one
+196|Many peoples told of a golden age that was lost. The prophets of Israel placed the good world ahead of us, as a task. From this grew the hope for a leader who would bring it about.
+197|The world is not yet as it should be
+198|Abraham argues
+199|הֲשֹׁפֵט כָּל הָאָרֶץ לֹא יַעֲשֶׂה מִשְׁפָּט
+200|Shall the judge of all the earth not do justice?
+201|Genesis 18:25
+202|Abraham demands justice even from God, and argues on behalf of the people of Sodom, who are not his own. This is the starting point: what happens in the world is not always what is right, and one may and should protest.
+203|Justice is a duty
+204|The law stands above the king
+205|צֶדֶק צֶדֶק תִּרְדֹּף
+206|Justice, justice you shall pursue.
+207|Deuteronomy 16:20
+208|Justice is not only a dream but a law: honest judges, no bribes, and protection for the stranger, the orphan and the widow. The king too is bound by the Torah and may not think himself above his brothers (Deuteronomy 17).
+209|A vision for all nations
+210|The prophets
+211|לֹא יִשָּׂא גוֹי אֶל גּוֹי חֶרֶב וְלֹא יִלְמְדוּ עוֹד מִלְחָמָה
+212|Nation shall not lift up sword against nation, nor learn war any more.
+213|Isaiah 2:4
+214|Isaiah and Micah describe days when nations stop fighting and swords become tools for work. The vision is for all of humanity, not only for Israel.
+215|Why a leader?
+216|Messiah means anointed
+217|וְשָׁפַט בְּצֶדֶק דַּלִּים
+218|He shall judge the poor with justice.
+219|Isaiah 11:4
+220|Kings were anointed with oil, and this is where the word messiah comes from. Many of them disappointed the prophets, and so hope grew for a different king, from the house of David, who would judge the poor fairly and not rule for his own sake.
+221|A human, not a god
+222|Maimonides
+223|לֹא יִהְיֶה שָׁם לֹא רָעָב וְלֹא מִלְחָמָה, וְלֹא קִנְאָה וְתַחֲרוּת
+224|There will be neither hunger nor war, neither envy nor rivalry.
+225|Mishneh Torah, Laws of Kings 12:5
+226|For Maimonides the messiah is flesh and blood and need not work miracles. The world will follow its natural course, without hunger, war or envy. He also writes plainly that the sages did not long for those days in order to rule the world. {103}
+227|Do not wait with folded hands
+228|Rabban Yohanan ben Zakkai
+229|אִם הָיְתָה נְטִיעָה בְּתוֹךְ יָדֶךָ וְיֹאמְרוּ לְךָ הֲרֵי לְךָ הַמָּשִׁיחַ, בּוֹא וּנְטַע אֶת הַנְּטִיעָה
+230|If you have a sapling in your hand and are told the messiah has come, go and plant the sapling.
+231|Avot de-Rabbi Natan, version B, 31
+232|Someone planting a tree who hears that the messiah has arrived should finish planting first. Orthodox Jews await a leader who will come. Many Reform Jews speak of a messianic age that people build together. {104}
+233|The danger in the hope
+234|This longing sustained Jews in hard times, but it also led to disasters when people believed the messiah was already here: the Bar Kokhba revolt in the 2nd century and Shabbetai Zvi in the 17th. {105} So the tradition hopes for redemption and distrusts anyone who declares himself the redeemer.
+235|Four ideas at the heart of Judaism
+236|Before the laws and the customs come four claims about human beings. Each is tied to a story or a practice that Jews repeat every week or every year.
+237|Freedom
+238|אָנֹכִי ה׳ אֱלֹהֶיךָ אֲשֶׁר הוֹצֵאתִיךָ מֵאֶרֶץ מִצְרַיִם מִבֵּית עֲבָדִים
+239|I am the Lord your God, who brought you out of Egypt, out of the house of slavery.
+240|Exodus 20:2
+241|The Ten Commandments open with a God who frees slaves, and not with the creation of the world. At Passover every person is asked to feel as if they had left Egypt themselves. The story later gave words to enslaved Black Americans and to the civil rights movement.
+242|Equal worth
+243|Created in the image of God
+244|וַיִּבְרָא אֱלֹהִים אֶת הָאָדָם בְּצַלְמוֹ
+245|God created the human being in his own image.
+246|Genesis 1:27
+247|The verse speaks of humanity, not of Jews. In the ancient Near East it was usually the king who was called the image of a god; here it is everyone. The Torah also demands one law for stranger and citizen (Leviticus 24:22). By the Talmud's count it warns 36 times about how the stranger is treated.
+248|Dignity for every rank
+249|The Sabbath
+250|לְמַעַן יָנוּחַ עַבְדְּךָ וַאֲמָתְךָ כָּמוֹךָ
+251|So that your male and female servant may rest as you do.
+252|Deuteronomy 5:14
+253|One day in seven, nobody is anybody's tool. Rest belongs to the owner, the servant, the foreigner and even the working animal, and the reason given is the memory of slavery. The weekly day off that much of the world enjoys has roots here.
+254|It can always be repaired
+255|Tikkun olam and teshuvah
+256|לֹא עָלֶיךָ הַמְּלָאכָה לִגְמוֹר, וְלֹא אַתָּה בֶן חוֹרִין לִבָּטֵל מִמֶּנָּה
+257|You need not finish the work, and you are not free to abandon it.
+258|Mishnah, Avot 2:16
+259|Teshuvah, return, means that a person can change at any age: admit, apologise, repair, act differently. Tikkun olam, repairing the world, began as a term for rabbinic rulings, some of them protecting the weak, gained mystical meaning in Kabbalah, and today stands for social responsibility.
+260|Ideals and reality
+261|These are ideals, and Jews have not always lived up to them. The Torah itself limits slavery and does not abolish it, and traditional law did not give women equal standing. Much of Jewish history is an argument about how to take these four ideas further.
+262|Places where the story happened
+263|Stones, deserts and synagogues on three continents. Scroll sideways or use the buttons.
+264|Photo
+265|Photos from Wikimedia Commons, cropped and resized. Each keeps its own licence.
+266|Jerusalem
+267|The Old City seen from the east. In the centre is the Temple Mount, which Muslims call al-Haram al-Sharif, with the Dome of the Rock. The city is holy to Jews, Christians and Muslims.
+268|The Western Wall, Jerusalem
+269|A supporting wall of the Temple compound that King Herod enlarged in the 1st century BCE. Jews have prayed beside it for centuries.
+270|Mount Sinai, Egypt
+271|Sunrise over the Sinai mountains. This is the traditional site of the giving of the Torah; nobody knows where the biblical Sinai was.
+272|Jericho
+273|A stone tower about 10,000 years old, thousands of years older than the story of Joshua.
+274|Tel Dan, Galilee
+275|The Israelite city gate. The stone that mentions the "House of David" was found at this site.
+276|Lachish
+277|The hill of the biblical city that the Assyrian king Sennacherib conquered in 701 BCE and showed on his palace walls.
+278|Qumran, Dead Sea
+279|The Dead Sea Scrolls were found in caves around here between 1947 and 1956.
+280|Masada
+281|Herod's desert fortress. Jewish rebels held out here after Jerusalem fell, until the Romans took it around 73 CE.
+282|Arch of Titus, Rome
+283|A Roman victory carving: Romans carry the menorah from the destroyed Temple in the triumph. A Jewish tradition sees the bearers as Jewish captives, but scholars identify them as Romans. {68}
+284|Capernaum, Sea of Galilee
+285|Remains of a synagogue usually dated to the 4th or 5th century.
+286|Toledo, Spain
+287|Built as a synagogue around 1200, with the arches of Islamic Spain, and later turned into the church of Santa María la Blanca.
+288|Worms, Germany
+289|The synagogue goes back to 1034. The Nazis destroyed it, and it was rebuilt in 1961. The young Rashi studied in this city.
+290|Djerba, Tunisia
+291|El Ghriba synagogue, in one of the oldest Jewish communities in North Africa. Pilgrims still come every year.
+292|Kochi, India
+293|The Paradesi Synagogue, built in 1568, with its glass lamps.
+294|What the New Testament and the Quran say about the Jewish root
+295|Christianity and Islam both grew from the faith of Abraham and the story of Israel, and their own scriptures say so. Jesus himself was born a Jew, lived as a Jew and died a Jew; Christianity became a separate religion only after him. {67}
+296|Christianity
+297|
+298|… for salvation is from the Jews.
+299|John 4:22
+300|Jesus, speaking to a Samaritan woman.
+301|… it is not you who support the root, but the root supports you.
+302|Romans 11:18
+303|Paul tells non-Jewish Christians not to look down on the Jews. He pictures them as branches grafted onto an olive tree.
+304|Don’t think that I came to destroy the law or the prophets. I didn’t come to destroy, but to fulfill.
+305|Matthew 5:17
+306|From the Sermon on the Mount.
+307|… whose is the adoption, the glory, the covenants, the giving of the law, the service, and the promises …
+308|Romans 9:4
+309|Paul lists what belongs to the Israelites, his own people.
+310|For centuries much of the Church taught that it had replaced Israel, and New Testament passages were used to justify persecution. A Vatican document of 2015 rejects that teaching and quotes Paul: the gifts and calling of God are irrevocable (Romans 11:29). {53}
+311|Islam
+312|إِنَّا أَنْزَلْنَا التَّوْرَاةَ فِيهَا هُدًى وَنُورٌ …
+313|We sent down the Torah, in which there is guidance and light …
+314|Quran 5:44
+315|The Torah is a revealed book in Islam.
+316|يَا بَنِي إِسْرَائِيلَ اذْكُرُوا نِعْمَتِيَ الَّتِي أَنْعَمْتُ عَلَيْكُمْ وَأَنِّي فَضَّلْتُكُمْ عَلَى الْعَالَمِينَ
+317|Children of Israel, remember My favour that I gave you, and that I preferred you above the worlds.
+318|Quran 2:47
+319|The words return in 2:122. Classical commentators generally explain "the worlds" as the peoples of that time. {52}
+320|قُولُوا آمَنَّا بِاللَّهِ وَمَا أُنْزِلَ إِلَيْنَا وَمَا أُنْزِلَ إِلَىٰ إِبْرَاهِيمَ وَإِسْمَاعِيلَ وَإِسْحَاقَ وَيَعْقُوبَ وَالْأَسْبَاطِ وَمَا أُوتِيَ مُوسَىٰ وَعِيسَىٰ …
+321|Say: We believe in God, and in what was sent down to us, and to Abraham, Ishmael, Isaac, Jacob and the tribes, and in what was given to Moses and Jesus …
+322|Quran 2:136
+323|A Muslim must honour the prophets of Israel.
+324|… وَإِلَٰهُنَا وَإِلَٰهُكُمْ وَاحِدٌ وَنَحْنُ لَهُ مُسْلِمُونَ
+325|… our God and your God is one, and to Him we submit.
+326|Quran 29:46
+327|From a verse on how to speak with Jews and Christians.
+328|Islam sees itself as restoring the original faith of Abraham, who according to the Quran was neither a Jew nor a Christian (3:67). The Quran also contains harsh verses about some Jews, which many commentators tie to particular people and conflicts.
+329|Coming first is not the same as being better.
+330|Judaism is the oldest of the three, and the others acknowledge the debt. Each still has its own truth claim, and none of these verses proves one faith right. They do show that hating Jews means cutting at a root shared by billions.
+331|New Testament quotations: World English Bible (public domain). {50} The Arabic text of the Quran is quoted from a standard edition; the renderings of its meaning are our own. {51}
+332|The Arab population is a mixture too
+333|Alongside descendants of long-settled residents came migrants from Egypt, Syria, the Hauran and other areas, and family names such as Masri, Halabi and Hourani keep that memory. {65} British records missed some of the arrivals, and scholars disagree about how many came. {66}
+334|Compared with whom? Why genetic proof is hard
+335|DNA does not carry the name of a people or a country. Every result is a comparison, so it is only as good as the group on the other side.
+336|Every percentage depends on the comparison
+337|"Levantine ancestry" means resemblance to a group the researchers chose to represent the Levant. Choose another group and the percentages move. That is why tests are repeated with several groups and methods.
+338|Names are younger than bones
+339|The first recorded use of "Palestinian" by Arabs of the land to describe themselves dates from 1898, and it spread after 1908. {61} So no ancient sample carries that label. A new name does not mean a new people, though: they had ancestors too, and ancient local ancestry is found among them as well. {59} No ancient bone is labelled "Ashkenazi" either.
+340|Bones from Judea are missing
+341|Of the 73 people in the 2020 study, only two were from the Iron Age. {59} In 2023, partial DNA was reported from two people in a First Temple period tomb near Jerusalem. {62} That is a start, not a sample.
+342|What about the Hasmoneans?
+343|No skeleton has been securely identified as Hasmonean. Bones from the Abba Cave in Jerusalem were linked to the last Hasmonean king, Mattathias Antigonus, but the identification is disputed. {63}
+344|A way round: the priests
+345|As early as 1997 a study in Nature, of 188 men, showed that kohanim differ from other Jews in markers on the Y chromosome. {146} A study from December 2026 found that about 45% of the kohanim tested share one male ancestor from around 850 BCE. A related branch turned up in ancient bones from Megiddo and Sidon. The statistical range is wide, 1291 to 440 BCE. The sample is small, and it does not prove descent from Aaron. {64}
+346|One witness among several
+347|DNA fits an origin in the Levant, but alone it does not reach Judea. The tie to Judea rests on inscriptions, coins, the Hebrew language, excavations and written sources.
+348|Mixture fits the story
+349|Jews are a people and not a race, so European ancestry among Ashkenazi Jews is what one would expect. They lived in Europe for more than a thousand years, married there and accepted converts. What needs explaining is the other part: ancestry from the Levant that has lasted through all those centuries. DNA cannot name Judea itself, but together with the written history and archaeology it points to ancestors who came from there.

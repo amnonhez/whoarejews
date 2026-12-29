@@ -1,0 +1,399 @@
+653|Scoperte, ricerca, cultura e comunità. Queste notizie sono scelte perché positive, ciascuna con un collegamento alla fonte. Non è il quadro completo dell’attualità.
+654|Aggiornato
+655|Alla data del
+656|Vai al contenuto
+657|Dichiarazione di accessibilità
+658|Questo sito è costruito perché possano usarlo anche le persone con disabilità, secondo lo standard israeliano 5568 e le WCAG 2.0 di livello AA.
+659|Che cosa è stato fatto: navigazione completa da tastiera con indicatore visibile, collegamento per saltare al contenuto, titoli ordinati, descrizioni delle immagini, contrasto sufficiente, adattamento a schermi stretti e testo ingrandito, e nessuna animazione per chi l’ha disattivata sul proprio dispositivo.
+660|Un pulsante di accessibilità a lato dello schermo ingrandisce il testo, sottolinea i collegamenti, ferma video e animazioni e mostra una descrizione scritta dei due filmati del sito.
+661|Come è stato verificato: con uno strumento automatico (axe) e da tastiera, il 29 dicembre 2026. Non è stato esaminato da un esperto di accessibilità abilitato.
+662|Limiti noti: i video si aprono su YouTube e i loro sottotitoli dipendono da chi li ha caricati. Anche i siti delle fonti esterne sono fuori dal nostro controllo.
+663|Hai trovato un problema? Raccontaci che cosa è successo, in quale parte del sito e su quale dispositivo: <bdi><a href="mailto:contact@whoarejews.com">contact@whoarejews.com</a></bdi>
+664|Privacy
+665|Questo sito non chiede dati personali e non ha registrazione, moduli, pubblicità, cookie o strumenti di tracciamento. La lingua scelta è salvata solo nel tuo browser.
+666|Il fornitore di hosting può conservare registri tecnici, come gli indirizzi IP, per sicurezza. I collegamenti ad altri siti, compreso YouTube, seguono le regole di quei siti.
+667|Se ci scrivi, il tuo indirizzo email serve solo per risponderti. Puoi chiederci di cancellare il messaggio.
+668|Idee
+669|L’anno
+670|Calendario e cielo
+671|Talmud e Cabala
+672|Tre libri
+673|Religioni sorelle
+674|Luoghi
+675|Storia
+676|Contro il razzismo
+677|Genetica
+678|Notizie
+679|Video
+681|Domande
+682|Glossario
+683|Indietro
+684|Avanti
+685|Un anno e una vita nell’ebraismo
+686|Scegli una festa. Le date sono calcolate in tempo reale dal calendario ebraico. Ogni festa comincia al tramonto della sera prima.
+687|Prossima data (di giorno)
+689|Il Capodanno ebraico. Si suona un corno d’ariete, si intingono mele nel miele e ciascuno ripensa a come si è comportato.
+691|Il Giorno dell’espiazione, il più santo. Un digiuno di 25 ore. Per tradizione, Dio non perdona un torto fatto a un’altra persona finché non le hai chiesto perdono.
+693|Una settimana di pasti in una capanna fragile, in ricordo del cammino nel deserto e in ringraziamento per il raccolto.
+695|Otto sere di candele per la riconsacrazione del Tempio dopo la rivolta dei Maccabei. Una festa minore per la legge religiosa, e molto popolare.
+697|Il Capodanno degli alberi. Si piantano alberi e si mangia frutta, e oggi molti ne fanno una giornata per l’ambiente.
+699|La storia di Ester, che fermò un piano per uccidere gli ebrei di Persia. Costumi, rumore, doni di cibo e doni ai poveri.
+700|Pesach
+701|L’uscita dall’Egitto, raccontata in un pasto familiare chiamato seder. Per una settimana la matzah sostituisce il pane.
+703|Il dono della Torah al Sinai. Molti studiano tutta la notte e mangiano latticini.
+705|Un digiuno di lutto per la distruzione dei due Templi di Gerusalemme.
+706|Dalla nascita al ricordo
+707|Nascita
+708|I maschi sono tradizionalmente circoncisi l’ottavo giorno. Le femmine ricevono il nome in sinagoga o in una festa di famiglia.
+709|Il passaggio all’età adulta
+710|Bar mitzvah a 13 anni per i ragazzi, bat mitzvah a 12 o 13 per le ragazze. Da allora rispondono delle proprie azioni.
+711|Matrimonio
+712|La coppia sta sotto un baldacchino, la chuppah. Si rompe un bicchiere per ricordare la perdita anche in un giorno felice.
+713|Morte
+714|La sepoltura è rapida e semplice. La famiglia resta a casa sette giorni, la shiva, e la comunità va da lei.
+715|Qui prima degli Stati e delle nazioni
+716|3.200 anni in venti tappe
+717|Muoviti con i pulsanti o scegli una data.
+718|ca. 1208 a.C.
+719|Israele entra nei documenti
+720|Una pietra egizia menziona un popolo chiamato Israele a Canaan. {31}
+721|586 a.C.
+722|Cade il Primo Tempio
+723|Babilonia distrugge Gerusalemme e deporta gran parte della sua élite. L’ebraismo comincia a imparare a vivere senza uno Stato.
+724|538 a.C.
+725|Il ritorno da Babilonia
+726|La Persia permette agli esuli di tornare, e si costruisce un Secondo Tempio. Molti restano a Babilonia, che diventa un grande centro ebraico.
+727|167 a.C.
+728|La rivolta dei Maccabei
+729|Gli ebrei insorgono contro un re seleucide che aveva vietato la loro religione. Chanukkah lo ricorda.
+730|70 d.C.
+731|Cade il Secondo Tempio
+732|Roma schiaccia una rivolta e brucia il Tempio. Preghiera e studio prendono il posto dei sacrifici.
+734|La rivolta di Bar Kokhba
+735|Un’ultima insurrezione contro Roma finisce in disastro. La vita ebraica si sposta in Galilea e nella diaspora.
+737|La Mishnah
+738|Rabbi Giuda il Principe raccoglie la legge orale in una sola opera.
+740|Il Talmud babilonese
+741|Generazioni di discussioni nelle accademie dell’odierno Iraq sono raccolte nel libro centrale dell’ebraismo rabbinico.
+743|Fioritura nella Spagna musulmana
+744|Poeti, medici, scienziati e funzionari ebrei scrivono in arabo e in ebraico. La vita sotto il dominio musulmano portava insieme protezione e uno status giuridico inferiore, e a volte violenza.
+746|Massacri in Renania
+747|Bande di crociati uccidono migliaia di ebrei a Worms, Magonza e in altre città.
+749|Espulsi dall’Inghilterra
+750|Edoardo I ordina a tutti gli ebrei di andarsene. {44} La Francia e altre terre seguono nei secoli successivi. {45}
+752|Espulsi dalla Spagna
+753|A una delle più grandi comunità ebraiche si danno quattro mesi per partire. {45} Molti trovano rifugio nell’Impero ottomano e in Nord Africa.
+755|I primi ebrei di New York
+756|Ventitré profughi dal Brasile sbarcano a Nuova Amsterdam. Il governatore li vuole fuori, ma restano.
+758|Nasce il chassidismo
+759|In Europa orientale il Baal Shem Tov insegna gioia e vicinanza a Dio alla gente comune, non solo ai dotti.
+761|Cittadini di Francia
+762|La Francia rivoluzionaria concede ai suoi ebrei pari diritti. {44} Altri paesi seguono lentamente.
+764|Pogrom nell’Impero russo
+765|Cominciano ondate di violenza di massa. Nei decenni seguenti circa due milioni di ebrei partono, la maggior parte per l’America.
+767|Il primo Congresso sionista
+768|Theodor Herzl riunisce delegati a Basilea per ottenere un focolare nazionale per gli ebrei.
+770|La Shoah
+771|La Germania nazista e i suoi complici assassinano sei milioni di ebrei, circa due terzi degli ebrei d’Europa. Vengono assassinati anche rom, persone con disabilità, polacchi, prigionieri sovietici e altri.
+773|Lo Stato d’Israele
+774|Israele nasce dopo un voto dell’ONU sulla spartizione, e gli Stati vicini lo invadono. Circa 700.000 palestinesi fuggono o sono espulsi. {46} Nei decenni seguenti centinaia di migliaia di ebrei lasciano i paesi arabi o ne sono cacciati. {47}
+776|Il 7 ottobre e la guerra di Gaza
+777|Assalitori guidati da Hamas uccidono circa 1.200 persone in Israele e prendono 251 ostaggi. La guerra che è seguita ha ucciso decine di migliaia di palestinesi, civili e combattenti, anche secondo la stima dell’esercito israeliano. {48}
+778|Dove vivono gli ebrei oggi
+779|Scegli un paese. Dati di gennaio 2024. {1}
+780|L’unico paese a maggioranza ebraica. Circa un quinto dei suoi cittadini è arabo.
+781|Grandi comunità a New York e dintorni, Los Angeles e Miami. La maggior parte è riformata, conservative o senza affiliazione.
+782|La più grande comunità dell’Europa occidentale. Molte famiglie vennero da Algeria, Marocco e Tunisia.
+783|Concentrata a Toronto e Montréal, con una solida rete di scuole ebraiche.
+784|Gli ebrei furono riammessi negli anni 1650. La maggior parte vive a Londra e a Manchester.
+785|La più grande comunità dell’America Latina. Alcuni immigrati divennero i «gauchos ebrei» delle colonie agricole.
+786|Ricostruita dopo il 1990, in gran parte da immigrati dell’ex Unione Sovietica.
+787|Un tempo una delle più grandi comunità al mondo. La maggior parte partì quando l’Unione Sovietica aprì le porte.
+788|Casa di molti sopravvissuti alla Shoah e dei loro discendenti, soprattutto a Melbourne e Sydney.
+789|Recife ebbe la prima sinagoga delle Americhe, nel Seicento.
+790|Venti persone da conoscere
+791|Erano d’accordo su pochissimo. Alcune erano devote, altre lasciarono la religione, e una fu espulsa dalla propria comunità.
+792|Scienza
+793|Pensiero
+794|Arti
+795|Vita pubblica
+798|Rabbino delle terre del vino francesi, il cui commento limpido apre ancora la Bibbia e il Talmud ai principianti.
+800|Filosofo, codificatore della legge ebraica e medico di corte al Cairo. Scrisse per lo più in arabo.
+803|Espulso dalla comunità ebraica di Amsterdam per le sue idee. Un fondatore della filosofia moderna.
+806|Fuggì dalla Germania nazista e scrisse studi fondamentali sul totalitarismo.
+809|Fondò la psicoanalisi a Vienna. Molte sue tesi sono discusse; la sua influenza no.
+812|Ha cambiato il modo in cui comprendiamo spazio, tempo e gravità.
+815|Dimostrò un teorema al centro della fisica moderna, insegnando all’inizio senza stipendio perché donna.
+818|Le sue immagini a raggi X furono decisive per scoprire la struttura del DNA.
+821|Sviluppò il primo vaccino efficace contro la polio e non lo brevettò.
+824|Esclusa dalle università italiane dalle leggi razziali, lavorò nella sua camera da letto. Premio Nobel, 1986.
+827|Nata in una famiglia povera di Gerusalemme. Ha mappato il ribosoma. Premio Nobel, 2009.
+830|Impiegato di assicurazioni a Praga, i cui racconti hanno dato un nome a un intero tipo di incubo.
+833|Dipinse gli amanti in volo e i violinisti della sua città natale in Bielorussia.
+836|La sua poesia di benvenuto ai migranti è collocata alla Statua della Libertà.
+839|Figlio di immigrati, unì il jazz e la musica da concerto.
+842|Stella canora del cinema egiziano, nata in una famiglia ebraica del Cairo. Più tardi si convertì all’islam.
+845|Poeta e cantante di Montréal che per tutta la vita attinse alla preghiera della sinagoga.
+848|Prima ministra d’Israele dal 1969 al 1974 e una delle prime donne a guidare uno Stato moderno.
+851|Vinse cause storiche per la parità dei diritti prima di entrare nella Corte Suprema degli Stati Uniti.
+854|Stella del baseball che rifiutò di lanciare in una partita delle World Series del 1965 perché cadeva di Yom Kippur.
+855|Vero o falso?
+856|Dieci affermazioni. Quante ne indovinerai?
+857|Vero
+858|Esatto.
+859|Non proprio.
+860|Ne hai indovinate {s} su {n}.
+861|Ricomincia
+862|Tutti gli ebrei credono in Dio.
+863|Molti sono laici. L’identità ebraica può essere famiglia, cultura e storia.
+864|Gesù era ebreo.
+865|Gli storici concordano: nacque ebreo, visse e insegnò da ebreo, e morì ebreo. {67}
+866|Gli ebrei sono una razza.
+867|Ci sono ebrei di ogni colore della pelle, e ci si unisce con la conversione.
+868|Chiunque può chiedere di diventare ebreo.
+869|Non serve alcuna ascendenza. Servono studio, tempo e un tribunale rabbinico.
+870|I Protocolli dei Savi di Sion sono un documento trapelato.
+871|Sono un falso, smascherato nel 1921. {24}
+872|La maggior parte degli ebrei del mondo vive negli Stati Uniti.
+873|La quota maggiore, circa il 46%, vive in Israele. {2}
+874|Oggi ci sono meno ebrei che nel 1939.
+875|Circa 15,8 milioni all’inizio del 2025, 16,6 milioni allora. {3} {4}
+876|Chanukkah è il giorno ebraico più santo.
+877|È Yom Kippur. Chanukkah è una festa minore diventata popolare.
+878|Per secoli molti ebrei hanno parlato arabo in casa.
+879|Il giudeo-arabo era la lingua di comunità dal Marocco all’Iraq.
+880|Kasher significa benedetto da un rabbino.
+881|Significa conforme alle regole alimentari. Un rabbino può sorvegliare, ma nessuna benedizione rende kasher un cibo.
+882|Domande che non si osa fare
+883|Perché alcuni ebrei evitano il maiale?
+884|La Torah permette solo animali che ruminano e hanno lo zoccolo spaccato. Gli ebrei osservanti separano anche carne e latte. La ragione indicata è santità e disciplina. Le spiegazioni sanitarie sono arrivate dopo.
+885|Che cosa pensano gli ebrei di Gesù?
+886|L’ebraismo non lo vede come messia né come divino. Nacque ebreo e morì ebreo, e molti ebrei lo considerano un maestro ebreo del suo tempo.
+887|Gli ebrei credono nel paradiso e nell’inferno?
+888|Ci sono tradizioni su un mondo a venire e sulla risurrezione, ma poca dottrina fissa. Il peso è su come si agisce in questa vita.
+889|E il messia?
+890|Gli ebrei tradizionali attendono una guida umana che porterà la pace. Molti ebrei liberali parlano di un’era migliore che le persone devono costruire da sé.
+891|Perché alcuni portano cappelli neri e cappotti lunghi?
+892|È l’abito di alcuni gruppi ultraortodossi, conservato dall’Europa orientale. La maggior parte degli ebrei si veste come tutti gli altri.
+893|Il sionismo è la stessa cosa dell’ebraismo?
+894|No. Ma i due sono strettamente legati. Da circa 2.000 anni gli ebrei pregano di tornare nella Terra d’Israele: tre volte al giorno nella preghiera dell’Amidah, e alla fine del pasto di Pesach, «L’anno prossimo a Gerusalemme». {99} Il sionismo è il movimento moderno, dalla fine dell’Ottocento, che trasformò questa speranza in un programma politico di autodeterminazione ebraica nella Terra d’Israele. La grande maggioranza degli ebrei sente il legame: in un sondaggio del 2020, l’82% degli ebrei statunitensi ha detto che avere a cuore Israele è una parte essenziale o importante dell’essere ebrei. {100} Prima del 1948 molti ebrei si opponevano al sionismo come movimento, per ragioni religiose o politiche: molti rabbini haredi, il movimento riformato e i socialisti ebrei. Il movimento riformato ha poi accolto l’idea di uno Stato ebraico. {101} Oggi gli oppositori sono una minoranza. {102} Ci sono anche molti sionisti che non sono ebrei.
+895|Un ebreo può sposare una persona non ebrea?
+896|È comune in molti paesi. I rabbini ortodossi e conservative non celebrano questi matrimoni; molti rabbini riformati sì.
+897|Le donne possono essere rabbini?
+898|Sì nelle correnti riformata, conservative e altre liberali. La maggior parte delle comunità ortodosse dice no, anche se alcune oggi ordinano donne con titoli diversi.
+899|Perché gli ebrei sono odiati da così tanto tempo?
+900|Erano spesso la minoranza visibile che manteneva la propria fede. Accuse religiose, invidia economica, nazionalismo e teoria della razza si aggiunsero a turno. Cambiava l’etichetta, restava il bersaglio. Nulla di tutto questo dipendeva da una colpa degli ebrei.
+901|Come si visita una sinagoga?
+902|Scrivi in anticipo, perché molte hanno misure di sicurezza. Vesti in modo sobrio; agli uomini di solito viene offerto un copricapo. Non usare il telefono di sabato. Gli ospiti sono normalmente benvenuti.
+903|Cerca una parola
+904|Nessun risultato. Prova un’altra parola.
+906|Trasferirsi in Israele; anche, essere chiamati alla lettura della Torah.
+907|Antisemitismo
+908|Odio verso gli ebrei. La parola si diffuse in Germania nel 1879.
+910|La vita ebraica fuori dalla Terra d’Israele.
+912|Un quartiere dove gli ebrei erano costretti a vivere. La parola viene da Venezia, 1516.
+914|La legge ebraica, dalla parola che significa camminare.
+915|Chassidismo
+916|Un movimento devoto fatto di preghiera, gioia e una guida spirituale.
+917|Cabala
+918|La tradizione mistica ebraica.
+920|Una preghiera che loda Dio, detta da chi è in lutto. Non nomina mai la morte.
+921|Kippah
+922|Un piccolo copricapo, segno di rispetto davanti a Dio.
+923|Kasher
+924|Adatto a essere mangiato secondo la legge alimentare ebraica.
+926|La lingua giudeo-spagnola degli ebrei sefarditi.
+928|Il candelabro a sette bracci del Tempio. Quello di Chanukkah ne ha nove.
+930|Un piccolo astuccio sullo stipite con versetti della Torah.
+932|Racconti e letture rabbiniche che colmano i vuoti della Bibbia.
+934|Un bagno rituale.
+936|I dieci adulti necessari per la preghiera comune; nella prassi ortodossa contano solo gli uomini.
+938|Un precetto; nel parlare quotidiano, una buona azione.
+940|Un attacco di massa contro gli ebrei. Una parola russa.
+941|Rabbino
+942|Un insegnante e un’autorità giuridica, non un sacerdote.
+944|Il giorno del riposo, dal tramonto del venerdì al sabato sera.
+946|Un corno d’ariete suonato a Capodanno.
+947|Sinagoga
+948|Una casa di preghiera, studio e incontro.
+950|Uno scialle da preghiera con frange annodate.
+952|Piccole scatole di cuoio con versetti della Torah, indossate nella preghiera del mattino nei giorni feriali.
+954|Dare a chi ha bisogno. La parola significa giustizia: è un dovere e non un favore.
+956|La lingua germanica degli ebrei ashkenaziti, scritta in lettere ebraiche.
+957|Date, biografie e definizioni di base seguono le normali opere di riferimento e non hanno una nota a parte.
+958|Informazioni sul sito
+959|<b>Amnon Hezkiya</b> ha avviato questo sito e ne è responsabile. È un progetto privato, nato come servizio pubblico e senza scopo di lucro. Non ha pubblicità, non vende nulla e non raccoglie donazioni. Su Instagram: <bdi dir="ltr"><a href="https://www.instagram.com/thetruthspeaksforitselfs/" rel="me noopener">@thetruthspeaksforitselfs</a></bdi>
+960|<b>Lo scopo.</b> Spiegare chi sono gli ebrei e che cos’è l’ebraismo, e mettere i miti comuni alla prova dei fatti.
+961|<b>Le fonti.</b> Le affermazioni principali hanno fonti numerate. Dove gli studiosi non concordano, il sito lo dice. Alcune fonti sono articoli di giornale ed enciclopedie, e le sostituiamo quando ne troviamo di migliori.
+962|<b>Che cosa bisogna sapere.</b> Il sito non è stato rivisto da esperti esterni, e le traduzioni non sono state rilette da professionisti. Per questo le fonti sono aperte alla verifica di chiunque.
+963|<b>Hai trovato un errore?</b> Scrivi a <a href="mailto:contact@whoarejews.com">contact@whoarejews.com</a> e includi un collegamento alla tua fonte. Le correzioni importanti saranno elencate qui.
+964|Correzioni
+965|29 dicembre 2026
+968|Negazione della Shoah, tre leggende complottiste, una teoria e una storia raccontata di rado. Apri un tema per leggere.
+969|La negazione della Shoah
+970|La Shoah è uno degli eventi meglio documentati della storia. {139} La Germania nazista e i suoi collaboratori assassinarono circa sei milioni di ebrei. {140}
+971|Come conosciamo il numero?
+972|Nessun singolo documento nazista conta tutte le vittime. La cifra è calcolata dagli archivi tedeschi e dai dati sulla popolazione prima e dopo la guerra. {140}
+973|Come furono assassinati?
+974|Circa 2,7 milioni furono uccisi in cinque centri di sterminio, la maggior parte con il gas. Circa due milioni furono fucilati. {140} Gli altri morirono nei ghetti, nei campi e in altre uccisioni.
+975|Che cosa scrissero gli stessi assassini?
+976|A Norimberga l’accusa si basò soprattutto su documenti scritti dai tedeschi. Tra questi il protocollo della conferenza di Wannsee e i rapporti delle Einsatzgruppen, le unità mobili di sterminio. {141}
+977|Perché mancano alcune prove?
+978|Perché gli assassini le distrussero. Nel 1942–1944 cancellarono fosse comuni in migliaia di luoghi. Nel 1943 Himmler disse ai generali delle SS che lo sterminio sarebbe rimasto segreto e mai messo per iscritto. {139}
+979|Ci sono i nomi?
+980|Sì. Nel novembre 2025 Yad Vashem ha comunicato di aver identificato i nomi di cinque milioni di vittime. {142}
+981|Che cosa accadde quando se ne discusse in tribunale?
+982|David Irving citò la storica Deborah Lipstadt per diffamazione. Nel 2000 perse, e il tribunale britannico stabilì che era un attivo negazionista della Shoah. {139}
+983|Come si riconosce la negazione?
+984|Non sempre dice «non è mai successo». A volte riduce il numero, dice che tutti morirono di malattia o chiama falso il diario di Anna Frank. {139} Chiedere come fanno gli storici a saperlo è legittimo. Ignorare la risposta è un’altra cosa.
+985|Ci furono anche altre vittime
+986|I nazisti assassinarono anche milioni di non ebrei, tra cui prigionieri di guerra sovietici, polacchi, rom e persone con disabilità. {140}
+987|L’accusa del sangue
+988|L’affermazione che gli ebrei uccidano bambini per usarne il sangue è una menzogna. Costa vite da quasi 900 anni. {20}
+990|Un ragazzo di nome Guglielmo fu trovato morto in Inghilterra, e gli ebrei furono accusati di omicidio rituale. {20} Da lì il racconto si diffuse in Europa.
+991|Trento, 1475
+992|Scomparve un bambino di due anni. Gli ebrei della città furono arrestati, torturati fino alla confessione e bruciati. Il bambino, Simonino, fu venerato come santo, e la Chiesa tornò sui suoi passi solo nel 1965. {20}
+993|Che cosa dissero i papi?
+994|Già nel 1247 papa Innocenzo IV condannò l’accusa. {21} Non bastò a fermarla.
+995|Il processo Beilis
+996|Nel 1911 Menachem Mendel Beilis fu accusato di aver ucciso un ragazzo nella Russia zarista. Nel 1913 fu assolto. {20}
+997|Il sangue versato davvero
+998|A Kishinev nel 1903 furono uccisi quasi 50 ebrei. A Kielce, in Polonia, nel 1946, 42 furono uccisi dopo che un bambino era sparito per due giorni ed era tornato a casa. {20}
+999|È ancora qui
+1000|Nel 1934 il giornale nazista Der Stürmer dedicò un intero numero a questa calunnia. Nel 2003 comparve in una serie televisiva trasmessa in Siria e in Libano. {20}
+1001|E che cosa dice la legge ebraica?
+1002|Esattamente il contrario. La Torah vieta di mangiare sangue (Levitico 17), ed è per questo che la carne kasher viene salata per estrarlo. E l’omicidio è vietato nei Dieci Comandamenti.
+1003|I Protocolli dei Savi di Sion
+1004|Un testo falsificato che si spaccia per il verbale di riunioni segrete. Non ci furono riunioni simili, né «Savi di Sion». {24}
+1005|Dove cominciò?
+1006|Il testo apparve per la prima volta nel 1903 su Znamja, un giornale di San Pietroburgo. {24}
+1007|Da che cosa fu copiato?
+1008|Gran parte viene da una satira di Maurice Joly, pubblicata nel 1864. Il libro attaccava Napoleone III, e non vi compaiono ebrei. {24}
+1009|Quando fu smascherato?
+1010|Nel 1921 il Times di Londra dimostrò la copiatura e parlò di un falso grossolano. {24}
+1011|Perché continuò a diffondersi?
+1012|In America Henry Ford distribuì un libro basato su di esso. In Germania la casa editrice del partito nazista ne aveva pubblicate 22 edizioni entro il 1938. {24}
+1013|E in tribunale?
+1014|Nel 1934 un tribunale sudafricano giudicò diffamatorio un documento simile. Nel 1935 un tribunale di Berna multò nazisti locali che avevano distribuito i Protocolli. {24}
+1015|E oggi?
+1016|Il testo viene aggiornato di continuo. Nuove versioni incolpano gli ebrei degli attentati dell’11 settembre e del Covid. {24}
+1017|Perché convince?
+1018|Perché è vago. Non ha nomi, date o luoghi che si possano verificare, quindi si può appiccicare a qualsiasi crisi.
+1019|La famiglia Rothschild
+1020|Una vera famiglia di banchieri trasformata in leggenda. Ecco come distinguere i fatti dal racconto.
+1021|Chi erano?
+1022|Mayer Amschel Rothschild veniva dal ghetto di Francoforte. I suoi cinque figli dirigevano banche a Francoforte, Londra, Parigi, Vienna e Napoli.
+1023|Che cosa è vero?
+1024|Nell’Ottocento era la più grande banca del mondo. {136} La famiglia prestava denaro ai governi, e aveva influenza.
+1025|Che cosa fu inventato?
+1026|La storia secondo cui Nathan Rothschild fece fortuna grazie a notizie anticipate su Waterloo. Viene da un libello del 1846 il cui autore si firmava «Satana». Nathan non era a Waterloo, e non si è trovata alcuna prova di un inganno. {23}
+1027|Controllano le banche centrali?
+1028|No. La Federal Reserve statunitense non appartiene a nessuno. {25} E le banche Rothschild non sono membri della Federal Reserve Bank di New York. {26}
+1029|Che ne è stato della famiglia?
+1030|Il suo potere svanì. Dopo l’annessione dell’Austria alla Germania nel 1938 i nazisti presero la banca di Vienna, che fu venduta a una società tedesca. {137}
+1031|Perché proprio loro?
+1032|C’erano altre potenti dinastie bancarie, come Baring e Morgan. Nessuno dice per questo che i cristiani governano il mondo. Quando una famiglia rappresenta un intero popolo, non è più critica alle banche.
+1033|La teoria dei cazari
+1034|La tesi: gli ebrei europei non discenderebbero dagli antichi ebrei ma dai cazari, un popolo della steppa. Le prove non la sostengono. {19}
+1035|Chi erano i cazari?
+1036|Un popolo di cavalieri che dominò tra il Mar Nero e il Mar Caspio, all’incirca dal VII al X secolo.
+1037|Si convertirono all’ebraismo?
+1038|Molti accettano che lo fecero i sovrani, e forse anche altri. Nel 2013 lo storico Shaul Stampfer ha sostenuto che non accadde mai: i testi affidabili dell’epoca non ne parlano, e non ci sono prove archeologiche. {143}
+1039|Che cosa dice il DNA?
+1040|Uno studio del 2013 confrontò 106 popolazioni e non trovò alcun segno di origine cazara tra gli ebrei ashkenaziti. {19}
+1041|Allora da dove vengono gli ebrei ashkenaziti?
+1042|Gli studi indicano radici in Medio Oriente {55} e una notevole mescolanza con popolazioni europee. {58}
+1043|E gli altri ebrei?
+1044|La teoria non ha nulla da dire sugli ebrei di Iraq, Yemen, Marocco o Iran.
+1045|E se si fossero convertiti?
+1046|Non cambierebbe nulla. Nell’ebraismo un convertito è ebreo a tutti gli effetti, e lo sono anche i figli di una donna convertita. Un popolo a cui ci si può unire non è una razza.
+1047|Gli ebrei dei paesi arabi
+1048|Prima del 1948 quasi 900.000 ebrei vivevano nei paesi arabi. Oggi ne restano poche migliaia. {47}
+1049|Da quanto tempo erano lì?
+1050|In Iraq, da circa 2.600 anni. {144} Comunità ebraiche vivevano in Medio Oriente e Nord Africa molto prima dell’islam.
+1051|Quanti, e dove?
+1052|Prima del 1948 c’erano oltre 250.000 ebrei in Marocco, circa 140.000 in Algeria, 135.000 in Iraq, 100.000 in Tunisia, 75.000 in Egitto, 60.000 in Yemen, 38.000 in Libia e 30.000 in Siria. {47}
+1053|Come vivevano?
+1054|Ci furono periodi di lavoro comune in arabo, nella musica, nella medicina e nel commercio. Ci furono anche status giuridico inferiore, umiliazioni e attacchi di massa. Entrambe le cose sono vere, ed entrambe variavano secondo luogo e periodo.
+1055|La violenza
+1056|Nel Farhud, a Baghdad nel giugno 1941, furono assassinati tra 150 e 180 ebrei. {145} Nel 1947 circa 70 furono uccisi ad Aleppo. Nel 1948 ci furono pogrom anche a Oujda e Jerada, in Marocco. {47}
+1057|Come se ne andarono?
+1058|Nel 1950–1951 quasi 120.000 ebrei lasciarono l’Iraq, perdendo cittadinanza e beni. {144} La maggior parte degli ebrei d’Egitto partì dopo la crisi di Suez del 1956. {47}
+1059|Espulsi o per scelta?
+1060|Dipende da dove e quando. Ci furono persecuzione, discriminazione e miseria, e ci fu anche un desiderio religioso o sionista di Israele. {47} Gli storici non concordano su quanto pesasse ciascuno.
+1061|Dove andarono?
+1062|Circa 600.000 arrivarono in Israele e circa 200.000 andarono in Francia. In Israele molti furono alloggiati in tende e campi di transito e subirono discriminazioni. Oggi più della metà degli ebrei d’Israele discende da loro. {47}
+1063|E i palestinesi?
+1064|Nel 1948 circa 700.000 palestinesi fuggirono o furono espulsi. {46} La sofferenza di un popolo non cancella quella di un altro, e si possono raccontare entrambe le storie.
+1065|Riconosci lo schema
+1066|Otto frasi inventate. È un’affermazione verificabile o uno schema da teoria del complotto? Esistono anche complotti veri. La differenza sono le prove.
+1067|Si può verificare
+1068|Schema complottista
+1069|Giusto.
+1070|Ne hai riconosciute {s} su {n}.
+1071|Il consiglio ha deciso in segreto di chiudere la fabbrica. Il verbale è arrivato a un giornale.
+1072|Ci sono persone, una decisione e un documento. Si può verificare se il documento è autentico.
+1073|I media smentiscono? È proprio la prova che sono coinvolti.
+1074|Ogni smentita diventa una prova. Nulla potrebbe mai confutare un’affermazione del genere.
+1075|Un’indagine ha accertato che tre funzionari hanno preso tangenti.
+1076|Persone precise, un atto preciso e prove esaminate. Ecco come appare un vero complotto una volta scoperto.
+1077|Ci sono loro dietro il capitalismo e il comunismo.
+1078|L’affermazione si contraddice, e «loro» non è il nome di nessuno.
+1079|Tutti i medici sanno la verità e tacciono.
+1080|Milioni di persone non mantengono un unico segreto. La parola «tutti» è un segnale d’allarme.
+1081|L’azienda farmaceutica ha nascosto i risultati dei test, secondo email depositate in tribunale.
+1082|Un’accusa grave, ma c’è una fonte che si può leggere.
+1083|Chiedo solo perché non ci è permesso parlarne.
+1084|Un’accusa senza un’affermazione. Chi parla non dice mai che cosa è successo, quindi non si può verificare.
+1085|Quel banchiere è ebreo, quindi è chiaro chi controlla il denaro.
+1086|Un salto da una persona a un popolo intero. La religione di un uomo non prova nulla su milioni di altri.
+1087|Sotto i nostri piedi
+1088|Un viaggio animato nelle gallerie, attraverso cinque strati della Terra d’Israele. Ogni strato lega passato e futuro. 1:43 minuti, con musica e scritte, senza narrazione.
+1089|Che cosa mostra il filmato, in testo
+1090|Gerusalemme oggi. Il terreno si apre e la camera scende in una galleria di roccia.
+1091|Ein Gedi, circa 1.700 anni fa: un rotolo così bruciato da sembrare un pezzo di carbone. Nel 2016 è stato letto con uno scanner, senza aprirlo.
+1092|Masada, circa 2.000 anni fa: un seme di dattero sotto le rovine. Nel 2005 è stato piantato ed è diventato un albero.
+1093|Ketef Hinnom, circa 2.600 anni fa: la benedizione sacerdotale su un minuscolo amuleto d’argento. I genitori la usano ancora per benedire i figli.
+1094|Galleria di Siloe, circa 2.700 anni fa: due squadre scavarono l’una verso l’altra e si incontrarono. Oggi quasi il 90% delle acque reflue trattate di Israele torna all’irrigazione.
+1095|Lachis, circa 3.700 anni fa: un pettine contro i pidocchi, con la più antica frase completa trovata in un alfabeto. Da questo alfabeto nacquero gli alfabeti ebraico, greco, latino e arabo.
+1096|Il finale: «Più si scende, più lontano si vede. E che cosa troveranno di noi tra duemila anni?» Il viaggio è immaginario. I reperti sono reali; i disegni sono illustrazioni.
+1097|Attiva l’audio
+1098|Disattiva l’audio
+1099|Pausa
+1100|Riproduci
+1101|Vai al sito
+1102|Tutta la storia in mille punti. 1:23 minuti, con musica e scritte, senza narrazione.
+1103|Mille punti rappresentano mille persone. Due sono rossi: gli ebrei.
+1104|Il nome «Israele» inciso nella stele di Merneptah, circa 3.200 anni fa.
+1105|Fotografie da Gerusalemme, Djerba, Toledo, Worms e Kochi.
+1106|Il numero di ebrei nel mondo: 16,6 milioni nel 1939, 11 milioni nel 1945, 15,8 milioni nel 2025.
+1107|Quattro idee: libertà, uguaglianza, dignità e riparazione.
+1108|«Un popolo, non una razza»: una persona di qualsiasi origine può convertirsi e unirsi.
+1109|460 dei mille punti cambiano colore: in un sondaggio del 2024 il 46% degli adulti ha accettato almeno sei di 11 affermazioni negative sugli ebrei.
+1110|Un’idea con più letture
+1111|Il profeta Amos lega l’elezione a un giudizio più severo (3:2) e ricorda a Israele che Dio ha fatto uscire anche altri popoli (9:7). Gli ebrei non si sono mai accordati su un solo significato. Molti vi vedono un patto che porta doveri. Giuda Levita pensava che gli ebrei avessero un dono spirituale innato, e Maimonide lo respinse. {134} Nel Novecento Mordecai Kaplan abbandonò del tutto l’idea. {148}
+1112|La più antica traccia di ebrei in Tunisia viene dalla Cartagine romana, circa 500 anni prima della conquista araba. {72} Un cimitero ebraico è stato scoperto vicino alla città, {71} e a Hammam-Lif un’antica sinagoga con un’iscrizione latina. {150}
+1113|Un concilio tenuto a Elvira, all’inizio del IV secolo, cercò di limitare i contatti tra ebrei e cristiani, segno che vivevano fianco a fianco. Una lapide di Mérida è datata a volte al II secolo, ma si discute se sia ebraica. {92}
+1114|Spiegazioni più chiare su accusa del sangue, Protocolli, famiglia Rothschild e doppia lealtà. Fonti deboli sostituite e tutte le fonti classificate. Aggiunte sette pagine tematiche e un quiz sulle teorie del complotto. La voce sul «popolo eletto» mostra più opinioni ebraiche. Corretta la voce sulla Spagna. Aggiunti due brevi filmati. Aggiunte sei lingue, tra cui l’italiano. Tutte le traduzioni sono state rilette e corrette.
+1115|Approfondimenti: sette temi
+1116|Antisemitismo, vecchio e nuovo
+1117|Le accuse cambiano le parole più del contenuto. Conoscere i codici aiuta a riconoscerle e a distinguerle dalla critica vera.
+1118|Che cosa cambiò nell’Ottocento?
+1119|Per secoli l’ostilità fu soprattutto religiosa. Nel 1879 Wilhelm Marr fondò la Lega degli antisemiti e definì gli ebrei una questione di razza, non di fede. {149} Da allora nemmeno la conversione serviva.
+1120|Che cos’è il linguaggio in codice?
+1121|Parole che suonano generiche ma, per chi le conosce, indicano gli ebrei. Il glossario dell’American Jewish Committee elenca tra le altre «globalista», «élite cosmopolita», «Nuovo ordine mondiale» e «burattinaio». {147}
+1122|Che cosa significano tre parentesi?
+1123|Tre parentesi per lato intorno a un nome, (((così))), segnano una persona come ebrea. Il segno nacque su un blog antisemita e si diffuse con un’estensione per browser, poi rimossa. {147}
+1124|Chiunque usi queste parole è antisemita?
+1125|No. C’è chi dice «globalista» e parla di economia. Guarda il contesto: gli ebrei sono il bersaglio nascosto, e dietro le parole c’è un vecchio mito?
+1126|E le critiche a Israele?
+1127|Criticare un governo è legittimo. Si passa il limite quando si incolpa ogni ebreo, o quando i vecchi racconti sul sangue e sul dominio del mondo tornano con «sionisti» al posto di «ebrei».
+1128|Che cosa puoi fare?
+1129|Fai tre domande: chi esattamente, che cosa ha fatto, e qual è la fonte? Se non c’è risposta, anche questo ti dice qualcosa.
+1130|Condividi
+1131|Link copiato
+1132|Ogni fonte ha una lettera. Dice di che tipo di fonte si tratta, non se ha ragione.
+1133|A: un documento originale, uno studio originale o dati ufficiali.
+1134|B: un museo, un’università o un lavoro accademico.
+1135|C: stampa, enciclopedie e siti divulgativi.
+694|Chanukkah

@@ -1,0 +1,328 @@
+1|Deux sur mille
+2|Judaïsme
+3|La Bible
+4|Les Juifs
+5|Devenir juif
+6|Réussite
+7|Mythes
+8|Deux personnes sur mille sont juives. Voici qui elles sont.
+9|Ce qu’est le judaïsme, qui sont les Juifs, comment on les rejoint, et pourquoi certains domaines comptent autant de Juifs. Ni secret ni supériorité, seulement des sources que vous pouvez vérifier.
+10|Habitants de la Terre
+11|2 sur 1 000
+12|Environ 15,8 millions de Juifs vivaient dans le monde au début de 2025, parmi plus de 8 milliards d’êtres humains. {4} Chaque grain est une personne.
+13|Lauréats du Nobel
+14|220 sur 1 000
+15|Environ 22 % des lauréats individuels étaient juifs ou avaient au moins un parent juif. Le nombre exact dépend de qui l’on compte. {5}
+16|Joueurs de NBA
+17|704 sur 1 000
+18|70,4 % des joueurs de la saison 2022–23 étaient afro-américains, dans un pays où environ 14 % des habitants sont noirs. {6}
+19|Motels américains
+20|500 sur 1 000
+21|Les immigrés indiens et leurs enfants, environ 1 % des Américains, possèdent à peu près la moitié des motels. {7} Les répartitions inégales sont courantes.
+22|Le judaïsme est à la fois un peuple, une foi, une loi et une culture
+23|C’est ce qui déroute de l’extérieur. On peut être juif sans jamais prier, et on peut choisir de le devenir, d’où que l’on vienne.
+24|Un peuple
+25|Les Juifs se voient comme une grande famille dont l’histoire commune commence en Terre d’Israël. L’appartenance ne dépend pas de la croyance.
+26|La foi en un seul Dieu
+27|Le judaïsme est l’une des plus anciennes traditions monothéistes. Le christianisme et l’islam partagent beaucoup de ses figures : Abraham, Moïse, David.
+28|Une manière de vivre
+29|La tradition compte 613 commandements. Ils portent sur le repos du sabbat, la nourriture, la charité, l’honnêteté dans le commerce et le respect de l’étranger.
+30|Une bibliothèque
+31|D’abord la Bible hébraïque, puis la Mishna (vers l’an 200) et le Talmud, qui consigne les débats et conserve aussi les avis minoritaires.
+32|Une règle au-dessus des autres
+33|À celui qui voulait apprendre toute la Torah en se tenant sur un pied, le sage Hillel répondit : ce qui t’est odieux, ne le fais pas à autrui. Le reste est commentaire ; va et étudie. (Talmud, Shabbat 31a)
+34|Plusieurs courants
+35|Orthodoxes, conservateurs, réformés, laïques et d’autres sont en désaccord sur la loi, la prière, la place des femmes et la politique. Aucun pape ni conseil ne parle au nom de tous les Juifs.
+36|Les récits de la Bible, et ce que montre le sol
+37|La Bible hébraïque est une bibliothèque écrite sur des siècles. Une partie de son histoire est confirmée par les inscriptions de ses ennemis, une autre n’a aucune preuve extérieure, et une autre encore n’a jamais été conçue comme un compte rendu.
+38|Torah
+39|Cinq livres : la création, le déluge, Abraham et Sarah, Joseph en Égypte, Moïse, l’Exode, le Sinaï et les lois. Chaque synagogue la lit à voix haute au long de l’année, dans un rouleau écrit à la main.
+40|Prophètes
+41|Josué, les juges, les rois Saül, David et Salomon, la division en deux royaumes et leur chute. Isaïe, Jérémie et Amos dénoncent l’injustice, d’abord au sein de leur propre peuple.
+42|Écrits
+43|Psaumes, Proverbes, Job, Ruth, Esther, l’Ecclésiaste et d’autres : poésie, doute, amour et survie loin de chez soi.
+44|Qui a écrit la Torah ?
+45|Selon la tradition, Moïse, sous la dictée de Dieu. La plupart des chercheurs y voient plusieurs auteurs et rédacteurs sur une longue période, et débattent encore de leur identité et des dates. {39}
+46|Récit par récit
+47|La création et le déluge
+48|Un récit de sens
+49|Le récit du déluge puise dans des histoires plus anciennes des voisins d’Israël au Proche-Orient. {40} Beaucoup de Juifs, y compris religieux, lisent ces chapitres comme un enseignement sur l’humanité et non comme de la science.
+50|Abraham, Isaac et Jacob
+51|Aucune preuve directe
+52|Aucune inscription de leur époque ne les nomme. C’est attendu pour une famille de bergers : cela ne prouve ni ne réfute le récit.
+53|La sortie d’Égypte
+54|Aucune preuve directe ; débattu
+55|La plupart des chercheurs n’acceptent pas le récit tel qu’il est écrit. Beaucoup pensent toutefois qu’il a un noyau historique, par exemple un groupe plus restreint sorti d’Égypte. {33}
+56|Les murailles de Jéricho
+57|Contesté
+58|Beaucoup d’archéologues estiment que les dates du site ne correspondent pas au récit de Josué. Une minorité soutient le contraire. {34}
+59|Un peuple nommé Israël
+60|Confirmé hors de la Bible
+61|La stèle de victoire du pharaon Mérenptah, vers 1208 av. n. è., affirme avoir détruit Israël. C’est la plus ancienne mention connue de ce nom. {31}
+62|Le roi David
+63|Dynastie attestée, étendue contestée
+64|Une pierre du IXe siècle av. n. è. trouvée à Tel Dan, dressée par un roi ennemi, mentionne la « maison de David ». {32} L’étendue du royaume de David reste une question ouverte.
+65|Ézéchias et l’invasion assyrienne
+66|Très bien documenté
+67|Le roi assyrien Sennachérib a laissé son propre récit de la campagne de 701 av. n. è. {35} Les reliefs de son palais montrent la chute de Lakish, une ville citée dans la Bible. {36}
+68|L’exil à Babylone
+69|Une chronique babylonienne rapporte la prise de Jérusalem en 597 av. n. è. {37} Une autre tablette énumère les rations du roi exilé Joïakîn et de ses fils. {43}
+70|Le texte lui-même
+71|Conservé dans le sol
+72|Deux amulettes d’argent de Jérusalem, vieilles d’environ 2 600 ans, portent la bénédiction sacerdotale que les Juifs récitent encore. {38} Les manuscrits de la mer Morte contiennent des livres bibliques des derniers siècles av. n. è. {39}
+73|L’archéologie ne peut ni prouver ni réfuter Dieu. Elle montre que le peuple d’Israël vivait sur cette terre il y a environ 3 200 ans, et que les racines juives y sont de l’histoire et non une invention. Elle ne tranche pas les frontières politiques d’aujourd’hui.
+74|Les Juifs sont un peuple petit, dispersé et très mélangé
+75|Environ 46 % des Juifs du monde vivent en Israël. {2} La plupart des autres vivent aux États-Unis, avec des communautés plus petites en France, au Canada, au Royaume-Uni, en Argentine et ailleurs.
+76|Ils ne sont pas une race. Il y a des Juifs d’origine européenne, moyen-orientale, nord-africaine, éthiopienne, indienne et bien d’autres, et des convertis de toutes origines.
+77|Selon les études génétiques, les Juifs ashkénazes descendent surtout de populations du Moyen-Orient et d’Europe, et partagent une grande part d’ascendance avec d’autres groupes juifs. {19}
+78|Population juive mondiale, en millions
+79|1939, avant la Shoah
+82|Quatre-vingts ans plus tard, le nombre n’est toujours pas revenu à son niveau d’alors. {1} {3} {4}
+83|Ashkénazes
+84|Communautés formées en Rhénanie, puis en Europe de l’Est. Langue historique : le yiddish.
+85|Séfarades
+86|Descendants des Juifs expulsés d’Espagne en 1492, puis du Portugal peu après. Langue historique : le ladino.
+87|Mizrahim
+88|Juifs d’Irak, d’Iran, du Yémen, de Syrie et d’autres pays du Moyen-Orient. Beaucoup ont parlé le judéo-arabe pendant des siècles.
+89|Beta Israel et d’autres
+90|Juifs d’Éthiopie, Juifs de Cochin en Inde, Juifs des montagnes du Caucase et d’autres encore.
+91|Tout le monde peut devenir juif, mais personne n’y est poussé
+92|Le judaïsme n’envoie pas de missionnaires et considère que les gens de bien, quelle que soit leur foi, n’ont pas besoin de se convertir. Ceux qui le souhaitent suivent un parcours sérieux, qui dure en général des mois ou des années. {15}
+93|S’adresser à un rabbin
+94|Selon la tradition, le rabbin s’assure d’abord que la personne mesure le poids de son choix.
+95|Étudier et vivre
+96|Sabbat, fêtes, prière, bases d’hébreu et vie au sein d’une communauté.
+97|Se présenter devant un tribunal rabbinique
+98|Trois membres vérifient la sincérité, les connaissances et la liberté du choix. La pratique traditionnelle exige aussi la circoncision pour les hommes. {15}
+99|S’immerger dans un mikvé
+100|Après le bain rituel, la personne prend un nom hébreu et elle est juive. Il est interdit de rappeler aux convertis leur passé. (Mishna, Bava Metsia 4:10)
+101|Orthodoxe
+102|Exige l’acceptation entière des commandements, la circoncision, l’immersion et un tribunal orthodoxe.
+103|Conservateur (massorti)
+104|Exige l’étude, un tribunal, la circoncision et l’immersion, avec une vision moins stricte de la pratique quotidienne.
+105|Réformé
+106|Met l’accent sur l’étude et l’engagement. Chaque rabbin décide si les rites sont exigés ou recommandés. {16}
+107|En Israël
+108|Depuis une décision de justice de 2021, les conversions réformées et conservatrices faites en Israël sont reconnues pour la citoyenneté. Le Grand Rabbinat, qui contrôle le mariage juif, ne les accepte pas. {17} {18} Vérifiez les règles en vigueur avant d’agir.
+109|Pourquoi les Juifs sont-ils surreprésentés dans certains domaines ?
+110|L’écart est réel. Les Juifs forment environ 0,2 % de l’humanité et environ 22 % des lauréats du Nobel. {5} Il n’existe pas de liste officielle des lauréats juifs : ce décompte inclut des personnes n’ayant qu’un seul parent juif, quelles que soient leurs croyances. Mais la plus grande partie de l’humanité n’a jamais eu accès à une université de recherche. La comparaison la plus juste se fait donc à l’intérieur d’un pays : environ 2 % des Américains et environ 36 % des lauréats américains. {5}
+111|L’histoire en explique une grande part. Voici les principales explications, avec une indication honnête de leur solidité.
+112|La lecture comme devoir religieux
+113|Étayé, encore débattu
+114|Après la chute du Temple en l’an 70, les dirigeants juifs ont voulu généraliser l’étude au lieu de la réserver à une élite. Selon les économistes Botticini et Eckstein, cela a fait passer les Juifs de l’agriculture à des métiers urbains qualifiés. {12} Certains historiens contestent leur lecture des sources. {13}
+115|La vie en ville
+116|Bien documenté
+117|En 1492, la plupart des Juifs étaient des citadins alphabétisés, dans l’artisanat, le commerce et la médecine. {12} Quand la science et l’industrie ont pris leur essor, c’était dans les villes.
+118|Des portes enfin ouvertes
+119|L’émancipation en Europe et l’émigration vers l’Amérique ont ouvert les universités à des gens qui y étaient préparés. En 1920, Columbia comptait près de 40 % d’étudiants juifs, et de grandes universités ont alors agi pour en réduire le nombre. {8}
+120|La pression et les savoirs transportables
+121|Une minorité menacée d’expulsion investit dans ce qu’elle peut emporter : connaissances, métiers, relations. La part de l’exclusion de la terre et des guildes dans cette explication est contestée. {14}
+122|Une culture du débat
+123|Plausible, difficile à mesurer
+124|L’étude traditionnelle se fait à deux, chacun mettant l’autre à l’épreuve, et la Mishna fait l’éloge du débat au nom du ciel (Avot 5:17). C’est un bon entraînement pour la science et le droit.
+125|Les gènes
+126|Non établi
+127|Aucune preuve reconnue ne montre que les gènes l’expliquent. Les résultats varient fortement au sein d’un même peuple : 64 % des Juifs réformés aux États-Unis ont un diplôme universitaire, contre 37 % des orthodoxes. {10} Cela oriente vers les choix et l’environnement.
+128|La plupart des Juifs sont des gens ordinaires, et beaucoup sont pauvres
+129|33 %
+130|des familles ultra-orthodoxes en Israël vivaient sous le seuil de pauvreté en 2023, contre 14 % des autres Juifs. {11}
+131|26 %
+132|des Juifs américains ont eu du mal, au cours d’une année, à payer nourriture, logement, soins ou autres factures. {9}
+133|10 %
+134|des Juifs américains vivent dans des foyers gagnant moins de 30 000 dollars. Pour l’ensemble des adultes américains, c’est 26 %. {9}
+135|Chaque groupe se distingue quelque part, et c’est normal
+136|La plupart des joueurs de NBA sont noirs, et personne de sérieux n’y voit un complot. Le corps compte : la taille est en grande partie héréditaire. Mais les hommes noirs et blancs américains ont presque la même taille moyenne, environ 176 cm. {41} Les Noirs américains ont en moyenne des membres plus longs pour leur taille, {42} ce qui aide probablement. Cela ne suffit pas à expliquer l’écart.
+137|Dans les décennies précédant la Seconde Guerre mondiale, le basket était dominé par des Juifs. Le premier panier de l’histoire de la NBA a été marqué par un joueur juif, Ossie Schectman. {8} Les journalistes de l’époque prétendaient que les Juifs étaient naturellement doués pour ce jeu.
+138|C’était une mauvaise explication alors, et le corps seul ne suffit pas non plus aujourd’hui. Le basket était le sport des quartiers pauvres, et des Juifs y vivaient. Plus tard, ce furent des Noirs américains, qui ont bâti la plus grande culture de basket au monde. Un champion naît d’un corps adapté, d’un lieu, d’un accès, de modèles et d’années d’entraînement.
+139|C’est aussi vrai des Américains d’origine vietnamienne dans les ongleries, un métier né quand une actrice a amené sa manucure dans un camp de réfugiés en 1975, des Coréens dans le nettoyage à sec ou des épiceries yéménites. {30}
+140|Chez les Juifs et l’étude, l’avantage documenté est culturel et historique, sans avantage physique prouvé. Dans aucun des cas il n’y a complot. Un tel avantage n’est ni à cacher, ni à envier, ni à vanter.
+141|Les Juifs et les prix Nobel
+142|Part de la population mondiale
+143|Part des lauréats
+144|Les Noirs américains et la NBA
+145|Part de la population des États-Unis
+146|Part des joueurs
+147|Les Américains d’origine indienne et les motels
+148|Part des motels possédés
+149|Chiffres arrondis. {5} {6} {7}
+150|Faux
+151|Neuf vieilles accusations, et ce que disent les preuves
+152|Dans une enquête de 2024 menée dans 103 pays et territoires, 46 % des adultes ont jugé vraies ou probablement vraies au moins six affirmations négatives sur les Juifs parmi 11. {27} L’enquête mesure l’adhésion à des stéréotypes, pas le soutien à la violence. La plupart de ces idées sont bien plus anciennes qu’internet.
+153|Les Juifs utilisent le sang des enfants
+154|Angleterre, 1144
+155|Un garçon nommé Guillaume fut retrouvé mort près de Norwich, et les Juifs furent accusés à tort. La calomnie s’est répandue et a souvent mené à des violences de foule. {20} Le pape Innocent IV condamna l’accusation en 1247. {21} La loi juive interdit de consommer tout sang, même animal. Les nazis ont pourtant repris ce mensonge. {20}
+156|Les Juifs ont tué Jésus
+157|Premiers siècles chrétiens
+158|La crucifixion était un châtiment romain, exécuté par l’autorité romaine. Jésus et ses premiers disciples étaient juifs. En 1965, l’Église catholique a rejeté l’idée d’une culpabilité collective des Juifs. {22}
+159|Les Juifs ont empoisonné les puits
+160|La peste noire, 1348
+161|Les Juifs mouraient eux aussi de la peste. Dès 1348, le pape Clément VI appela les responsables de l’Église à les protéger de cette accusation. {21} La maladie est causée par une bactérie.
+162|Un conseil secret prévoit de dominer le monde
+163|Les Protocoles, Russie, début du XXe siècle
+164|Les Protocoles sont un faux. En 1921, le Times de Londres a montré qu’ils étaient copiés d’une satire de 1864 sur Napoléon III, qui ne parle jamais des Juifs. {24} Les réunions décrites n’ont jamais eu lieu, et un tel organe n’a jamais existé.
+165|Les Rothschild possèdent les banques
+166|Un pamphlet parisien, 1846
+167|L’auteur signait « Satan » et inventa une histoire sur Waterloo. Nathan Rothschild n’y était pas, et rien ne montre qu’il ait trompé la Bourse. {23} {26} La banque familiale fut bien la plus grande du monde au XIXe siècle. {136} Cela n’a pas duré : les nazis ont pris le contrôle de la maison de Vienne, qui fut ensuite vendue. {137} La Réserve fédérale américaine n’appartient à personne. {25} Une riche famille juive n’est pas « les Juifs ».
+168|Les Juifs d’aujourd’hui sont en fait des Khazars
+169|Popularisé au XXe siècle
+170|Une étude de 2013, sur le plus grand jeu de données alors disponible, a comparé 106 populations et n’a trouvé aucun signe d’origine khazare. {19} Et cette thèse ne dirait rien des Juifs du Yémen, du Maroc ou d’Irak.
+171|Les Juifs ne sont loyaux qu’envers Israël
+172|Une vieille accusation dans des habits neufs
+173|56 % des adultes interrogés le croient. {28} Pendant la Première Guerre mondiale, environ 100 000 Juifs portaient l’uniforme allemand et environ 12 000 d’entre eux sont morts. {29} Environ 250 000 ont servi dans les forces américaines et environ 40 000 dans celles de l’Empire britannique. {138} Chacun s’est battu pour son pays, y compris contre des Juifs de l’autre camp. Comme dans beaucoup de diasporas, la plupart des Juifs sont attachés à un autre pays et citoyens du leur.
+174|Les Juifs naissent doués pour l’argent
+175|Europe médiévale
+176|Cela ressemble à un compliment et agit comme une insulte. Selon l’historienne Julie Mell, les prêteurs professionnels formaient une petite élite parmi les Juifs du Moyen Âge. {14} Les chiffres de la pauvreté cités plus haut parlent pour aujourd’hui.
+177|« Élu » veut dire supérieur
+180|Quatre questions qui démasquent une théorie du complot
+181|Quelque chose pourrait-il la réfuter ?
+182|Si chaque contre-argument devient une « preuve » de la dissimulation, ce n’est pas une théorie. C’est une boucle fermée.
+183|Se contredit-elle ?
+184|On a reproché aux Juifs le capitalisme et le communisme, de rester à part et de se fondre dans la masse.
+185|Dit-elle « les Juifs » ?
+186|Seize millions de personnes ne partagent pas une même opinion, encore moins un même plan. Des personnes précises font des choses précises.
+187|Le diriez-vous d’un autre groupe ?
+188|Remplacez par catholiques, Indiens ou médecins. Si cela paraît absurde maintenant, ça l’était déjà avant.
+189|Et la critique d’Israël ?
+190|Critiquer un gouvernement israélien ou sa politique est légitime, et les Juifs le font sans cesse. Cela devient de la haine des Juifs quand on en rend chaque Juif responsable, ou quand les vieux mythes ci-dessus reviennent sous un autre nom.
+191|Un seul être humain fut créé au commencement, pour la paix entre les hommes, afin que nul ne dise à son prochain : mon père était plus grand que le tien.
+192|Mishna, Sanhédrin 4:5, il y a environ 1 800 ans
+193|Sources et limites
+194|Les chiffres sont des estimations et varient selon la définition de qui est juif. Les traductions des textes anciens sont les nôtres. Certains liens mènent à des articles de presse ou à Wikipédia, qui citent les études originales. Quand les chercheurs sont en désaccord, la page le dit.
+195|D’un monde imparfait à un monde juste
+196|Beaucoup de peuples racontaient un âge d’or perdu. Les prophètes d’Israël ont placé le monde bon devant nous, comme une tâche. De là est né l’espoir d’un dirigeant qui le ferait advenir.
+197|Le monde n’est pas encore ce qu’il devrait être
+198|Abraham discute
+200|Le juge de toute la terre ne ferait-il pas justice ?
+201|Genèse 18:25
+202|Abraham exige la justice même de Dieu, et plaide pour les gens de Sodome, qui ne sont pas les siens. C’est le point de départ : ce qui arrive dans le monde n’est pas toujours juste, et l’on peut et doit protester.
+203|La justice est un devoir
+204|La loi est au-dessus du roi
+206|La justice, la justice tu poursuivras.
+207|Deutéronome 16:20
+208|La justice n’est pas seulement un rêve mais une loi : des juges honnêtes, pas de pots-de-vin, et la protection de l’étranger, de l’orphelin et de la veuve. Le roi aussi est lié par la Torah et ne doit pas se croire au-dessus de ses frères (Deutéronome 17).
+209|Une vision pour toutes les nations
+210|Les prophètes
+212|Une nation ne lèvera plus l’épée contre une autre, et l’on n’apprendra plus la guerre.
+213|Isaïe 2:4
+214|Isaïe et Michée décrivent des jours où les nations cessent de se battre et où les épées deviennent des outils. La vision vaut pour toute l’humanité, pas seulement pour Israël.
+215|Pourquoi un dirigeant ?
+216|Messie veut dire oint
+218|Il jugera les pauvres avec justice.
+219|Isaïe 11:4
+220|Les rois étaient oints d’huile, d’où le mot messie. Beaucoup ont déçu les prophètes, et l’espoir a grandi d’un autre roi, de la maison de David, qui jugerait équitablement les pauvres et ne régnerait pas pour lui-même.
+221|Un homme, pas un dieu
+222|Maïmonide
+224|Il n’y aura ni faim ni guerre, ni envie ni rivalité.
+225|Mishné Torah, Lois des rois 12:5
+226|Pour Maïmonide, le messie est de chair et de sang et n’a pas à faire de miracles. Le monde suivra son cours naturel, sans faim, sans guerre ni envie. Il écrit aussi clairement que les sages n’ont pas désiré ces jours pour dominer le monde. {103}
+227|Ne pas attendre les bras croisés
+228|Rabban Yohanan ben Zakkaï
+230|Si tu tiens un plant et qu’on te dit que le messie est arrivé, va d’abord planter ton plant.
+231|Avot de-Rabbi Natan, version B, 31
+232|Celui qui plante un arbre et apprend l’arrivée du messie doit d’abord finir de planter. Les Juifs orthodoxes attendent un dirigeant qui viendra. Beaucoup de Juifs réformés parlent d’une ère messianique que les hommes construisent ensemble. {104}
+233|Le danger de l’espoir
+234|Cette attente a soutenu les Juifs dans les temps durs, mais elle a aussi mené à des désastres quand on a cru le messie déjà là : la révolte de Bar Kokhba au IIe siècle et Sabbataï Tsevi au XVIIe. {105} La tradition espère donc la rédemption et se méfie de quiconque se proclame rédempteur.
+235|Quatre idées au cœur du judaïsme
+236|Avant les lois et les coutumes viennent quatre affirmations sur l’être humain. Chacune est liée à un récit ou à une pratique que les Juifs répètent chaque semaine ou chaque année.
+237|Liberté
+239|Je suis l’Éternel ton Dieu, qui t’ai fait sortir d’Égypte, de la maison d’esclavage.
+240|Exode 20:2
+241|Les Dix Commandements s’ouvrent sur un Dieu qui libère des esclaves, et non sur la création du monde. À Pessah, chacun est invité à se sentir comme s’il était lui-même sorti d’Égypte. Ce récit a plus tard donné des mots aux esclaves noirs d’Amérique et au mouvement des droits civiques.
+242|Égale valeur
+243|Créé à l’image de Dieu
+245|Dieu créa l’être humain à son image.
+246|Genèse 1:27
+247|Le verset parle de l’humanité, pas des Juifs. Dans l’ancien Proche-Orient, c’était d’ordinaire le roi qu’on appelait image d’un dieu ; ici, c’est chacun. La Torah exige aussi une même loi pour l’étranger et le citoyen (Lévitique 24:22). Selon le décompte du Talmud, elle met en garde 36 fois sur la façon de traiter l’étranger.
+248|La dignité pour chacun
+249|Le sabbat
+251|Afin que ton serviteur et ta servante se reposent comme toi.
+252|Deutéronome 5:14
+253|Un jour sur sept, personne n’est l’outil de personne. Le repos revient au maître, au serviteur, à l’étranger et même à l’animal de trait, et la raison donnée est le souvenir de l’esclavage. Le jour de repos hebdomadaire d’une grande partie du monde a ici ses racines.
+254|On peut toujours réparer
+255|Tikkoun olam et techouva
+257|Tu n’es pas tenu d’achever l’ouvrage, mais tu n’es pas libre de t’y soustraire.
+258|Mishna, Avot 2:16
+259|La techouva, le retour, signifie qu’on peut changer à tout âge : reconnaître, demander pardon, réparer, agir autrement. Le tikkoun olam, réparer le monde, a d’abord désigné des décisions rabbiniques, dont certaines protégeaient les faibles ; il a pris un sens mystique dans la Kabbale et désigne aujourd’hui la responsabilité sociale.
+260|Idéaux et réalité
+261|Ce sont des idéaux, et les Juifs n’ont pas toujours été à leur hauteur. La Torah elle-même limite l’esclavage sans l’abolir, et la loi traditionnelle n’a pas donné aux femmes un statut égal. Une grande part de l’histoire juive est un débat sur la manière de pousser ces quatre idées plus loin.
+262|Les lieux de l’histoire
+263|Pierres, déserts et synagogues sur trois continents. Faites défiler ou utilisez les boutons.
+265|Photos de Wikimedia Commons, recadrées et redimensionnées. Chacune garde sa propre licence.
+266|Jérusalem
+267|La vieille ville vue de l’est. Au centre, le mont du Temple, que les musulmans appellent al-Haram al-Sharif, avec le dôme du Rocher. La ville est sainte pour les juifs, les chrétiens et les musulmans.
+268|Le Mur occidental, Jérusalem
+269|Un mur de soutènement de l’esplanade du Temple, agrandie par le roi Hérode au Ier siècle av. n. è. Les Juifs y prient depuis des siècles.
+270|Mont Sinaï, Égypte
+271|Lever du soleil sur les monts du Sinaï. C’est le lieu traditionnel du don de la Torah ; personne ne sait où se trouvait le Sinaï biblique.
+272|Jéricho
+273|Une tour de pierre d’environ 10 000 ans, antérieure de milliers d’années au récit de Josué.
+274|Tel Dan, Galilée
+275|La porte de la ville israélite. La pierre qui mentionne la « maison de David » a été trouvée sur ce site.
+276|Lakish
+277|La colline de la ville biblique que le roi assyrien Sennachérib a conquise en 701 av. n. è. et fait représenter sur les murs de son palais.
+278|Qumrân, mer Morte
+279|Les manuscrits de la mer Morte ont été trouvés dans des grottes des environs entre 1947 et 1956.
+280|Massada
+281|La forteresse d’Hérode dans le désert. Des rebelles juifs y ont résisté après la chute de Jérusalem, jusqu’à la prise du site par les Romains vers l’an 73.
+282|Arc de Titus, Rome
+283|Un relief de victoire romain : des Romains portent en triomphe la menora du Temple détruit. Une tradition juive voit dans les porteurs des captifs juifs, mais les chercheurs les identifient comme romains. {68}
+284|Capharnaüm, lac de Tibériade
+285|Vestiges d’une synagogue généralement datée du IVe ou du Ve siècle.
+286|Tolède, Espagne
+287|Construite comme synagogue vers 1200, avec les arcs de l’Espagne musulmane, puis transformée en église Santa María la Blanca.
+288|Worms, Allemagne
+289|La synagogue remonte à 1034. Les nazis l’ont détruite, et elle a été reconstruite en 1961. Le jeune Rachi a étudié dans cette ville.
+290|Djerba, Tunisie
+291|La synagogue de la Ghriba, dans l’une des plus anciennes communautés juives d’Afrique du Nord. Des pèlerins viennent encore chaque année.
+292|Kochi, Inde
+293|La synagogue Paradesi, construite en 1568, avec ses lampes de verre.
+294|Ce que le Nouveau Testament et le Coran disent de la racine juive
+295|Le christianisme et l’islam sont tous deux nés de la foi d’Abraham et du récit d’Israël, et leurs propres textes sacrés le disent. Jésus lui-même est né juif, a vécu en juif et est mort juif ; le christianisme n’est devenu une religion distincte qu’après lui. {67}
+296|Christianisme
+298|… car le salut vient des Juifs.
+299|Jean 4:22
+300|Jésus, s’adressant à une femme samaritaine.
+301|… ce n’est pas toi qui portes la racine, c’est la racine qui te porte.
+302|Romains 11:18
+303|Paul demande aux chrétiens non juifs de ne pas mépriser les Juifs. Il les compare à des branches greffées sur un olivier.
+304|Ne croyez pas que je sois venu abolir la loi ou les prophètes ; je ne suis pas venu abolir, mais accomplir.
+305|Matthieu 5:17
+306|Extrait du Sermon sur la montagne.
+307|… à eux appartiennent l’adoption, la gloire, les alliances, le don de la loi, le culte et les promesses …
+308|Romains 9:4
+309|Paul énumère ce qui appartient aux Israélites, son propre peuple.
+310|Pendant des siècles, une grande partie de l’Église a enseigné qu’elle avait remplacé Israël, et des passages du Nouveau Testament ont servi à justifier les persécutions. Un document du Vatican de 2015 rejette cet enseignement et cite Paul : les dons et l’appel de Dieu sont irrévocables (Romains 11:29). {53}
+313|Nous avons fait descendre la Torah, où il y a guidance et lumière …
+314|Coran 5:44
+315|La Torah est un livre révélé dans l’islam.
+317|Enfants d’Israël, rappelez-vous Ma faveur dont Je vous ai comblés, et que Je vous ai préférés aux mondes.
+318|Coran 2:47
+319|Ces mots reviennent en 2:122. Les commentateurs classiques comprennent en général « les mondes » comme les peuples de cette époque. {52}
+321|Dites : nous croyons en Dieu, en ce qui est descendu vers nous, vers Abraham, Ismaël, Isaac, Jacob et les tribus, et en ce qui a été donné à Moïse et à Jésus …
+322|Coran 2:136
+323|Un musulman doit honorer les prophètes d’Israël.
+325|… notre Dieu et votre Dieu est un, et c’est à Lui que nous nous soumettons.
+326|Coran 29:46
+327|Extrait d’un verset sur la manière de parler avec les juifs et les chrétiens.
+328|L’islam se voit comme le rétablissement de la foi première d’Abraham qui, selon le Coran, n’était ni juif ni chrétien (3:67). Le Coran contient aussi des versets durs sur certains Juifs, que beaucoup de commentateurs rattachent à des personnes et à des conflits précis.
+329|Venir en premier ne veut pas dire être meilleur.
+330|Le judaïsme est la plus ancienne des trois religions, et les autres reconnaissent leur dette. Chacune garde sa propre prétention à la vérité, et aucun de ces versets ne prouve qu’une foi a raison. Ils montrent que haïr les Juifs revient à couper une racine partagée par des milliards de personnes.
+331|Les traductions du Nouveau Testament et du sens des versets coraniques sont les nôtres. Les références des textes sont dans les sources. {50} {51}
+332|La population arabe est elle aussi un mélange
+333|Aux descendants d’habitants établis de longue date se sont ajoutés des migrants d’Égypte, de Syrie, du Hauran et d’ailleurs, et des noms de famille comme Masri, Halabi et Hourani en gardent la mémoire. {65} Les registres britanniques ont manqué une partie des arrivées, et les chercheurs ne s’accordent pas sur leur nombre. {66}
+334|Comparés à qui ? Pourquoi la preuve génétique est difficile
+335|L’ADN ne porte pas le nom d’un peuple ni d’un pays. Chaque résultat est une comparaison ; il ne vaut que ce que vaut le groupe en face.
+336|Chaque pourcentage dépend de la comparaison
+337|« Ascendance levantine » signifie ressemblance avec un groupe que les chercheurs ont choisi pour représenter le Levant. Avec un autre groupe, les pourcentages changent. C’est pourquoi on répète les tests avec plusieurs groupes et méthodes.
+338|Les noms sont plus jeunes que les os
+339|Le premier emploi connu de « palestinien » par des Arabes du pays pour se désigner date de 1898, et il s’est répandu après 1908. {61} Aucun échantillon ancien ne porte donc cette étiquette. Mais un nom nouveau ne signifie pas un peuple nouveau : eux aussi avaient des ancêtres, et l’on trouve aussi chez eux une ascendance locale ancienne. {59} Aucun os ancien n’est non plus étiqueté « ashkénaze ».
+340|Les os de Judée manquent
+341|Sur les 73 personnes de l’étude de 2020, deux seulement dataient de l’âge du fer. {59} En 2023, un ADN partiel a été annoncé pour deux personnes d’un tombeau de l’époque du Premier Temple près de Jérusalem. {62} C’est un début, pas un échantillon.
+342|Et les Hasmonéens ?
+343|Aucun squelette n’a été identifié avec certitude comme hasmonéen. Des os de la grotte d’Abba à Jérusalem ont été rattachés au dernier roi hasmonéen, Mattathias Antigone, mais cette identification est contestée. {63}
+344|Un détour : les prêtres
+345|Dès 1997, une étude parue dans Nature, sur 188 hommes, a montré que les cohanim se distinguent des autres Juifs par des marqueurs du chromosome Y. {146} Une étude de décembre 2026 a trouvé qu’environ 45 % des cohanim testés partagent un même ancêtre masculin, vers 850 av. n. è. Une branche proche est apparue dans des os anciens de Megiddo et de Sidon. La fourchette statistique est large, de 1291 à 440 av. n. è. L’échantillon est petit et ne prouve pas une descendance d’Aaron. {64}
+346|Un témoin parmi d’autres
+347|L’ADN est compatible avec une origine au Levant, mais seul il ne va pas jusqu’à la Judée. Le lien avec la Judée repose sur les inscriptions, les monnaies, la langue hébraïque, les fouilles et les textes.
+348|Le mélange correspond à l’histoire
+349|Les Juifs sont un peuple et non une race : une ascendance européenne chez les Ashkénazes est donc attendue. Ils ont vécu plus de mille ans en Europe, s’y sont mariés et ont accueilli des convertis. Ce qu’il faut expliquer, c’est l’autre part : une ascendance du Levant qui a traversé tous ces siècles. L’ADN ne peut pas nommer la Judée, mais avec l’histoire écrite et l’archéologie, il désigne des ancêtres venus de là.

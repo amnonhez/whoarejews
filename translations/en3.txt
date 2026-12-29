@@ -1,0 +1,451 @@
+653|Discoveries, research, culture and communities. The items here are chosen for being positive, each with a link to its source. This is not the full picture of the news.
+654|Updated
+655|As of
+656|Skip to content
+657|Accessibility statement
+658|This site is built so that people with disabilities can use it too, following Israeli Standard 5568 and WCAG 2.0 at level AA.
+659|What was done: full keyboard navigation with a visible focus mark, a skip link, ordered headings, text descriptions for images, sufficient colour contrast, a layout that fits narrow screens and enlarged text, and no animation for those who turned it off on their device.
+660|An accessibility button at the side of the screen enlarges the text, underlines links, stops videos and animations, and shows a written description of the two films on this site.
+661|How it was checked: with an automated tool (axe) and by keyboard, in all five languages, on 24 December 2026. It has not been reviewed by a licensed accessibility expert.
+662|Known limits: videos open on YouTube, and their captions depend on whoever uploaded them. The external source sites are also outside our control.
+663|Found a problem? Tell us what happened, in which part of the site and on which device: <bdi><a href="mailto:contact@whoarejews.com">contact@whoarejews.com</a></bdi>
+664|Privacy
+665|This site asks for no personal details and has no sign-up, forms, advertising, cookies or tracking tools. Your language choice is stored only in your own browser.
+666|The hosting company may keep technical logs, such as IP addresses, for security. Links to other sites, including YouTube, are subject to those sites' policies.
+667|If you write to us, your email address is used only to reply. You can ask us to delete your message.
+668|Core ideas
+669|The year
+670|Calendar and sky
+671|Talmud and Kabbalah
+672|Three books
+673|Sister faiths
+674|Places
+675|History
+676|Against racism
+677|Genetics
+678|News
+679|Videos
+680|Quiz
+681|Questions
+682|Glossary
+683|Previous
+684|Next
+685|A year and a life in Judaism
+686|Choose a holiday. The dates are calculated live from the Hebrew calendar. Every holiday begins at sunset on the evening before.
+687|Next daytime date
+688|Rosh Hashanah
+689|The Jewish New Year. A ram's horn is blown, apples are dipped in honey, and people look back on how they behaved.
+690|Yom Kippur
+691|The Day of Atonement and the holiest day. A 25-hour fast. By tradition, God does not forgive a wrong done to another person until you have asked that person.
+692|Sukkot
+693|A week of meals in a fragile hut, recalling the wandering in the desert and giving thanks for the harvest.
+694|Hanukkah
+695|Eight nights of candles for the rededication of the Temple after the Maccabean revolt. A minor holiday by religious law, and a very popular one.
+696|Tu BiShvat
+697|New Year of the Trees. People plant trees and eat fruit, and many now treat it as an environmental day.
+698|Purim
+699|The story of Esther, who stopped a plan to kill the Jews of Persia. Costumes, noise, gifts of food and gifts to the poor.
+700|Passover
+701|The Exodus from Egypt, retold at a family meal called the seder. Matzah replaces bread for the week.
+702|Shavuot
+703|The giving of the Torah at Sinai. Many study all night and eat dairy foods.
+704|Tisha B'Av
+705|A fast of mourning for the destruction of both Temples in Jerusalem.
+706|From birth to memory
+707|Birth
+708|Boys are traditionally circumcised on the eighth day. Girls receive their name in a synagogue or at a family celebration.
+709|Coming of age
+710|Bar mitzvah at 13 for boys, bat mitzvah at 12 or 13 for girls. From then on they answer for their own actions.
+711|Marriage
+712|The couple stand under a canopy, the chuppah. A glass is broken to recall loss even on a happy day.
+713|Death
+714|Burial is quick and simple. The family sits at home for seven days, the shiva, and the community comes to them.
+715|Here before the states and the nations
+716|3,200 years in twenty stops
+717|Move with the buttons or choose a date.
+718|c. 1208 BCE
+719|Israel enters the record
+720|An Egyptian stone mentions a people called Israel in Canaan. {31}
+721|586 BCE
+722|The First Temple falls
+723|Babylon destroys Jerusalem and deports much of its elite. Judaism begins learning to live without a state.
+724|538 BCE
+725|Return from Babylon
+726|Persia permits exiles to go home, and a Second Temple is built. Many stay in Babylon, which becomes a great Jewish centre.
+727|167 BCE
+728|The Maccabean revolt
+729|Jews rise against a Greek-Syrian king who banned their religion. Hanukkah recalls it.
+730|70 CE
+731|The Second Temple falls
+732|Rome crushes a revolt and burns the Temple. Prayer and study take the place of sacrifice.
+733|132–135
+734|Bar Kokhba's revolt
+735|A last uprising against Rome ends in disaster. Jewish life shifts to Galilee and the diaspora.
+736|c. 200
+737|The Mishnah
+738|Rabbi Judah the Prince edits the oral law into one work.
+739|c. 500
+740|The Babylonian Talmud
+741|Generations of debate from the academies of today's Iraq are gathered into the central book of rabbinic Judaism.
+742|900–1100
+743|Flourishing in Muslim Spain
+744|Jewish poets, doctors, scientists and officials write in Arabic and Hebrew. Life under Muslim rule brought protection and lower legal status together, and at times violence.
+745|1096
+746|Massacres in the Rhineland
+747|Crusader bands kill thousands of Jews in Worms, Mainz and other towns.
+748|1290
+749|Expelled from England
+750|Edward I orders all Jews to leave. {44} France and other lands follow over the next centuries. {45}
+751|1492
+752|Expelled from Spain
+753|One of the largest Jewish communities is given four months to go. {45} Many find refuge in the Ottoman Empire and North Africa.
+754|1654
+755|New York's first Jews
+756|Twenty-three refugees from Brazil land in New Amsterdam. The governor wants them out, but they stay.
+757|c. 1740
+758|Hasidism is born
+759|In Eastern Europe the Baal Shem Tov teaches joy and closeness to God for ordinary people, not only scholars.
+760|1791
+761|Citizens of France
+762|Revolutionary France grants its Jews equal rights. {44} Other countries follow slowly.
+763|1881
+764|Pogroms in the Russian Empire
+765|Waves of mob violence begin. Over the next decades about two million Jews leave, most for America.
+766|1897
+767|The first Zionist Congress
+768|Theodor Herzl gathers delegates in Basel to seek a national home for the Jews.
+769|1933–1945
+770|The Holocaust
+771|Nazi Germany and its helpers murder six million Jews, about two thirds of Europe's Jews. Roma, disabled people, Poles, Soviet prisoners and others are murdered too.
+772|1948
+773|The State of Israel
+774|Israel is founded after a UN partition vote, and neighbouring states invade. About 700,000 Palestinians flee or are expelled. {46} In the following decades hundreds of thousands of Jews leave or are driven from Arab countries. {47}
+775|2023
+776|7 October and the Gaza war
+777|Hamas-led attackers kill about 1,200 people in Israel and take 251 hostages. The war that followed killed tens of thousands of Palestinians, civilians and fighters, by the Israeli military's own estimate as well. {48}
+778|Where Jews live today
+779|Choose a country. Figures are for January 2024. {1}
+780|The only country with a Jewish majority. About a fifth of its citizens are Arab.
+781|Large communities in and around New York, Los Angeles and Miami. Most are Reform, Conservative or unaffiliated.
+782|Western Europe's largest community. Many families came from Algeria, Morocco and Tunisia.
+783|Centred on Toronto and Montreal, with a strong network of Jewish schools.
+784|Jews were readmitted in the 1650s. Most live in London and Manchester.
+785|Latin America's largest community. Some immigrants became the "Jewish gauchos" of the farm colonies.
+786|Rebuilt after 1990, largely by immigrants from the former Soviet Union.
+787|Once one of the world's largest communities. Most left after the Soviet Union opened its gates.
+788|Home to many Holocaust survivors and their descendants, mainly in Melbourne and Sydney.
+789|Recife had the first synagogue in the Americas, in the 1600s.
+790|Twenty people worth knowing
+791|They agreed on very little. Some were devout, some left religion, and one was expelled by his own community.
+792|Science
+793|Thought
+794|Arts
+795|Public life
+796|Rashi
+797|1040–1105
+798|French wine-country rabbi whose clear commentary still opens the Bible and Talmud to beginners.
+799|1138–1204
+800|Philosopher, codifier of Jewish law and court physician in Cairo. Wrote mostly in Arabic.
+801|Baruch Spinoza
+802|1632–1677
+803|Expelled by Amsterdam's Jewish community for his ideas. A founder of modern philosophy.
+804|Hannah Arendt
+805|1906–1975
+806|Fled Nazi Germany and wrote landmark studies of totalitarian rule.
+807|Sigmund Freud
+808|1856–1939
+809|Founded psychoanalysis in Vienna. Many of his claims are disputed; his influence is not.
+810|Albert Einstein
+811|1879–1955
+812|Changed how we understand space, time and gravity.
+813|Emmy Noether
+814|1882–1935
+815|Proved a theorem at the heart of modern physics, at first teaching without pay because she was a woman.
+816|Rosalind Franklin
+817|1920–1958
+818|Her X-ray images were key to finding the structure of DNA.
+819|Jonas Salk
+820|1914–1995
+821|Developed the first effective polio vaccine and did not patent it.
+822|Rita Levi-Montalcini
+823|1909–2012
+824|Barred from Italian universities by race laws, she worked in her bedroom. Nobel Prize, 1986.
+825|Ada Yonath
+826|1939–
+827|Born to a poor family in Jerusalem. Mapped the ribosome. Nobel Prize, 2009.
+828|Franz Kafka
+829|1883–1924
+830|Prague insurance clerk whose stories gave a name to a whole kind of nightmare.
+831|Marc Chagall
+832|1887–1985
+833|Painted the floating lovers and fiddlers of his Belarusian home town.
+834|Emma Lazarus
+835|1849–1887
+836|Her poem of welcome to migrants is mounted at the Statue of Liberty.
+837|George Gershwin
+838|1898–1937
+839|Son of immigrants who joined jazz and concert music.
+840|Layla Murad
+841|1918–1995
+842|Singing star of Egyptian cinema, born to a Jewish family in Cairo. She later converted to Islam.
+843|Leonard Cohen
+844|1934–2016
+845|Montreal poet and singer who drew on synagogue prayer all his life.
+846|Golda Meir
+847|1898–1978
+848|Israel's prime minister from 1969 to 1974 and one of the first women to lead a modern state.
+849|Ruth Bader Ginsburg
+850|1933–2020
+851|Won landmark cases for equal rights before joining the U.S. Supreme Court.
+852|Sandy Koufax
+853|1935–
+854|Baseball star who refused to pitch a 1965 World Series game because it fell on Yom Kippur.
+855|True or false?
+856|Ten statements. How many will you get?
+857|True
+858|Correct.
+859|Not quite.
+860|You got {s} of {n}.
+861|Start again
+862|All Jews believe in God.
+863|Many are secular. Jewish identity can be family, culture and history.
+864|Jesus was a Jew.
+865|Historians agree that he was born a Jew, lived and taught as a Jew, and died a Jew. {67}
+866|Jews are a race.
+867|There are Jews of every skin colour, and people join by conversion.
+868|Anyone can apply to become Jewish.
+869|No ancestry is needed. It takes study, time and a rabbinic court.
+870|The Protocols of the Elders of Zion are a leaked document.
+871|They are a forgery, exposed in 1921. {24}
+872|Most of the world's Jews live in the United States.
+873|The largest share, about 46%, lives in Israel. {2}
+874|There are fewer Jews today than in 1939.
+875|About 15.8 million at the start of 2025, 16.6 million then. {3} {4}
+876|Hanukkah is the holiest Jewish day.
+877|That is Yom Kippur. Hanukkah is a minor holiday that grew popular.
+878|For centuries many Jews spoke Arabic at home.
+879|Judeo-Arabic was the language of communities from Morocco to Iraq.
+880|Kosher means blessed by a rabbi.
+881|It means fit under the food laws. A rabbi may supervise, but no blessing makes food kosher.
+882|Questions people are shy to ask
+883|Why do some Jews avoid pork?
+884|The Torah allows only animals that chew the cud and have split hooves. Observant Jews also separate meat from milk. The reason given is holiness and discipline. Health explanations came later.
+885|What do Jews think about Jesus?
+886|Judaism does not see him as the messiah or as divine. He was born a Jew and died a Jew, and many Jews regard him as a Jewish teacher of his time.
+887|Do Jews believe in heaven and hell?
+888|There are traditions about a world to come and about resurrection, but little fixed doctrine. The weight is on how you act in this life.
+889|What about the messiah?
+890|Traditional Jews await a human leader who will bring peace. Many liberal Jews speak of a better age that people must build themselves.
+891|Why do some wear black hats and long coats?
+892|That is the dress of some ultra-Orthodox groups, kept from Eastern Europe. Most Jews dress like everyone around them.
+893|Is Zionism the same as Judaism?
+894|No. But the two are closely tied. For some 2,000 years Jews have prayed to return to the Land of Israel: three times a day in the Amidah prayer, and at the end of the Passover meal, "Next year in Jerusalem". {99} Zionism is the modern movement, from the late 19th century, that turned this hope into a political program of Jewish self-determination in the Land of Israel. The great majority of Jews feel the bond: in a 2020 survey, 82% of US Jews said caring about Israel is an essential or important part of being Jewish. {100} Before 1948 many Jews opposed Zionism as a movement, for religious or political reasons: many Haredi rabbis, the Reform movement and Jewish socialists. The Reform movement has since embraced the idea of a Jewish state. {101} Today the opponents are a minority. {102} There are also many Zionists who are not Jewish.
+895|Can a Jew marry a non-Jew?
+896|It is common in many countries. Orthodox and Conservative rabbis do not perform such weddings; many Reform rabbis do.
+897|Can women be rabbis?
+898|Yes in Reform, Conservative and other liberal streams. Most Orthodox communities say no, though a few now ordain women under various titles.
+899|Why have Jews been hated for so long?
+900|They were often the visible minority that kept its own faith. Religious accusations, economic envy, nationalism and race theory were added in turn. The label changed while the target stayed. None of this was caused by some fault in Jews.
+901|How do I visit a synagogue?
+902|Write ahead, because many have security. Dress modestly, and men are usually offered a head covering. Do not use a phone on the Sabbath. Guests are normally welcome.
+903|Search a word
+904|No match. Try another word.
+905|Aliyah
+906|Moving to Israel; also being called up to the Torah reading.
+907|Antisemitism
+908|Hatred of Jews. The word was popularised in Germany in 1879.
+909|Diaspora
+910|Jewish life outside the Land of Israel.
+911|Ghetto
+912|A quarter where Jews were forced to live. The word comes from Venice, 1516.
+913|Halakha
+914|Jewish law, from the word for walking.
+915|Hasidism
+916|A pious movement built around prayer, joy and a spiritual leader.
+917|Kabbalah
+918|The Jewish mystical tradition.
+919|Kaddish
+920|A prayer praising God, said by mourners. It never mentions death.
+921|Kippah
+922|A small head covering, a sign of respect before God.
+923|Kosher
+924|Fit to eat under Jewish food law.
+925|Ladino
+926|The Judeo-Spanish language of Sephardi Jews.
+927|Menorah
+928|The seven-branched lamp of the Temple. The Hanukkah lamp has nine.
+929|Mezuzah
+930|A small case on the doorpost holding verses from the Torah.
+931|Midrash
+932|Rabbinic stories and readings that fill gaps in the Bible.
+933|Mikveh
+934|A ritual bath.
+935|Minyan
+936|The ten adults needed for communal prayer; only men count in Orthodox practice.
+937|Mitzvah
+938|A commandment; in daily speech, a good deed.
+939|Pogrom
+940|A mob attack on Jews. A Russian word.
+941|Rabbi
+942|A teacher and legal authority, not a priest.
+943|Shabbat
+944|The day of rest, from Friday sunset to Saturday night.
+945|Shofar
+946|A ram's horn blown at the New Year.
+947|Synagogue
+948|A house of prayer, study and meeting.
+949|Tallit
+950|A prayer shawl with knotted fringes.
+951|Tefillin
+952|Small leather boxes with Torah verses, worn at weekday morning prayer.
+953|Tzedakah
+954|Giving to those in need. The word means justice, so it is a duty and not a favour.
+955|Yiddish
+956|The Germanic language of Ashkenazi Jews, written in Hebrew letters.
+957|Basic dates, biographies and definitions follow standard reference works and carry no separate footnote.
+958|About this site
+959|<b>Amnon Hezkiya</b> started this site and is responsible for it. It is a private project, set up as a public service and not for profit. It carries no advertising, sells nothing and collects no donations. On Instagram: <bdi dir="ltr"><a href="https://www.instagram.com/thetruthspeaksforitselfs/" rel="me noopener">@thetruthspeaksforitselfs</a></bdi>
+960|<b>The aim.</b> To explain who the Jews are and what Judaism is, and to test common myths against the evidence.
+961|<b>The sources.</b> The main claims carry numbered sources. Where scholars disagree, the site says so. Some sources are news articles and encyclopedias, and we replace them when a better one is found.
+962|<b>What you should know.</b> The site has not been reviewed by outside experts, and the translations have not been professionally proofread. That is why the sources are open for anyone to check.
+963|<b>Found a mistake?</b> Write to <a href="mailto:contact@whoarejews.com">contact@whoarejews.com</a> and include a link to your source. Significant corrections will be listed here.
+964|Corrections
+965|28 December 2026
+966|Clearer explanations of the blood libel, the Protocols, the Rothschild family and dual loyalty. Weak sources replaced. Notes added on the ADL survey and on how Nobel laureates are counted. Six pages added: Holocaust denial, the blood libel, the Protocols, the Rothschild family, the Khazar theory and Jews from Arab countries. A quiz on conspiracy theories added. The 1997 study of kohanim added. Two short films added.
+967|In depth: six topics
+968|Holocaust denial, three conspiracy legends, one theory and a history that is rarely told. Open a topic to read.
+969|Holocaust denial
+970|The Holocaust is one of the best documented events in history. {139} Nazi Germany and its collaborators murdered about six million Jews. {140}
+971|How do we know the number?
+972|No single Nazi document counts all the victims. The figure is calculated from German records and from population data before and after the war. {140}
+973|How were they murdered?
+974|About 2.7 million were killed in five killing centres, most of them with gas. About two million were shot. {140} The others died in ghettos, in camps and in other killings.
+975|What did the killers themselves write?
+976|Prosecutors at Nuremberg relied mainly on documents written by the Germans. Among them were the Wannsee Conference protocol and reports by the Einsatzgruppen, the mobile killing units. {141}
+977|Why is some evidence missing?
+978|Because the killers destroyed it. In 1942–1944 they erased mass graves at thousands of sites. In 1943 Himmler told SS generals that the murder would stay secret and never be recorded. {139}
+979|Are there names?
+980|Yes. In November 2025 Yad Vashem said it had identified the names of five million of the victims. {142}
+981|What happened when the claim reached court?
+982|David Irving sued the historian Deborah Lipstadt for libel. In 2000 he lost, and the British court found him to be an active Holocaust denier. {139}
+983|How do you recognise denial?
+984|It does not always say "it never happened". Sometimes it shrinks the number, says everyone died of disease, or calls Anne Frank's diary a forgery. {139} Asking how historians know is fair. Ignoring the answer is something else.
+985|There were other victims too
+986|The Nazis also murdered millions of non-Jews, among them Soviet prisoners of war, Poles, Roma and people with disabilities. {140}
+987|The blood libel
+988|The claim that Jews murder children to use their blood is a lie. It has been costing lives for almost 900 years. {20}
+989|Norwich, 1144
+990|A boy named William was found dead in England, and the Jews were accused of ritual murder. {20} From there the story spread across Europe.
+991|Trent, 1475
+992|A two-year-old disappeared. The town's Jews were arrested, tortured until they confessed, and burned. The child, Simon, was made a saint, and the Church reversed this only in 1965. {20}
+993|What did the popes say?
+994|As early as 1247 Pope Innocent IV condemned the charge. {21} That did not stop it.
+995|The Beilis trial
+996|In 1911 Menachem Mendel Beilis was accused of murdering a boy in tsarist Russia. In 1913 he was acquitted. {20}
+997|The blood that was really shed
+998|In Kishinev in 1903 almost 50 Jews were killed. In Kielce, Poland, in 1946, 42 were killed after a boy went missing for two days and came home. {20}
+999|It is still here
+1000|In 1934 the Nazi paper Der Stürmer gave a whole issue to the libel. In 2003 it appeared in a television series broadcast in Syria and Lebanon. {20}
+1001|And what does Jewish law say?
+1002|The exact opposite. The Torah forbids eating blood (Leviticus 17), which is why kosher meat is salted to draw it out. And murder is forbidden in the Ten Commandments.
+1003|The Protocols of the Elders of Zion
+1004|A forged text that poses as the minutes of secret meetings. There were no such meetings, and no "Elders of Zion". {24}
+1005|Where did it start?
+1006|The text first appeared in 1903 in Znamya, a newspaper in St Petersburg. {24}
+1007|What was it copied from?
+1008|Much of it comes from a satire by Maurice Joly, published in 1864. The book attacked Napoleon III, and there are no Jews in it. {24}
+1009|When was it exposed?
+1010|In 1921 The Times of London showed the copying and called the text a clumsy forgery. {24}
+1011|Why did it keep spreading?
+1012|In America Henry Ford distributed a book based on it. In Germany the Nazi party's publishing house had issued 22 editions by 1938. {24}
+1013|And in court?
+1014|In 1934 a South African court ruled a similar document defamatory. In 1935 a court in Bern fined local Nazis who had distributed the Protocols. {24}
+1015|What about today?
+1016|The text is updated again and again. New versions blame Jews for the attacks of 11 September and for Covid. {24}
+1017|Why does it convince people?
+1018|Because it is vague. It has no names, dates or places that anyone can check, so it can be stuck onto any crisis.
+1019|The Rothschild family
+1020|A real family of bankers that was turned into a legend. Here is how to tell the facts from the story.
+1021|Who were they?
+1022|Mayer Amschel Rothschild came from the Frankfurt ghetto. His five sons ran banks in Frankfurt, London, Paris, Vienna and Naples.
+1023|What is true?
+1024|In the 19th century this was the largest bank in the world. {136} The family lent money to governments, and it had influence.
+1025|What was invented?
+1026|The story that Nathan Rothschild made his fortune from early news of Waterloo. It comes from a pamphlet of 1846 whose author signed himself "Satan". Nathan was not at Waterloo, and no evidence of a trick has been found. {23}
+1027|Do they control the central banks?
+1028|No. The US Federal Reserve is not owned by anyone. {25} Nor are the Rothschild banks members of the Federal Reserve Bank of New York. {26}
+1029|What happened to the family?
+1030|Its power faded. After Germany annexed Austria in 1938 the Nazis took over the Vienna bank, and it was sold to a German firm. {137}
+1031|Why them?
+1032|There were other powerful banking dynasties, such as Baring and Morgan. Nobody says because of them that Christians run the world. Once one family stands for a whole people, it is no longer criticism of banks.
+1033|The Khazar theory
+1034|The claim: European Jews descend not from ancient Jews but from the Khazars, a people of the steppe. The evidence does not support it. {19}
+1035|Who were the Khazars?
+1036|A people of horsemen who ruled between the Black Sea and the Caspian, roughly from the 7th to the 10th century.
+1037|Did they convert to Judaism?
+1038|Many accept that the rulers did, and perhaps others too. In 2013 the historian Shaul Stampfer argued that it never happened: reliable texts of the time do not mention it, and there is no archaeological evidence. {143}
+1039|What does the DNA say?
+1040|A 2013 study compared 106 populations and found no sign of Khazar origin among Ashkenazi Jews. {19}
+1041|So where did Ashkenazi Jews come from?
+1042|Studies point to roots in the Middle East {55} and to substantial mixing with populations in Europe. {58}
+1043|And other Jews?
+1044|The theory has nothing at all to say about the Jews of Iraq, Yemen, Morocco or Iran.
+1045|And if they had converted?
+1046|It still would not matter. In Judaism a convert is a Jew in every respect, and so are the children of a woman who converted. A people you can join is not a race.
+1047|Jews from Arab countries
+1048|Before 1948 almost 900,000 Jews lived in Arab countries. Today a few thousand remain. {47}
+1049|How long had they been there?
+1050|In Iraq, about 2,600 years. {144} Jewish communities lived in the Middle East and North Africa long before Islam.
+1051|How many, and where?
+1052|Before 1948 there were over 250,000 Jews in Morocco, about 140,000 in Algeria, 135,000 in Iraq, 100,000 in Tunisia, 75,000 in Egypt, 60,000 in Yemen, 38,000 in Libya and 30,000 in Syria. {47}
+1053|How did they live?
+1054|There were times of shared work in Arabic, in music, medicine and trade. There were also inferior legal status, humiliation and mob attacks. Both are true, and both varied with place and period.
+1055|The violence
+1056|In the Farhud, in Baghdad in June 1941, between 150 and 180 Jews were murdered. {145} In 1947 about 70 were killed in Aleppo. In 1948 there were also pogroms in Oujda and Jerada in Morocco. {47}
+1057|How did they leave?
+1058|In 1950–1951 almost 120,000 Jews left Iraq, losing their citizenship and property. {144} Most of Egypt's Jews left after the Suez crisis of 1956. {47}
+1059|Expelled, or by choice?
+1060|It depends where and when. There were persecution, discrimination and hardship, and there was also a religious or Zionist longing for Israel. {47} Historians disagree about how much each one weighed.
+1061|Where did they go?
+1062|About 600,000 came to Israel and about 200,000 went to France. In Israel many were housed in tents and transit camps and faced discrimination. Today more than half of Israel's Jews descend from them. {47}
+1063|What about the Palestinians?
+1064|In 1948 about 700,000 Palestinians fled or were expelled. {46} One people's suffering does not cancel another's, and both stories can be told.
+1065|Spot the pattern
+1066|Eight invented sentences. Is it a claim you can check, or a conspiracy-theory pattern? Real conspiracies exist too. The difference is evidence.
+1067|Can be checked
+1068|Conspiracy pattern
+1069|Right.
+1070|You spotted {s} of {n}.
+1071|The board secretly decided to close the factory. The minutes were leaked to a newspaper.
+1072|There are people, a decision and a document. You can check whether the document is real.
+1073|The media deny it? That is exactly the proof that they are in on it.
+1074|Every denial becomes evidence. Nothing could ever disprove a claim like that.
+1075|An inquiry found that three officials took bribes.
+1076|Particular people, a particular act and evidence that was examined. This is what a real conspiracy looks like once exposed.
+1077|They are behind both capitalism and communism.
+1078|The claim contradicts itself, and "they" is nobody's name.
+1079|All the doctors know the truth and keep quiet.
+1080|Millions of people do not keep one secret. The word "all" is a warning sign.
+1081|The drug company hid trial results, according to emails filed in court.
+1082|A serious charge, but there is a source you can read.
+1083|I'm only asking why we're not allowed to talk about it.
+1084|An accusation without a claim. The speaker never says what happened, so it cannot be checked.
+1085|That banker is Jewish, so it's obvious who controls the money.
+1086|A leap from one person to a whole people. One man's religion proves nothing about millions.
+1087|Beneath our feet
+1088|An animated journey through tunnels, down five layers of the Land of Israel. Each layer links past and future. 1:43 minutes, with music and captions, no narration.
+1089|What the film shows, in text
+1090|Jerusalem today. The ground opens and the camera descends into a rock tunnel.
+1091|Ein Gedi, about 1,700 years ago: a scroll so burned it looked like a lump of charcoal. In 2016 it was read by computer scan, without opening it.
+1092|Masada, about 2,000 years ago: a date seed under the ruins. In 2005 it was planted, and it became a tree.
+1093|Ketef Hinnom, about 2,600 years ago: the priestly blessing on a tiny silver amulet. Parents still bless their children with it today.
+1094|Siloam Tunnel, about 2,700 years ago: two teams dug toward each other and met. Today nearly 90% of Israel’s treated wastewater goes back to irrigation.
+1095|Lachish, about 3,700 years ago: a comb against lice, bearing the oldest full sentence found in an alphabet. From this alphabet grew Hebrew, Greek, Latin and Arabic.
+1096|The ending: “The deeper you go, the further you see. And what will they find of us in two thousand years?” The journey is imaginary. The finds are real; the drawings are illustrations.
+1097|Turn sound on
+1098|Mute
+1099|Pause
+1100|Play
+1101|Go to the site
+1102|The whole story in a thousand dots. 1:23 minutes, with music and captions, no narration.
+1103|A thousand dots stand for a thousand people. Two of them are red: the Jews.

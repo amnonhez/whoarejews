@@ -1,0 +1,551 @@
+1|Dois em cada mil
+2|Judaísmo
+3|A Bíblia
+4|Os judeus
+5|Tornar-se judeu
+6|Sucesso
+7|Mitos
+8|Duas em cada mil pessoas são judias. Veja quem são.
+9|O que é o judaísmo, quem são os judeus, como alguém se junta a eles e por que há tantos judeus em algumas áreas. Sem segredos nem superioridade, apenas fontes que você pode verificar.
+10|Pessoas na Terra
+11|2 em 1.000
+12|No início de 2025 havia cerca de 15,8 milhões de judeus, entre mais de 8 bilhões de pessoas. {4} Cada semente é uma pessoa.
+13|Prêmios Nobel
+14|220 em 1.000
+15|Cerca de 22% dos laureados individuais eram judeus ou tinham pelo menos um dos pais judeu. O número exato depende de quem se conta. {5}
+16|Jogadores da NBA
+17|704 em 1.000
+18|70,4% dos jogadores da temporada 2022–23 eram afro-americanos, num país em que cerca de 14% das pessoas são negras. {6}
+19|Motéis de estrada nos EUA
+20|500 em 1.000
+21|Imigrantes indianos e seus filhos, cerca de 1% dos americanos, são donos de mais ou menos metade dos motéis de estrada. {7} Distribuições desiguais são comuns.
+22|O judaísmo é ao mesmo tempo um povo, uma fé, uma lei e uma cultura
+23|Por isso confunde quem vê de fora. Você pode ser judeu e nunca rezar, e pode entrar por escolha, venha de onde vier.
+24|Um povo
+25|Os judeus se veem como uma grande família com uma história comum que começa na Terra de Israel. O pertencimento não depende da crença.
+26|A fé em um só Deus
+27|O judaísmo está entre as mais antigas tradições monoteístas. O cristianismo e o islã compartilham muitas de suas figuras: Abraão, Moisés, Davi.
+28|Um modo de viver
+29|A tradição conta 613 mandamentos. Eles tratam do descanso do sábado, da comida, da caridade, da honestidade no comércio e do cuidado com o estrangeiro.
+30|Uma biblioteca
+31|Primeiro a Bíblia hebraica, depois a Mishná (cerca de 200 d.C.) e o Talmude, que registra as discussões e guarda também as opiniões vencidas.
+32|Uma regra acima das outras
+33|A quem lhe pediu que ensinasse toda a Torá num pé só, o sábio Hillel respondeu: o que é odioso para você, não faça ao outro. O resto é comentário; vá e estude. (Talmude, Shabat 31a)
+34|Muitas correntes
+35|Ortodoxos, conservadores, reformistas, seculares e outros discordam sobre lei, oração, papel das mulheres e política. Nenhum papa ou conselho fala por todos os judeus.
+36|As histórias da Bíblia, e o que o solo mostra
+37|A Bíblia hebraica é uma biblioteca escrita ao longo de séculos. Parte de sua história é confirmada por inscrições de inimigos, parte não tem prova externa, e parte nunca pretendeu ser reportagem.
+38|Torá
+39|Cinco livros: a criação, o dilúvio, Abraão e Sara, José no Egito, Moisés, o Êxodo, o Sinai e as leis. Toda sinagoga a lê em voz alta ao longo do ano, num rolo escrito à mão.
+40|Profetas
+41|Josué, os juízes, os reis Saul, Davi e Salomão, a divisão em dois reinos e sua queda. Isaías, Jeremias e Amós atacam a injustiça, antes de tudo entre o próprio povo.
+42|Escritos
+43|Salmos, Provérbios, Jó, Rute, Ester, Eclesiastes e outros: poesia, dúvida, amor e sobrevivência longe de casa.
+44|Quem escreveu a Torá?
+45|Segundo a tradição, Moisés, ditado por Deus. A maioria dos pesquisadores vê vários autores e editores ao longo de muito tempo, e ainda discute quem e quando. {39}
+46|História por história
+47|A criação e o dilúvio
+48|Uma história de sentido
+49|O relato do dilúvio se apoia em histórias mais antigas dos vizinhos de Israel no antigo Oriente Próximo. {40} Muitos judeus, inclusive religiosos, leem esses capítulos como ensinamento sobre a humanidade, não como ciência.
+50|Abraão, Isaac e Jacó
+51|Nenhuma prova direta
+52|Nenhuma inscrição da época deles os menciona. É o que se espera de uma família de pastores: isso não prova nem refuta a história.
+53|A saída do Egito
+54|Nenhuma prova direta; em debate
+55|A maioria dos pesquisadores não aceita o relato como está escrito. Muitos ainda pensam que há um núcleo histórico, como um grupo menor que saiu do Egito. {33}
+56|As muralhas de Jericó
+57|Contestado
+58|Muitos arqueólogos sustentam que as datas do sítio não combinam com a história de Josué. Uma minoria defende que sim. {34}
+59|Um povo chamado Israel
+60|Confirmado fora da Bíblia
+61|A estela de vitória do faraó Merneptá, de cerca de 1208 a.C., afirma ter destruído Israel. É a menção mais antiga conhecida do nome. {31}
+62|O rei Davi
+63|Dinastia atestada, tamanho em disputa
+64|Uma pedra do século IX a.C. de Tel Dan, erguida por um rei inimigo, menciona a “casa de Davi”. {32} O tamanho do reino de Davi continua em debate.
+65|Ezequias e a invasão assíria
+66|Muito bem documentado
+67|O rei assírio Senaqueribe deixou seu próprio registro da campanha de 701 a.C. {35} Os relevos de seu palácio mostram a queda de Laquis, cidade citada na Bíblia. {36}
+68|O exílio na Babilônia
+69|Uma crônica babilônica registra a tomada de Jerusalém em 597 a.C. {37} Outra tabuleta lista rações para o rei exilado Joaquim e seus filhos. {43}
+70|O próprio texto
+71|Preservado no solo
+72|Dois amuletos de prata de Jerusalém, com cerca de 2.600 anos, trazem a bênção sacerdotal que os judeus ainda recitam. {38} Os Manuscritos do Mar Morto contêm livros bíblicos dos últimos séculos a.C. {39}
+73|A arqueologia não pode provar nem refutar Deus. Ela mostra que o povo de Israel vivia nesta terra há cerca de 3.200 anos, e que as raízes judaicas ali são história, não invenção. Ela não resolve as fronteiras políticas de hoje.
+74|Os judeus são um povo pequeno, disperso e muito misturado
+75|Cerca de 46% dos judeus do mundo vivem em Israel. {2} A maioria dos outros vive nos Estados Unidos, com comunidades menores na França, Canadá, Reino Unido, Argentina, Brasil e outros lugares.
+76|Eles não são uma raça. Há judeus de origem europeia, do Oriente Médio, do norte da África, etíope, indiana e muitas outras, e convertidos de todas as origens.
+77|Estudos genéticos indicam que os judeus asquenazes descendem principalmente de populações do Oriente Médio e da Europa, e compartilham muita ancestralidade com outros grupos judaicos. {19}
+78|População judaica mundial, em milhões
+79|1939, antes do Holocausto
+82|Oitenta anos depois, o número ainda não voltou ao que era. {1} {3} {4}
+83|Asquenazes
+84|Comunidades formadas na Renânia e depois na Europa Oriental. Língua histórica: iídiche.
+85|Sefarditas
+86|Descendentes dos judeus expulsos da Espanha em 1492 e, pouco depois, de Portugal. Língua histórica: ladino.
+87|Mizrahim
+88|Judeus do Iraque, Irã, Iêmen, Síria e outras terras do Oriente Médio. Muitos falaram judeu-árabe por séculos.
+89|Beta Israel e outros
+90|Judeus etíopes, judeus de Cochim na Índia, judeus das montanhas do Cáucaso e outros.
+91|Qualquer pessoa pode se tornar judia, mas ninguém é pressionado a isso
+92|O judaísmo não envia missionários e considera que pessoas boas de qualquer fé não precisam se converter. Quem quer entrar passa por um processo sério, que costuma levar meses ou anos. {15}
+93|Procurar um rabino
+94|Pela tradição, o rabino primeiro verifica se a pessoa entende o peso da escolha.
+95|Estudar e viver
+96|Sábado, festas, oração, noções de hebraico e vida numa comunidade.
+97|Apresentar-se a um tribunal rabínico
+98|Três membros verificam sinceridade, conhecimento e livre vontade. A prática tradicional também exige a circuncisão dos homens. {15}
+99|Imergir numa micvê
+100|Depois do banho ritual a pessoa recebe um nome hebraico e é judia. É proibido lembrar aos convertidos o seu passado. (Mishná, Bava Metzia 4:10)
+101|Ortodoxo
+102|Exige aceitação plena dos mandamentos, circuncisão, imersão e um tribunal ortodoxo.
+103|Conservador
+104|Exige estudo, tribunal, circuncisão e imersão, com uma visão menos rígida da prática diária.
+105|Reformista
+106|Centra-se em estudo e compromisso. Cada rabino decide se os rituais são exigidos ou recomendados. {16}
+107|Em Israel
+108|Desde uma decisão judicial de 2021, as conversões reformistas e conservadoras feitas em Israel valem para a cidadania. O Rabinato-Chefe, que controla o casamento judaico, não as aceita. {17} {18} Verifique as regras atuais antes de agir.
+109|Por que há tantos judeus em algumas áreas?
+110|A diferença é real. Os judeus são cerca de 0,2% da humanidade e cerca de 22% dos laureados do Nobel. {5} Não existe lista oficial de laureados judeus: essa contagem inclui pessoas com apenas um dos pais judeu, qualquer que fosse sua crença. Mas a maior parte da humanidade nunca teve acesso a uma universidade de pesquisa, por isso a comparação mais justa é dentro de um mesmo país: cerca de 2% dos americanos e cerca de 36% dos laureados americanos. {5}
+111|A história explica boa parte. Aqui estão as principais explicações, com uma indicação honesta da força de cada uma.
+112|Ler como dever religioso
+113|Apoiado, ainda em debate
+114|Depois da queda do Templo em 70 d.C., líderes judeus passaram a defender o estudo para todos, e não só para uma elite. Os economistas Botticini e Eckstein argumentam que isso levou os judeus da agricultura ao trabalho urbano qualificado. {12} Alguns historiadores contestam sua leitura das provas. {13}
+115|A vida nas cidades
+116|Bem documentado
+117|Em 1492 a maioria dos judeus era de moradores de cidades que sabiam ler, em ofícios, comércio e medicina. {12} Quando a ciência e a indústria decolaram, foi nas cidades.
+118|Portas que enfim se abriram
+119|A emancipação na Europa e a migração para a América abriram as universidades a pessoas que já estavam preparadas. Em 1920 a Columbia era quase 40% judaica, e grandes universidades agiram então para reduzir esses números. {8}
+120|Pressão e habilidades portáteis
+121|Uma minoria sob risco de expulsão investe no que pode carregar: conhecimento, profissões, contatos. Quanto a exclusão da terra e das corporações de ofício explica isso é motivo de disputa. {14}
+122|Uma cultura de debate
+123|Plausível, difícil de medir
+124|O estudo tradicional é feito em duplas que se desafiam, e a Mishná elogia a discussão em nome do céu (Avot 5:17). É bom treino para a ciência e o direito.
+125|Genes
+126|Não comprovado
+127|Nenhuma prova aceita mostra que os genes expliquem isso. Os resultados variam muito dentro do mesmo povo: 64% dos judeus reformistas nos EUA concluíram a faculdade, contra 37% dos ortodoxos. {10} Isso aponta para escolhas e ambiente.
+128|A maioria dos judeus é gente comum, e muitos são pobres
+130|das famílias ultraortodoxas em Israel viviam abaixo da linha da pobreza em 2023, contra 14% dos outros judeus. {11}
+132|dos judeus americanos tiveram dificuldade, em um ano, para pagar comida, moradia, saúde ou outras contas. {9}
+134|dos judeus americanos vivem em lares com renda abaixo de 30.000 dólares. Entre todos os adultos dos EUA, são 26%. {9}
+135|Todo grupo se destaca em algum lugar, e isso é normal
+136|A maioria dos jogadores da NBA é negra, e ninguém sério chama isso de complô. O corpo faz parte da história: a altura é em grande parte herdada. Mas homens americanos negros e brancos têm quase a mesma altura média, cerca de 176 cm. {41} Negros americanos tendem a ter membros mais longos para a sua altura, {42} o que provavelmente ajuda. Isso sozinho não explica a diferença.
+137|Nas décadas antes da Segunda Guerra Mundial, o basquete era dominado por judeus. A primeira cesta da história da NBA foi feita por um jogador judeu, Ossie Schectman. {8} Jornalistas da época diziam que os judeus tinham aptidão natural para o jogo.
+138|Era uma explicação ruim naquele tempo, e o corpo sozinho não basta hoje. O basquete era o esporte dos bairros pobres, e judeus viviam lá. Depois foram os negros americanos, que construíram a maior cultura de basquete do mundo. Campeões surgem de um corpo adequado somado a lugar, acesso, modelos e anos de treino.
+139|O mesmo vale para os americanos de origem vietnamita nos salões de unhas, ofício que começou quando uma atriz levou sua manicure a um campo de refugiados em 1975, para coreanos em lavanderias ou iemenitas em mercearias. {30}
+140|Com os judeus e o estudo, a vantagem documentada é cultural e histórica, sem vantagem física comprovada. Em nenhum dos casos há complô. Uma vantagem assim não é para esconder, invejar ou se gabar.
+141|Os judeus e os prêmios Nobel
+142|Parcela da população mundial
+143|Parcela dos laureados
+144|Negros americanos e a NBA
+145|Parcela da população dos EUA
+146|Parcela dos jogadores
+147|Americanos de origem indiana e motéis de estrada
+148|Parcela dos motéis
+149|Números arredondados. {5} {6} {7}
+150|Falso
+151|Nove acusações antigas, e o que dizem as provas
+152|Em uma pesquisa de 2024 em 103 países e territórios, 46% dos adultos disseram que pelo menos seis de 11 afirmações negativas sobre judeus eram verdadeiras ou provavelmente verdadeiras. {27} A pesquisa mede a crença em estereótipos, não o apoio à violência. A maioria dessas ideias é muito mais antiga que a internet.
+153|Os judeus usam o sangue de crianças
+154|Inglaterra, 1144
+155|Um menino chamado Guilherme foi encontrado morto perto de Norwich, e os judeus foram acusados falsamente. O libelo se espalhou e muitas vezes levou à violência de multidões. {20} O papa Inocêncio IV condenou a acusação em 1247. {21} A lei judaica proíbe consumir qualquer sangue, até de animais. Os nazistas usaram a mentira mesmo assim. {20}
+156|Os judeus mataram Jesus
+157|Primeiros séculos cristãos
+158|A crucificação era uma pena romana, executada pela autoridade romana. Jesus e seus primeiros seguidores eram judeus. Em 1965 a Igreja Católica rejeitou a culpa coletiva dos judeus. {22}
+159|Os judeus envenenaram os poços
+160|A Peste Negra, 1348
+161|Os judeus também morriam da peste. Já em 1348 o papa Clemente VI pediu aos líderes da Igreja que os protegessem dessa acusação. {21} A doença é causada por uma bactéria.
+162|Um conselho secreto planeja dominar o mundo
+163|Os Protocolos, Rússia, início do século XX
+164|Os Protocolos são uma falsificação. Em 1921 o Times de Londres mostrou que foram copiados de uma sátira de 1864 sobre Napoleão III que nunca menciona judeus. {24} As reuniões descritas nunca aconteceram, e tal órgão nunca existiu.
+165|Os Rothschild são donos dos bancos
+166|Um panfleto de Paris, 1846
+167|O autor assinou como “Satã” e inventou uma história sobre Waterloo. Nathan Rothschild não estava lá, e nenhuma prova mostra que ele enganou o mercado. {23} {26} O banco da família foi de fato o maior do mundo no século XIX. {136} Isso não durou: os nazistas tomaram a casa de Viena, que depois foi vendida. {137} O Federal Reserve dos EUA não pertence a ninguém. {25} Uma família judia rica não é “os judeus”.
+168|Os judeus de hoje são na verdade cazares
+169|Popularizado no século XX
+170|Um estudo de 2013, com o maior conjunto de dados então disponível, comparou 106 populações e não encontrou sinal de origem cazar. {19} E a tese nada diria sobre os judeus do Iêmen, Marrocos ou Iraque.
+171|Os judeus só são leais a Israel
+172|Uma acusação antiga com roupa nova
+173|56% dos adultos pesquisados acreditam nisso. {28} Na Primeira Guerra Mundial, cerca de 100.000 judeus vestiram o uniforme alemão e cerca de 12.000 deles morreram. {29} Cerca de 250.000 serviram nas forças dos EUA e cerca de 40.000 nas do Império Britânico. {138} Cada um lutou por seu país, até contra judeus do outro lado. Como em muitas diásporas, a maioria dos judeus se sente ligada a outro país e é cidadã do seu.
+174|Os judeus nascem bons com dinheiro
+175|Europa medieval
+176|Parece elogio e funciona como insulto. A historiadora Julie Mell argumenta que os emprestadores profissionais eram uma pequena elite entre os judeus medievais. {14} Os dados de pobreza acima falam pelo presente.
+177|“Escolhido” significa superior
+180|Quatro perguntas que expõem uma teoria da conspiração
+181|Algo poderia refutá-la?
+182|Se todo contra-argumento vira “prova” do encobrimento, não é uma teoria. É um círculo fechado.
+183|Ela se contradiz?
+184|Os judeus já foram culpados pelo capitalismo e pelo comunismo, por se isolarem e por se misturarem.
+185|Ela diz “os judeus”?
+186|Dezesseis milhões de pessoas não têm uma só opinião, muito menos um só plano. Pessoas com nome fazem coisas específicas.
+187|Você diria isso de outro grupo?
+188|Troque por católicos, indianos ou médicos. Se agora soa absurdo, já era absurdo antes.
+189|E as críticas a Israel?
+190|Criticar um governo israelense ou suas políticas é legítimo, e os judeus fazem isso o tempo todo. Vira ódio aos judeus quando se culpa cada judeu por isso, ou quando os velhos mitos acima voltam com outro nome.
+191|Um único ser humano foi criado primeiro, pela paz entre as pessoas, para que ninguém dissesse ao outro: meu pai foi maior que o seu.
+192|Mishná, Sanhedrin 4:5, cerca de 1.800 anos atrás
+193|Fontes e limites
+194|Os números são estimativas e variam conforme quem conta como judeu. As traduções dos textos antigos são nossas. Alguns links levam a resumos jornalísticos ou à Wikipédia, que listam os estudos originais. Onde os pesquisadores discordam, a página diz.
+195|De um mundo falho a um mundo justo
+196|Muitos povos falavam de uma era de ouro perdida. Os profetas de Israel puseram o mundo bom à nossa frente, como tarefa. Daí nasceu a esperança de um líder que o realizasse.
+197|O mundo ainda não é como deveria ser
+198|Abraão discute
+200|O juiz de toda a terra não fará justiça?
+201|Gênesis 18:25
+202|Abraão exige justiça até de Deus, e discute em favor do povo de Sodoma, que não é o seu. Este é o ponto de partida: o que acontece no mundo nem sempre é o certo, e pode-se e deve-se protestar.
+203|A justiça é um dever
+204|A lei está acima do rei
+206|Justiça, justiça buscarás.
+207|Deuteronômio 16:20
+208|A justiça não é só um sonho, é lei: juízes honestos, sem suborno, e proteção ao estrangeiro, ao órfão e à viúva. O rei também está sujeito à Torá e não pode se julgar acima de seus irmãos (Deuteronômio 17).
+209|Uma visão para todas as nações
+210|Os profetas
+212|Nação não levantará espada contra nação, nem aprenderão mais a guerra.
+213|Isaías 2:4
+214|Isaías e Miqueias descrevem dias em que as nações param de lutar e as espadas viram ferramentas de trabalho. A visão é para toda a humanidade, não só para Israel.
+215|Por que um líder?
+216|Messias significa ungido
+218|Ele julgará os pobres com justiça.
+219|Isaías 11:4
+220|Os reis eram ungidos com óleo, e daí vem a palavra messias. Muitos decepcionaram os profetas, e cresceu a esperança em um rei diferente, da casa de Davi, que julgasse os pobres com equidade e não governasse em benefício próprio.
+221|Um homem, não um deus
+222|Maimônides
+224|Não haverá fome nem guerra, nem inveja nem rivalidade.
+225|Mishné Torá, Leis dos Reis 12:5
+226|Para Maimônides, o messias é de carne e osso e não precisa fazer milagres. O mundo seguirá seu curso natural, sem fome, guerra ou inveja. Ele também escreve claramente que os sábios não ansiavam por esses dias para dominar o mundo. {103}
+227|Não esperar de braços cruzados
+228|Raban Yohanan ben Zakai
+230|Se você tem uma muda na mão e lhe dizem que o messias chegou, vá primeiro plantar a muda.
+231|Avot de-Rabi Natan, versão B, 31
+232|Quem está plantando uma árvore e ouve que o messias chegou deve antes terminar de plantar. Os judeus ortodoxos esperam um líder que virá. Muitos judeus reformistas falam de uma era messiânica que as pessoas constroem juntas. {104}
+233|O perigo da esperança
+234|Esse anseio sustentou os judeus em tempos difíceis, mas também levou a desastres quando se acreditou que o messias já estava aqui: a revolta de Bar Kokhba no século II e Shabetai Tzvi no XVII. {105} Por isso a tradição espera a redenção e desconfia de quem se declara redentor.
+235|Quatro ideias no coração do judaísmo
+236|Antes das leis e dos costumes vêm quatro afirmações sobre o ser humano. Cada uma está ligada a uma história ou prática que os judeus repetem toda semana ou todo ano.
+237|Liberdade
+239|Eu sou o Senhor teu Deus, que te tirei do Egito, da casa da escravidão.
+240|Êxodo 20:2
+241|Os Dez Mandamentos se abrem com um Deus que liberta escravos, não com a criação do mundo. No Pessach pede-se a cada um que se sinta como se ele mesmo tivesse saído do Egito. Mais tarde a história deu palavras aos negros escravizados na América e ao movimento pelos direitos civis.
+242|Valor igual
+243|Criado à imagem de Deus
+245|Deus criou o ser humano à sua imagem.
+246|Gênesis 1:27
+247|O versículo fala da humanidade, não dos judeus. No antigo Oriente Próximo, em geral era o rei que se chamava imagem de um deus; aqui são todos. A Torá também exige uma só lei para o estrangeiro e o cidadão (Levítico 24:22). Pela contagem do Talmude, ela adverte 36 vezes sobre como se trata o estrangeiro.
+248|Dignidade para todas as condições
+249|O sábado
+251|Para que teu servo e tua serva descansem como tu.
+252|Deuteronômio 5:14
+253|Um dia em cada sete, ninguém é ferramenta de ninguém. O descanso é do dono, do servo, do estrangeiro e até do animal de trabalho, e a razão dada é a memória da escravidão. A folga semanal de grande parte do mundo tem raízes aqui.
+254|Sempre se pode reparar
+255|Tikun olam e teshuvá
+257|Não te cabe terminar a obra, mas não és livre para abandoná-la.
+258|Mishná, Avot 2:16
+259|Teshuvá, retorno, significa que se pode mudar em qualquer idade: admitir, pedir desculpas, reparar, agir de outro modo. Tikun olam, reparar o mundo, começou como termo para decisões rabínicas, algumas para proteger os fracos, ganhou sentido místico na Cabala e hoje designa a responsabilidade social.
+260|Ideais e realidade
+261|Estes são ideais, e os judeus nem sempre estiveram à altura deles. A própria Torá limita a escravidão e não a abole, e a lei tradicional não deu às mulheres condição igual. Boa parte da história judaica é uma discussão sobre como levar essas quatro ideias adiante.
+262|Lugares onde a história aconteceu
+263|Pedras, desertos e sinagogas em três continentes. Role para o lado ou use os botões.
+264|Foto
+265|Fotos do Wikimedia Commons, recortadas e redimensionadas. Cada uma mantém sua própria licença.
+266|Jerusalém
+267|A Cidade Velha vista do leste. No centro está o Monte do Templo, que os muçulmanos chamam de al-Haram al-Sharif, com o Domo da Rocha. A cidade é sagrada para judeus, cristãos e muçulmanos.
+268|O Muro Ocidental, Jerusalém
+269|Um muro de sustentação do complexo do Templo que o rei Herodes ampliou no século I a.C. Judeus rezam junto a ele há séculos.
+270|Monte Sinai, Egito
+271|Nascer do sol nas montanhas do Sinai. É o local tradicional da entrega da Torá; ninguém sabe onde ficava o Sinai bíblico.
+272|Jericó
+273|Uma torre de pedra de cerca de 10.000 anos, milhares de anos mais antiga que a história de Josué.
+274|Tel Dan, Galileia
+275|A porta da cidade israelita. A pedra que menciona a “casa de Davi” foi encontrada neste sítio.
+276|Laquis
+277|A colina da cidade bíblica que o rei assírio Senaqueribe conquistou em 701 a.C. e mostrou nas paredes de seu palácio.
+278|Qumran, Mar Morto
+279|Os Manuscritos do Mar Morto foram encontrados em cavernas da região entre 1947 e 1956.
+280|Massada
+281|A fortaleza de Herodes no deserto. Rebeldes judeus resistiram aqui após a queda de Jerusalém, até que os romanos a tomaram por volta de 73 d.C.
+282|Arco de Tito, Roma
+283|Um relevo romano de vitória: romanos carregam em triunfo a menorá do Templo destruído. Uma tradição judaica vê nos carregadores judeus cativos, mas os pesquisadores os identificam como romanos. {68}
+284|Cafarnaum, Mar da Galileia
+285|Restos de uma sinagoga geralmente datada do século IV ou V.
+286|Toledo, Espanha
+287|Construída como sinagoga por volta de 1200, com os arcos da Espanha islâmica, e depois transformada na igreja de Santa María la Blanca.
+288|Worms, Alemanha
+289|A sinagoga remonta a 1034. Os nazistas a destruíram, e ela foi reconstruída em 1961. O jovem Rashi estudou nesta cidade.
+290|Djerba, Tunísia
+291|A sinagoga El Ghriba, em uma das comunidades judaicas mais antigas do norte da África. Peregrinos ainda vêm todos os anos.
+292|Kochi, Índia
+293|A sinagoga Paradesi, construída em 1568, com suas lâmpadas de vidro.
+294|O que o Novo Testamento e o Alcorão dizem sobre a raiz judaica
+295|O cristianismo e o islã cresceram da fé de Abraão e da história de Israel, e suas próprias escrituras dizem isso. O próprio Jesus nasceu judeu, viveu como judeu e morreu judeu; o cristianismo só se tornou religião separada depois dele. {67}
+296|Cristianismo
+298|… porque a salvação vem dos judeus.
+299|João 4:22
+300|Jesus, falando a uma mulher samaritana.
+301|… não és tu que sustentas a raiz, é a raiz que te sustenta.
+302|Romanos 11:18
+303|Paulo diz aos cristãos não judeus que não desprezem os judeus. Ele os retrata como ramos enxertados numa oliveira.
+304|Não penseis que vim abolir a lei ou os profetas; não vim abolir, mas cumprir.
+305|Mateus 5:17
+306|Do Sermão da Montanha.
+307|… deles são a adoção, a glória, as alianças, a entrega da lei, o culto e as promessas …
+308|Romanos 9:4
+309|Paulo lista o que pertence aos israelitas, seu próprio povo.
+310|Durante séculos grande parte da Igreja ensinou que havia substituído Israel, e passagens do Novo Testamento foram usadas para justificar a perseguição. Um documento do Vaticano de 2015 rejeita esse ensinamento e cita Paulo: os dons e o chamado de Deus são irrevogáveis (Romanos 11:29). {53}
+311|Islã
+313|Fizemos descer a Torá, na qual há orientação e luz …
+314|Alcorão 5:44
+315|A Torá é um livro revelado no islã.
+317|Filhos de Israel, lembrai-vos do favor que vos concedi, e de que vos preferi aos mundos.
+318|Alcorão 2:47
+319|As palavras voltam em 2:122. Os comentaristas clássicos em geral explicam “os mundos” como os povos daquele tempo. {52}
+321|Dizei: cremos em Deus, no que nos foi revelado, e a Abraão, Ismael, Isaac, Jacó e às tribos, e no que foi dado a Moisés e a Jesus …
+322|Alcorão 2:136
+323|Um muçulmano deve honrar os profetas de Israel.
+325|… nosso Deus e vosso Deus é um só, e a Ele nos submetemos.
+326|Alcorão 29:46
+327|De um versículo sobre como falar com judeus e cristãos.
+328|O islã se vê como a restauração da fé original de Abraão, que segundo o Alcorão não era judeu nem cristão (3:67). O Alcorão também contém versículos duros sobre alguns judeus, que muitos comentaristas ligam a pessoas e conflitos específicos.
+329|Vir primeiro não é o mesmo que ser melhor.
+330|O judaísmo é a mais antiga das três, e as outras reconhecem a dívida. Cada uma mantém sua própria pretensão de verdade, e nenhum desses versículos prova que uma fé está certa. Eles mostram que odiar os judeus é cortar uma raiz compartilhada por bilhões.
+331|As traduções do Novo Testamento e do sentido dos versículos do Alcorão são nossas. Os textos de referência estão nas fontes. {50} {51}
+332|A população árabe também é uma mistura
+333|Ao lado de descendentes de moradores antigos vieram migrantes do Egito, da Síria, do Hauran e de outras áreas, e sobrenomes como Masri, Halabi e Hourani guardam essa memória. {65} Os registros britânicos deixaram escapar parte das chegadas, e os pesquisadores discordam sobre quantas foram. {66}
+334|Comparado com quem? Por que a prova genética é difícil
+335|O DNA não traz o nome de um povo ou de um país. Todo resultado é uma comparação, e só vale tanto quanto o grupo do outro lado.
+336|Toda porcentagem depende da comparação
+337|“Ancestralidade levantina” significa semelhança com um grupo que os pesquisadores escolheram para representar o Levante. Escolha outro grupo e as porcentagens mudam. Por isso os testes são repetidos com vários grupos e métodos.
+338|Os nomes são mais novos que os ossos
+339|O primeiro uso registrado de “palestino” por árabes da terra para se descrever é de 1898, e se espalhou depois de 1908. {61} Portanto nenhuma amostra antiga traz esse rótulo. Mas um nome novo não significa um povo novo: eles também tiveram antepassados, e entre eles também se encontra ancestralidade local antiga. {59} Nenhum osso antigo está rotulado “asquenaze” tampouco.
+340|Faltam ossos da Judeia
+341|Das 73 pessoas do estudo de 2020, só duas eram da Idade do Ferro. {59} Em 2023 foi divulgado DNA parcial de duas pessoas de um túmulo da época do Primeiro Templo perto de Jerusalém. {62} É um começo, não uma amostra.
+342|E os hasmoneus?
+343|Nenhum esqueleto foi identificado com segurança como hasmoneu. Ossos da caverna de Abba, em Jerusalém, foram ligados ao último rei hasmoneu, Matatias Antígono, mas a identificação é contestada. {63}
+344|Um caminho indireto: os sacerdotes
+345|Já em 1997 um estudo na Nature, com 188 homens, mostrou que os cohanim diferem de outros judeus em marcadores do cromossomo Y. {146} Um estudo de dezembro de 2026 concluiu que cerca de 45% dos cohanim testados compartilham um ancestral masculino de cerca de 850 a.C. Um ramo aparentado apareceu em ossos antigos de Megido e Sídon. A faixa estatística é ampla, de 1291 a 440 a.C. A amostra é pequena e não prova descendência de Aarão. {64}
+346|Uma testemunha entre várias
+347|O DNA combina com uma origem no Levante, mas sozinho não chega à Judeia. O vínculo com a Judeia se apoia em inscrições, moedas, na língua hebraica, em escavações e em fontes escritas.
+348|A mistura combina com a história
+349|Os judeus são um povo e não uma raça, então ancestralidade europeia entre os asquenazes é o esperado. Eles viveram na Europa por mais de mil anos, casaram-se ali e aceitaram convertidos. O que precisa de explicação é a outra parte: uma ancestralidade do Levante que durou por todos esses séculos. O DNA não pode nomear a Judeia, mas junto com a história escrita e a arqueologia aponta para antepassados que vieram de lá.
+350|O que os estudos de DNA dizem sobre os judeus e o Oriente Médio
+351|Sete artigos revisados por pares, publicados entre 2000 e 2022. Juntos, eles apoiam fortemente um vínculo antigo com o Oriente Médio na maioria das comunidades judaicas. Mostram também muita mistura no caminho.
+352|Linhagens masculinas
+353|O DNA passado de pai para filho foi comparado em 1.371 homens de 29 populações. Seis dos sete grupos judaicos ficaram próximos entre si, junto a povos do Oriente Médio que incluíam palestinos e sírios.
+354|O genoma inteiro, 14 comunidades
+355|A maioria dos grupos judaicos formou um conjunto compacto, perto de drusos e cipriotas. Judeus etíopes e indianos ficaram mais perto de seus vizinhos na Etiópia e na Índia.
+356|Sete grupos da diáspora
+357|Judeus iranianos, iraquianos, sírios, italianos, turcos, gregos e asquenazes compartilham ancestralidade do Oriente Médio, cada um com uma quantidade diferente de mistura europeia ou norte-africana.
+358|Linhagens femininas: as mulheres que entraram
+359|As quatro principais linhagens maternas asquenazes, cerca de 40% do total, remontam à Europa pré-histórica. Os autores concluem que muitas mulheres europeias entraram em comunidades judaicas por conversão.
+360|Quando a mistura aconteceu
+361|A ancestralidade asquenaze combina fontes do Oriente Médio e da Europa. Uma primeira mistura, provavelmente no sul da Europa, ocorreu há cerca de 25 a 50 gerações.
+362|Ossos antigos da terra
+363|DNA de 73 pessoas que viveram no sul do Levante nas idades do Bronze e do Ferro. Populações modernas ligadas à região, entre elas grupos judaicos e árabes, em geral carregam uma parte considerável de ancestralidade aparentada.
+364|Um cemitério judaico medieval
+365|DNA de 33 judeus enterrados em Erfurt, Alemanha, no século XIV. Eles se pareciam com os asquenazes de hoje, portanto a mistura principal já estava feita. Modelos anteriores estimavam a parte europeia da ancestralidade asquenaze em cerca de 50–70%.
+366|O que isso mostra
+367|O vínculo com o Oriente Médio é real e foi encontrado por equipes diferentes com métodos diferentes. A afirmação de que os judeus não têm raízes na região não combina com as provas. {19}
+368|O que isso não mostra
+369|Nenhum estudo pode ligar uma pessoa viva a uma figura bíblica, e não existe “gene judeu”. Os resultados são médias de grupos, e os pesquisadores ainda discutem as parcelas exatas.
+370|Uma raiz compartilhada
+371|Palestinos, drusos, libaneses e outros também descendem em parte do povo antigo desta terra. O DNA aqui mostra parentes, não um vencedor.
+372|Pertencer não é biologia
+373|Um convertido sem nenhum antepassado judeu é plenamente judeu. Os genes não decidem quem é judeu, nem decidem os direitos de ninguém.
+374|Assista e aprenda
+375|Filmes curtos, palestras e entrevistas escolhidos pelo modo como explicam o judaísmo e a história judaica. Cada um abre no YouTube.
+376|Todos
+377|História e Holocausto
+378|Pessoas
+379|Abre no YouTube
+380|Idioma
+381|O que torna alguém judeu? Um passeio rápido pela Torá, pelo Talmude e pelas principais correntes.
+382|O dia do descanso em poucos minutos: velas, pão e trabalho deixado de lado.
+383|Como a cidadania e o Iluminismo produziram o judaísmo reformista, conservador e ortodoxo.
+384|O chefe da unidade dos Manuscritos do Mar Morto fala sobre encontrar e preservar os mais antigos manuscritos bíblicos.
+385|Um filme de 38 minutos sobre como o Holocausto se tornou possível. Contém imagens de arquivo perturbadoras.
+386|O médico e filósofo que escreveu em árabe e mudou a lei judaica.
+387|A palestra de um historiador sobre Einstein e seu laço complicado com o judaísmo e o povo judeu.
+388|A história da carta em que Einstein escreveu sobre Deus, religião e ser judeu.
+389|O rabino Jonathan Sacks liga o último álbum de Cohen à leitura semanal da Torá, dias depois da morte do cantor.
+390|O próprio Leonard Cohen sobre a fé e sobre se apresentar em Israel.
+391|Venha ler. Não há segredo aqui
+392|A Torá é aberta a todos, de graça e sem cadastro. Escolha um livro e veja por si mesmo.
+393|Hebraico com uma tradução judaica em inglês, no Sefaria.
+394|O Talmude também está aberto à leitura
+395|Gênesis
+396|A criação, o dilúvio, os patriarcas e as matriarcas, José
+397|Êxodo
+398|A saída da escravidão, o Sinai, os Dez Mandamentos
+399|Levítico
+400|Oferendas, santidade, ama o teu próximo como a ti mesmo
+401|Números
+402|Quarenta anos no deserto
+403|Deuteronômio
+404|Os discursos de despedida de Moisés, Ouve, Israel
+405|Pergunte a este site
+406|Tem uma pergunta sobre o judaísmo, os judeus ou algo que leu aqui? Perguntas difíceis e críticas são bem-vindas.
+407|Escreva uma pergunta
+408|Enviar
+409|Parar
+410|Pensando…
+411|Nova conversa
+412|Fechar
+413|Uma IA (Claude) responde aqui, com base neste site. Ela pode errar e não substitui um rabino nem um historiador. O uso conta na sua própria conta Claude.
+414|A resposta foi cortada. Tente uma pergunta mais específica.
+415|Você atingiu um limite de uso por enquanto. Tente novamente mais tarde.
+416|Algo deu errado e a resposta completa não chegou. Tente enviar de novo.
+417|O chat não está disponível para esta conta ou não foi autorizado. O resto do site funciona normalmente.
+418|Os judeus são uma raça?
+419|Por que há tantos judeus ganhadores do Nobel?
+420|O que o Talmude realmente diz sobre os não judeus?
+421|Como alguém se torna judeu?
+422|Judeus viviam na Europa, no norte da África e no Oriente Médio muito antes que os Estados e identidades nacionais de hoje tomassem forma ali. Aqui está a prova datada mais antiga que encontramos, país por país, em terras que já estiveram sob Roma ou seus reinos aliados. A própria Judeia, a pátria, não está na lista. Escolha um país para ver a prova.
+423|Nenhuma prova sólida
+424|Um indivíduo ou um achado isolado
+425|Uma comunidade
+426|Ainda não encontramos uma fonte datada sólida para Bélgica, Países Baixos, Luxemburgo, Sérvia, Bósnia e Herzegovina, Montenegro, Kosovo ou Armênia. Isso não prova que não viviam judeus lá. As fronteiras são as de hoje.
+427|Século VI a.C.
+428|Exilados de Judá foram assentados na Babilônia, e tabuletas de argila listam rações para seu rei cativo. {43} Roma teve esta terra apenas por pouco tempo.
+429|Século V a.C.
+430|Papiros da ilha de Elefantina, perto da atual Assuã, registram uma comunidade judaica na fronteira sul do Egito. {69}
+431|Século III a.C.
+432|Uma inscrição de Oropos, ao norte de Atenas, menciona Moschos, um judeu libertado da escravidão. {74}
+433|Fim do século III a.C.
+434|O historiador Josefo relata que o rei Antíoco III assentou 2.000 famílias judias da Babilônia na Lídia e na Frígia. {75}
+435|139 a.C.
+436|Um decreto romano expulsou judeus da cidade de Roma, portanto eles já viviam lá. {73}
+437|Século II a.C.
+438|Chipre está entre os lugares que receberam uma carta romana de proteção aos judeus, segundo 1 Macabeus. {76}
+439|Antes de 70 d.C.
+440|Uma comunidade judaica vivia em Sídon no período do Segundo Templo. {77}
+441|A partir de 8 a.C.
+442|Três inscrições de Berenice, a atual Bengasi, descrevem uma comunidade judaica organizada. Uma delas, de cerca de 55 d.C., homenageia doadores para o reparo da sinagoga. {78}
+443|6 d.C.
+444|Arquelau, governante da Judeia e filho de Herodes, foi exilado em Vienne, na Gália. {80} Uma lâmpada com menorás de Orgon é mais ou menos da mesma época, mas não prova um assentamento. {79}
+445|42–43 d.C.
+446|Um túmulo em Hegra foi construído por um homem que sua inscrição chama de judeu. A área pertencia então ao reino nabateu, que Roma depois anexou. {81}
+447|Século I d.C.
+448|Inscrições de Panticapeu, na Crimeia, registram escravos libertados na sinagoga. O reino do Bósforo era cliente de Roma. {82}
+449|Século II d.C.
+451|Lápides judaicas foram encontradas em Constantina e Sétif. {83}
+452|Séculos II–III d.C.
+453|Alguns achados da Dácia romana estão ligados a judeus que chegaram após a conquista romana. As provas são modestas. {87}
+454|Cerca de 200 d.C.
+455|Uma inscrição de construção de Mursa, a atual Osijek, menciona uma casa de oração. {85}
+456|Em Stobi, Policarmo deu parte de sua casa para uma sinagoga e registrou isso numa longa inscrição. A data é debatida. {84}
+457|222–235 d.C.
+458|Em Intercisa, um funcionário da alfândega chamado Cosmius fez uma dedicatória ao imperador. Ela parece mencionar uma sinagoga. {86}
+459|Século III d.C.
+460|Uma sinagoga com um mosaico de menorá foi descoberta em Plovdiv, a antiga Filipópolis. {98}
+461|Uma folha de ouro com as palavras do Shemá Israel foi encontrada no túmulo de uma criança em Halbturn. {88}
+462|Lápides em hebraico, grego e latim foram encontradas em Volubilis. Uma nomeia o chefe de uma sinagoga. {89}
+463|244 d.C.
+464|A sinagoga pintada de Dura-Europos é datada por sua própria inscrição. {90} Escritores antigos mencionam judeus em Antioquia e Damasco muito antes.
+465|Séculos III–IV d.C.
+466|Uma sinagoga com mosaicos ficava em Gerasa, a atual Jerash. {91} Fontes escritas mencionam judeus a leste do Jordão muito antes.
+467|Cerca de 300 d.C.
+469|321 d.C.
+470|Um decreto do imperador Constantino permitiu judeus no conselho municipal de Colônia. Pesquisadores debatem se já existia uma comunidade organizada. A micvê encontrada sob a praça é medieval. {70}
+471|Século IV d.C.
+472|Um anel com uma menorá foi encontrado em Kaiseraugst. Não se sabe como chegou lá. {94}
+473|Antes de cerca de 390 d.C.
+474|Uma placa de mármore com o nome hebraico Yehiel, provavelmente uma lápide, foi encontrada numa vila romana perto de Silves. {93}
+475|Séculos IV–V d.C.
+476|Há menorás esculpidas em túmulos subterrâneos em Rabat. {95}
+477|Antiguidade tardia
+478|Uma sinagoga foi escavada em Saranda, a antiga Onchesmos. {84}
+479|Cerca do século V d.C.
+480|Uma lâmpada a óleo com uma menorá foi encontrada perto de Škocjan. {96}
+481|Judeus podem ter vivido na Britânia romana, mas os poucos indícios são contestados. {97} A comunidade documentada começa depois de 1066.
+482|O contexto desses textos
+483|Alguns dos ditos duros surgiram depois da destruição do Templo e do esmagamento da revolta de Bar Kokhba, quando Roma matava, escravizava e exilava judeus. A frase mais citada contra os gentios é atribuída ao rabi Shimon bar Yochai, que viveu as perseguições de Adriano, e nunca se tornou lei. {111} Outras regras, como limites sobre vinho, refeições em comum e casamento, serviam para afastar os judeus da idolatria e evitar a assimilação de um povo pequeno sem Estado e sem Templo. Nem tudo nasceu da perseguição: os judeus da Babilônia, onde o Talmude babilônico foi editado, viveram longos períodos de relativa calma. {112} O contexto explica esses textos. Não os torna orientação para hoje.
+484|O Talmude e a Cabala
+485|Dois mundos muito citados e pouco conhecidos. Um é um registro de discussões, o outro uma tradição mística. Ambos estão abertos à leitura.
+486|O Talmude: uma discussão de 1.500 anos
+487|O que é
+488|A Mishná foi editada por volta do ano 200 e o Talmude babilônico por volta de 500, data aproximada. {108} Trata de lei, histórias, ética, medicina, sonhos e vida diária, e suas discussões estão em sua maioria em aramaico.
+489|Não é um livro de ordens
+490|O Talmude registra visões opostas e guarda as que foram rejeitadas. Uma única linha costuma ser a opinião de um sábio, contestada por outros na mesma página. Por isso uma citação sem a discussão engana.
+491|O que envelheceu: ciência e medicina
+492|Os sábios usavam o conhecimento de seu tempo, como todos. Há curas, astronomia e demônios que não combinam com o que sabemos hoje. Já na Idade Média os Gueonim escreveram que os sábios não eram médicos e não precisavam ser obedecidos em medicina, e Abraão, filho de Maimônides, escreveu quase o mesmo sobre ciência. {106}
+493|O que envelheceu: a atitude com os de fora
+494|O Talmude também contém ditos e leis duros sobre não judeus. A maioria foi escrita sobre idólatras, às vezes sob domínio hostil. No século XIII o rabino Menachem Meiri sustentou que não se aplicam a povos com religião e moral, como os cristãos. {107} Nem toda autoridade foi tão longe.
+495|E as mulheres e os escravos?
+496|Também aqui o Talmude reflete uma sociedade antiga: mulheres sem condição igual, e a escravidão como parte da vida. Não é preciso justificar isso. Alguns movimentos mudaram a lei, e outros a interpretam com mais cuidado.
+497|O que está vivo hoje
+498|O modo de pensar: perguntar, dar razões, respeitar a opinião divergente. E princípios: salvar uma vida vem antes do sábado, o ônus da prova cabe a quem reivindica, e quem salva uma vida é como se salvasse um mundo inteiro. Para os judeus ortodoxos, a lei que cresceu do Talmude é obrigatória; para os reformistas, é fonte de inspiração.
+499|Cabala: em busca do que está oculto
+500|A Cabala é a mística judaica: uma tentativa de entender como um Deus infinito se relaciona com um mundo limitado e quebrado, e que parte cabe aos seres humanos.
+501|Quando
+502|Ela tomou forma na Provença e na Espanha nos séculos XII e XIII. A tradição atribui o Zohar, seu livro central, ao rabi Shimon bar Yochai, do século II. A maioria dos pesquisadores atribui a parte principal a Moisés de León e seu círculo, na Espanha do século XIII. {110}
+503|As dez sefirot
+504|Deus em si, Ein Sof, o Infinito, está além da compreensão. Deus se revela por dez sefirot, como sabedoria, bondade, rigor e beleza. {109} São símbolos de forças em Deus, no mundo e na alma, não deuses separados.
+505|Os vasos que se quebraram
+506|Em Safed, no século XVI, Isaac Luria ensinou que Deus se retirou para dar lugar a um mundo, que os vasos que continham a luz se quebraram, e que as pessoas recolhem as centelhas com suas ações. Daí vem o sentido místico da reparação.
+507|O que ela não é
+508|A Cabala não é feitiçaria nem plano secreto. Era tida como ensino para poucos por ser difícil e fácil de entender mal, não por haver algo a esconder. Fios vermelhos e água benta à venda são comércio e costume popular, não o coração da Cabala.
+509|Nem todos a aceitam
+510|Ela influenciou profundamente a oração e o hassidismo. Mas alguns rabinos se opuseram, e muitos judeus vivem uma vida judaica plena sem ela. Como o Talmude, traz as ideias de seu tempo.
+511|Este site é oferecido como serviço público, sem fins lucrativos.
+512|© 2026 Todos os direitos reservados. Fotografias, citações e vídeos pertencem a seus donos; as fotografias são mostradas sob a licença indicada ao lado de cada uma.
+513|O calendário hebraico e os nomes dos astros
+514|Um calendário que segue a lua e é corrigido pelo sol, e um céu com nomes da Bíblia, da Babilônia e do Talmude.
+515|Hoje no calendário hebraico, até o pôr do sol
+516|Os doze meses
+517|Oito nomes são comuns ao hebraico e ao árabe da Síria, do Líbano, do Iraque e da Terra de Israel, porque ambos os receberam da mesma fonte mesopotâmica. Um ano embolísmico tem Adar I e Adar II.
+518|Quem deu nome aos astros?
+519|O Talmude (Shabat 156a) lista sete luzes móveis: o sol, a lua e cinco planetas. {117} Os nomes hebraicos em geral descrevem o que se vê, não deuses, ao contrário de nomes como Marte e Vênus.
+520|Mês
+521|Em acádio, a língua da Babilônia
+522|No árabe levantino e iraquiano
+523|Aproximadamente
+524|Nissan,Iyar,Sivan,Tamuz,Av,Elul,Tishrei,Cheshvan,Kislev,Tevet,Shevat,Adar
+525|Lua e sol juntos
+526|Um mês hebraico dura 29 ou 30 dias, seguindo a lua. Doze deles somam cerca de 354 dias, 11 a menos que o ano solar. Por isso se acrescenta um mês de Adar 7 vezes a cada 19 anos. {113} Isso mantém o Pessach na primavera, como a Torá exige (Deuteronômio 16:1).
+527|Comparado a outros calendários
+528|O calendário gregoriano segue só o sol. O islâmico segue só a lua, por isso o Ramadã percorre as estações. O calendário chinês se parece com o hebraico: lua, sol e um mês extra.
+529|O dia começa à noite
+530|“Houve tarde e houve manhã, um dia” (Gênesis 1:5). Por isso o sábado e as festas começam ao pôr do sol. Em hebraico os dias da semana são numerados, primeiro, segundo, terceiro, e só o sétimo tem nome: Shabat.
+531|Os nomes dos meses vieram da Babilônia
+532|Na maior parte da Bíblia os meses são numerados. Os nomes de hoje voltaram com os exilados da Babilônia, como diz abertamente o Talmude de Jerusalém. {114} Tamuz é até o nome de um deus babilônico. Dos nomes mais antigos, a Bíblia guarda Aviv, Ziv, Etanim e Bul.
+533|Das testemunhas ao cálculo
+534|Antigamente, testemunhas que tinham visto a lua nova iam ao tribunal, que proclamava o mês. A tradição atribui o calendário calculado a Hillel II, no século IV. Os pesquisadores veem um processo mais longo. {113} Ainda em 921 uma disputa dura sobre o método eclodiu entre a Terra de Israel e a Babilônia. {115}
+535|De onde vem o número do ano?
+536|Ele conta desde a criação do mundo, por um cálculo tradicional das gerações e eventos da Bíblia. Muitos judeus religiosos também não o tomam como a idade do universo. O Ano-Novo cai em Tishrei, embora na Torá o primeiro mês seja Nissan.
+537|O Sol
+538|Chamá, a quente. A Bíblia costuma chamá-lo de shemesh.
+539|A Lua
+540|Levaná, a branca. O nome bíblico usual é yareach, ligado a uma palavra para mês.
+541|Mercúrio
+542|Kochav, simplesmente “estrela”, abreviação de “estrela do sol”, porque é sempre vista perto do sol.
+543|Vênus
+544|Nogah significa luz brilhante. Depois do sol e da lua, é o corpo mais brilhante do céu.
+545|Marte
+546|Ma’adim, da raiz de vermelho, por sua cor avermelhada.
+547|Júpiter
+548|Tzedek, justiça. Não está claro por que este planeta recebeu o nome.
+549|Saturno
+550|Shabtai, de Shabat. Saturno era ligado ao sétimo dia, como em inglês: Saturday é o dia de Saturno.
+551|Urano
+552|Oron, escolhido por voto popular em 2009 por iniciativa da Academia da Língua Hebraica. Significa pequena luz e ecoa o nome Urano. {116}
+553|Netuno
+554|Rahav, escolhido na mesma votação. É uma antiga criatura marinha mencionada na Bíblia. {116}
+555|Kimá e Kesil
+556|O livro de Jó pergunta: “Podes atar as correntes de Kimá, ou soltar as cordas de Kesil?” (38:31). A maioria dos pesquisadores identifica Kimá com as Plêiades e Kesil com Órion. Um terceiro grupo, Ayish, é debatido. {118}
+558|Mazal era originalmente uma constelação ou uma estação no céu, e em geral a palavra é ligada ao acádio. Assim, “mazal tov” deseja uma boa estrela. O Talmude discute se as estrelas decidem o destino, e uma opinião importante diz que “Israel não tem mazal” (Shabat 156a).
+559|O zodíaco no chão de uma sinagoga
+560|Em Beit Alpha foi descoberto um piso de mosaico do século VI com o zodíaco legendado em hebraico e o sol numa carruagem ao centro. Os pesquisadores discordam se representa o calendário, se era decoração comum ou se tinha sentido mais profundo.
+561|Por que diamantes, bancos, teatro, mágica e cinema?
+562|A exclusão volta aqui muitas vezes: quando portas se fechavam aos judeus, eles se voltavam a áreas abertas ou novas. No cinema e na mágica isso é evidente. Na Idade Média é contestado, e alguns economistas dão mais peso à leitura e ao estudo. {129} Não há aqui traço inato nem plano.
+563|Gemas e diamantes
+564|Na maioria das cidades europeias as corporações de ofício eram fechadas aos judeus, e os diamantes estavam entre os ofícios relativamente abertos. {119} Uma pedra pequena também cruza a fronteira com quem está sendo expulso. Os mercadores tinham parentes em Lisboa, Amsterdã e Índia, e a confiança pessoal pesa muito num negócio fechado com um aperto de mão.
+565|Bancos e empréstimos
+566|A explicação habitual: a Igreja proibia aos cristãos cobrar juros, enquanto a terra e as corporações eram fechadas aos judeus. A historiadora Julie Mell contesta isso. Ela argumenta que só uma pequena elite judaica fazia esse trabalho e que a maioria dos emprestadores era cristã. {121} {122} Governantes às vezes preferiam um emprestador judeu porque era fácil de tributar e fácil de expulsar.
+567|Teatro
+568|A tradição rabínica não gostava de teatro, e a exceção era a peça de Purim. O teatro iídiche profissional só nasceu em 1876, em Iași, Romênia, com Abraham Goldfaden. {123} Imigrantes o levaram a Nova York, e de lá atores, compositores e produtores passaram à Broadway.
+569|Mágica
+570|Trata-se de mágica de palco, não de feitiçaria, que a Torá proíbe. Por volta de 1900 os teatros de variedades precisavam de atrações sem parar, e ninguém pedia diploma, capital ou linhagem. {124} Harry Houdini, filho de rabino, nasceu Erik Weisz em Budapeste. Muitos artistas mudavam de nome para serem aceitos.
+571|Cinema
+572|No início do século XX os filmes eram vistos como diversão barata, e os negócios respeitáveis ficavam longe. Não havia um clube antigo para fechar a porta, e o primeiro investimento era pequeno. Imigrantes judeus fundaram quase todos os grandes estúdios, entre eles Universal, Paramount, Fox e Warner. {125}
+573|O que elas têm em comum?
+574|Áreas em que se podia entrar sem a permissão dos outros, conhecimento e reputação que podiam viajar, e uma comunidade que ensinava e dava crédito. Nem todos tiveram sucesso: a maioria dos judeus era gente comum, alfaiates, mascates e operários, e muitos eram pobres.
+575|Não são só os judeus
+576|Na Antuérpia, antes símbolo dos diamantes judaicos, a maior parte do comércio passou a famílias da Índia, muitas delas jainistas de Gujarat. {120} Elas também vieram com redes familiares, conhecimento e confiança. Ninguém chama isso de complô. Que um estúdio teve um fundador judeu é fato histórico. “Os judeus controlam Hollywood” é mentira: os grandes estúdios hoje são empresas, a maioria de capital aberto, com gestores e acionistas de todas as origens.
