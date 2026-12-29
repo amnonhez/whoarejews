@@ -35,7 +35,8 @@ goodman:["Jazz at Carnegie Hall","Benny Goodman","Black Americans created jazz. 
 berlin:["White Christmas","Irving Berlin","One of the best-loved Christmas songs was written by a Jewish immigrant from the Russian Empire. Bing Crosby first sang it on the radio on Christmas Day 1941."],
 bernstein:["West Side Story","Leonard Bernstein and Stephen Sondheim","Romeo and Juliet move to the streets of New York: two gangs, one love and a plea for tolerance. Bernstein wrote the music and Sondheim the lyrics."],
 dylan:["A songwriter wins the Nobel Prize in Literature","Bob Dylan","Born Robert Zimmerman to a Jewish family in Minnesota. In 2016 he was awarded the Nobel Prize in Literature for the poetry he brought to American song."]},
-w:"Five of the people here fled Nazi or Fascist persecution, or survived it in hiding: Viterbi, Frohman, Bíró, Baer and Chain. What the murdered might have given, nobody can know.",
+w:"Five of the people here fled Nazi or Fascist persecution, or survived it in hiding: Viterbi, Frohman, Bíró, Baer and Chain.",
+e:"What would the world look like with six million more Jews in it, and with their children and grandchildren? Perhaps there would be more medicines and more songs. There would certainly be more tailors, teachers and grandfathers. Each of them was a whole world. (Mishnah, Sanhedrin 4:5)",
 n:"\"Jewish\" here means born to a Jewish family. Some were religious and some were not. Einstein, Salk, Chagall, Kafka and Gershwin appear under People. This is a selection, not a ranking, and every people could write a list of its own."},
 he:{nav:"חדשנות ואמנות",h:"מהטלפון שבכיס ועד המוזיקה שבאוזניים",p:"עשרים וחמישה דברים שיהודים עזרו לתת לעולם, כל אחד עם מקור. איש כאן לא עבד לבד: כל המצאה נשענת על עבודה של אחרים, מכל עם ומכל אמונה. הרשימה מראה מה אנשים יכולים לתת כשהדלתות נפתחות בפניהם.",r:"מקור",g:{t:"הטלפון והמחשב",d:"חיי היום־יום",m:"רפואה",a:"אמנות וקומיקס",s:"מוזיקה"},i:{
 eisler:["המעגל המודפס","פאול אייזלר","הלוח הדק שמחזיק ומחבר את השבבים בטלפון. בווינה לא נתנו לאייזלר לעבוד כמהנדס כי היה יהודי. הוא עבר ללונדון ושם פיתח את הרעיון."],
@@ -63,7 +64,8 @@ goodman:["ג׳ז בקרנגי הול","בני גודמן","את הג׳ז יצר�
 berlin:["White Christmas","אירווינג ברלין","אחד משירי חג המולד האהובים ביותר נכתב בידי מהגר יהודי מהאימפריה הרוסית. בינג קרוסבי שר אותו לראשונה ברדיו ביום חג המולד 1941."],
 bernstein:["סיפור הפרברים","לאונרד ברנשטיין וסטיבן סונדהיים","רומיאו ויוליה עוברים לרחובות ניו יורק: שתי כנופיות, אהבה אחת וקריאה לסובלנות. ברנשטיין כתב את המוזיקה וסונדהיים את המילים."],
 dylan:["כותב שירים זוכה בנובל לספרות","בוב דילן","נולד בשם רוברט צימרמן למשפחה יהודית במינסוטה. ב־2016 קיבל את פרס נובל לספרות על השירה שהביא אל הזמר האמריקאי."]},
-w:"חמישה מהאנשים שכאן ברחו מרדיפות הנאצים או הפשיסטים, או שרדו אותן במסתור: ויטרבי, פרוהמן, בירו, באר וצ׳יין. מה היו יכולים לתת אלה שנרצחו, איש לא יוכל לדעת.",
+w:"חמישה מהאנשים שכאן ברחו מרדיפות הנאצים או הפשיסטים, או שרדו אותן במסתור: ויטרבי, פרוהמן, בירו, באר וצ׳יין.",
+e:"איך היה נראה העולם עם עוד שישה מיליון יהודים, ועם הילדים והנכדים שלהם? אולי היו בו עוד תרופות ועוד שירים. ובוודאי היו בו עוד חייטים, מורות וסבים. כל אחד מהם היה עולם מלא. (משנה, סנהדרין ד, ה)",
 n:"\"יהודי\" כאן פירושו מי שנולד למשפחה יהודית. חלקם היו דתיים וחלקם לא. איינשטיין, סאלק, שאגאל, קפקא וגרשווין מופיעים בפרק האישים. זה מבחר ולא דירוג, וכל עם יכול לכתוב רשימה משלו."},
 ar:{nav:"الابتكار والفن",h:"من الهاتف في جيبك إلى الموسيقى في أذنيك",p:"خمسة وعشرون شيئًا ساهم يهود في تقديمها إلى العالم، ولكل منها مصدر. لم يعمل أحد هنا وحده: فكل اختراع يقوم على عمل آخرين من كل شعب ودين. وتُظهر القائمة ما يستطيع الناس أن يقدموه حين تُفتح لهم الأبواب.",r:"المصدر",g:{t:"الهاتف والحاسوب",d:"الحياة اليومية",m:"الطب",a:"الفن والقصص المصورة",s:"الموسيقى"},i:{
 eisler:["لوحة الدوائر المطبوعة","باول آيسلر","هي اللوحة الرقيقة التي تحمل الشرائح في الهاتف وتصل بينها. في فيينا حال كونه يهوديًا دون عمله مهندسًا، فانتقل إلى لندن وطوّر الفكرة هناك."],
@@ -91,7 +93,8 @@ goodman:["الجاز في قاعة كارنيغي","بيني غودمان","ال
 berlin:["White Christmas","إرفينغ برلين","إحدى أحب أغاني عيد الميلاد كتبها مهاجر يهودي من الإمبراطورية الروسية. وغناها بينغ كروسبي لأول مرة في الإذاعة يوم عيد الميلاد عام 1941."],
 bernstein:["قصة الحي الغربي","ليونارد برنستاين وستيفن سوندهايم","ينتقل روميو وجولييت إلى شوارع نيويورك: عصابتان وحب واحد ودعوة إلى التسامح. كتب برنستاين الموسيقى وسوندهايم الكلمات."],
 dylan:["كاتب أغانٍ يفوز بنوبل للآداب","بوب ديلان","وُلد باسم روبرت زيمرمان لعائلة يهودية في مينيسوتا. وفي عام 2016 مُنح جائزة نوبل للآداب عن الشعر الذي أدخله إلى الأغنية الأمريكية."]},
-w:"خمسة من هؤلاء فرّوا من اضطهاد النازيين أو الفاشيين أو نجوا منه مختبئين: فيتربي وفرومان وبيرو وباير وتشين. أما ما كان يمكن أن يقدمه الذين قُتلوا فلن يعرفه أحد.",
+w:"خمسة من هؤلاء فرّوا من اضطهاد النازيين أو الفاشيين أو نجوا منه مختبئين: فيتربي وفرومان وبيرو وباير وتشين.",
+e:"كيف كان العالم سيبدو لو عاش فيه ستة ملايين يهودي آخرون، مع أبنائهم وأحفادهم؟ ربما كانت فيه أدوية أكثر وأغانٍ أكثر. ومن المؤكد أنه كان سيكون فيه المزيد من الخياطين والمعلمات والأجداد. كان كل واحد منهم عالمًا كاملًا. (المشناه، سنهدرين 4:5)",
 n:"\"يهودي\" هنا تعني من وُلد لعائلة يهودية. كان بعضهم متدينًا وبعضهم لا. ويظهر أينشتاين وسالك وشاغال وكافكا وغيرشوين في قسم «شخصيات». هذه مختارات وليست ترتيبًا، ويستطيع كل شعب أن يكتب قائمته."},
 es:{nav:"Innovación y arte",h:"Del teléfono en tu bolsillo a la música en tus oídos",p:"Veinticinco cosas que judíos ayudaron a dar al mundo, cada una con su fuente. Nadie trabajó aquí solo: todo invento se apoya en el trabajo de otros, de todos los pueblos y credos. La lista muestra lo que las personas pueden dar cuando se les abren las puertas.",r:"Fuente",g:{t:"El teléfono y el ordenador",d:"La vida diaria",m:"Medicina",a:"Arte y cómic",s:"Música"},i:{
 eisler:["El circuito impreso","Paul Eisler","La placa fina que sostiene y conecta los chips de un teléfono. En Viena, por ser judío, Eisler no conseguía trabajo de ingeniero. Se fue a Londres y allí desarrolló la idea."],
@@ -119,7 +122,8 @@ goodman:["Jazz en el Carnegie Hall","Benny Goodman","El jazz lo crearon los afro
 berlin:["White Christmas","Irving Berlin","Una de las canciones navideñas más queridas la escribió un inmigrante judío del Imperio ruso. Bing Crosby la cantó por primera vez en la radio el día de Navidad de 1941."],
 bernstein:["West Side Story","Leonard Bernstein y Stephen Sondheim","Romeo y Julieta se mudan a las calles de Nueva York: dos bandas, un amor y una llamada a la tolerancia. Bernstein escribió la música y Sondheim, las letras."],
 dylan:["Un cantautor gana el Nobel de Literatura","Bob Dylan","Nació como Robert Zimmerman en una familia judía de Minnesota. En 2016 recibió el Premio Nobel de Literatura por la poesía que llevó a la canción estadounidense."]},
-w:"Cinco de estas personas huyeron de la persecución nazi o fascista, o sobrevivieron a ella escondidas: Viterbi, Frohman, Bíró, Baer y Chain. Lo que habrían podido dar los asesinados, nadie puede saberlo.",
+w:"Cinco de estas personas huyeron de la persecución nazi o fascista, o sobrevivieron a ella escondidas: Viterbi, Frohman, Bíró, Baer y Chain.",
+e:"¿Cómo sería el mundo con seis millones de judíos más, y con sus hijos y sus nietos? Quizá habría más medicinas y más canciones. Y sin duda habría más sastres, maestras y abuelos. Cada uno de ellos era un mundo entero. (Mishná, Sanedrín 4:5)",
 n:"«Judío» significa aquí nacido en una familia judía. Algunos eran religiosos y otros no. Einstein, Salk, Chagall, Kafka y Gershwin aparecen en Personas. Es una selección, no una clasificación, y cada pueblo podría escribir su propia lista."},
 zh:{nav:"创新与艺术",h:"从口袋里的手机到耳边的音乐",p:"这里列出犹太人参与带给世界的二十五件事，每一件都附有来源。没有人是独自完成的：每项发明都建立在各民族、各信仰的人的工作之上。这份名单说明，当大门打开时，人能够贡献什么。",r:"来源",g:{t:"手机与电脑",d:"日常生活",m:"医学",a:"艺术与漫画",s:"音乐"},i:{
 eisler:["印刷电路板","保罗·艾斯勒","就是手机里固定并连接芯片的那块薄板。在维也纳，艾斯勒因为是犹太人而找不到工程师的工作。他去了伦敦，在那里发展出这个想法。"],
@@ -147,7 +151,8 @@ goodman:["爵士乐走进卡内基音乐厅","本尼·古德曼","爵士乐是�
 berlin:["《白色圣诞节》","欧文·柏林","最受喜爱的圣诞歌曲之一，出自一位来自俄罗斯帝国的犹太移民之手。1941年圣诞节，平·克劳斯贝在广播中首次演唱了它。"],
 bernstein:["《西区故事》","伦纳德·伯恩斯坦与斯蒂芬·桑德海姆","罗密欧与朱丽叶来到纽约街头：两个帮派，一段爱情，一声对宽容的呼唤。伯恩斯坦作曲，桑德海姆作词。"],
 dylan:["词曲作者获得诺贝尔文学奖","鲍勃·迪伦","原名罗伯特·齐默尔曼，出生在明尼苏达州的一个犹太家庭。2016年，他因为给美国歌曲带来诗意而获得诺贝尔文学奖。"]},
-w:"这里有五个人逃离了纳粹或法西斯的迫害，或在躲藏中幸存下来：维特比、弗罗曼、比罗、贝尔和钱恩。那些被杀害的人本可以贡献什么，没有人能够知道。",
+w:"这里有五个人逃离了纳粹或法西斯的迫害，或在躲藏中幸存下来：维特比、弗罗曼、比罗、贝尔和钱恩。",
+e:"如果世上还有那六百万犹太人，还有他们的儿女和孙辈，世界会是什么样子？也许会有更多的药物，更多的歌曲。而一定会有更多的裁缝、女教师和祖父。他们每一个人，都是一个完整的世界。（《密释纳·公会篇》4:5）",
 n:"这里的“犹太人”指出生在犹太家庭的人，其中有些人信教，有些人不信。爱因斯坦、索尔克、夏加尔、卡夫卡和格什温见“人物”一章。这是选录，不是排名，每个民族都能写出自己的名单。"},
 fr:{nav:"Innovation et arts",h:"Du téléphone dans la poche à la musique dans les oreilles",p:"Vingt-cinq choses que des Juifs ont aidé à donner au monde, chacune avec sa source. Personne ici n’a travaillé seul : toute invention repose sur le travail d’autres personnes, de tous les peuples et de toutes les croyances. La liste montre ce que des gens peuvent donner quand les portes s’ouvrent.",r:"Source",g:{t:"Le téléphone et l’ordinateur",d:"La vie quotidienne",m:"La médecine",a:"L’art et la bande dessinée",s:"La musique"},i:{
 eisler:["Le circuit imprimé","Paul Eisler","La fine plaque qui porte et relie les puces d’un téléphone. À Vienne, parce qu’il était juif, Eisler ne trouvait pas de poste d’ingénieur. Il partit pour Londres et y développa son idée."],
@@ -175,7 +180,8 @@ goodman:["Le jazz au Carnegie Hall","Benny Goodman","Le jazz a été créé par 
 berlin:["White Christmas","Irving Berlin","L’une des chansons de Noël les plus aimées fut écrite par un immigré juif de l’Empire russe. Bing Crosby la chanta pour la première fois à la radio le jour de Noël 1941."],
 bernstein:["West Side Story","Leonard Bernstein et Stephen Sondheim","Roméo et Juliette s’installent dans les rues de New York : deux bandes, un amour et un appel à la tolérance. Bernstein écrivit la musique, Sondheim les paroles."],
 dylan:["Un auteur de chansons reçoit le Nobel de littérature","Bob Dylan","Né Robert Zimmerman dans une famille juive du Minnesota. En 2016, il reçut le prix Nobel de littérature pour la poésie qu’il a apportée à la chanson américaine."]},
-w:"Cinq de ces personnes ont fui les persécutions nazies ou fascistes, ou y ont survécu cachées : Viterbi, Frohman, Bíró, Baer et Chain. Ce que les assassinés auraient pu donner, nul ne peut le savoir.",
+w:"Cinq de ces personnes ont fui les persécutions nazies ou fascistes, ou y ont survécu cachées : Viterbi, Frohman, Bíró, Baer et Chain.",
+e:"À quoi ressemblerait le monde avec six millions de Juifs de plus, et avec leurs enfants et leurs petits-enfants ? Il y aurait peut-être plus de médicaments et plus de chansons. Il y aurait sûrement plus de tailleurs, d’institutrices et de grands-pères. Chacun d’eux était un monde entier. (Michna, Sanhédrin 4:5)",
 n:"« Juif » signifie ici né dans une famille juive. Certains étaient religieux, d’autres non. Einstein, Salk, Chagall, Kafka et Gershwin figurent dans la partie Personnes. C’est un choix, pas un classement, et chaque peuple pourrait écrire sa propre liste."},
 pt:{nav:"Inovação e arte",h:"Do celular no bolso à música nos ouvidos",p:"Vinte e cinco coisas que judeus ajudaram a dar ao mundo, cada uma com sua fonte. Ninguém aqui trabalhou sozinho: toda invenção se apoia no trabalho de outros, de todos os povos e crenças. A lista mostra o que as pessoas podem dar quando as portas se abrem para elas.",r:"Fonte",g:{t:"O celular e o computador",d:"O dia a dia",m:"Medicina",a:"Arte e quadrinhos",s:"Música"},i:{
 eisler:["A placa de circuito impresso","Paul Eisler","É a placa fina que sustenta e conecta os chips de um celular. Em Viena, por ser judeu, Eisler não conseguia emprego como engenheiro. Mudou-se para Londres e lá desenvolveu a ideia."],
@@ -203,7 +209,8 @@ goodman:["Jazz no Carnegie Hall","Benny Goodman","O jazz foi criado pelos negros
 berlin:["White Christmas","Irving Berlin","Uma das canções de Natal mais queridas foi escrita por um imigrante judeu do Império Russo. Bing Crosby a cantou pela primeira vez no rádio, no dia de Natal de 1941."],
 bernstein:["West Side Story","Leonard Bernstein e Stephen Sondheim","Romeu e Julieta vão para as ruas de Nova York: duas gangues, um amor e um apelo à tolerância. Bernstein compôs a música e Sondheim escreveu as letras."],
 dylan:["Um compositor ganha o Nobel de Literatura","Bob Dylan","Nasceu Robert Zimmerman, em uma família judia de Minnesota. Em 2016, recebeu o Prêmio Nobel de Literatura pela poesia que levou à canção americana."]},
-w:"Cinco destas pessoas fugiram da perseguição nazista ou fascista, ou sobreviveram a ela escondidas: Viterbi, Frohman, Bíró, Baer e Chain. O que os assassinados poderiam ter dado, ninguém pode saber.",
+w:"Cinco destas pessoas fugiram da perseguição nazista ou fascista, ou sobreviveram a ela escondidas: Viterbi, Frohman, Bíró, Baer e Chain.",
+e:"Como seria o mundo com mais seis milhões de judeus, e com seus filhos e netos? Talvez houvesse mais remédios e mais canções. E com certeza haveria mais alfaiates, professoras e avôs. Cada um deles era um mundo inteiro. (Mishná, Sanhedrin 4:5)",
 n:"\"Judeu\" aqui significa nascido em uma família judia. Alguns eram religiosos e outros não. Einstein, Salk, Chagall, Kafka e Gershwin aparecem em Pessoas. Esta é uma seleção, não um ranking, e cada povo poderia escrever a sua própria lista."},
 it:{nav:"Innovazione e arte",h:"Dal telefono in tasca alla musica nelle orecchie",p:"Venticinque cose che degli ebrei hanno contribuito a dare al mondo, ognuna con la sua fonte. Nessuno qui ha lavorato da solo: ogni invenzione poggia sul lavoro di altri, di ogni popolo e fede. L’elenco mostra che cosa le persone possono dare quando le porte si aprono.",r:"Fonte",g:{t:"Il telefono e il computer",d:"La vita di ogni giorno",m:"Medicina",a:"Arte e fumetti",s:"Musica"},i:{
 eisler:["Il circuito stampato","Paul Eisler","È la piastra sottile che regge e collega i chip di un telefono. A Vienna, perché ebreo, Eisler non trovava lavoro come ingegnere. Si trasferì a Londra e lì sviluppò l’idea."],
@@ -231,7 +238,8 @@ goodman:["Il jazz alla Carnegie Hall","Benny Goodman","Il jazz è stato creato d
 berlin:["White Christmas","Irving Berlin","Una delle canzoni di Natale più amate fu scritta da un immigrato ebreo dell’Impero russo. Bing Crosby la cantò per la prima volta alla radio il giorno di Natale del 1941."],
 bernstein:["West Side Story","Leonard Bernstein e Stephen Sondheim","Romeo e Giulietta si trasferiscono nelle strade di New York: due bande, un amore e un appello alla tolleranza. Bernstein scrisse la musica, Sondheim i testi."],
 dylan:["Un cantautore vince il Nobel per la letteratura","Bob Dylan","Nacque Robert Zimmerman in una famiglia ebraica del Minnesota. Nel 2016 ricevette il premio Nobel per la letteratura per la poesia che ha portato nella canzone americana."]},
-w:"Cinque di queste persone fuggirono dalle persecuzioni naziste o fasciste, o vi sopravvissero nascoste: Viterbi, Frohman, Bíró, Baer e Chain. Che cosa avrebbero potuto dare gli assassinati, nessuno può saperlo.",
+w:"Cinque di queste persone fuggirono dalle persecuzioni naziste o fasciste, o vi sopravvissero nascoste: Viterbi, Frohman, Bíró, Baer e Chain.",
+e:"Come sarebbe il mondo con sei milioni di ebrei in più, e con i loro figli e nipoti? Forse ci sarebbero più medicine e più canzoni. Di certo ci sarebbero più sarti, più maestre e più nonni. Ognuno di loro era un mondo intero. (Mishnà, Sanhedrin 4:5)",
 n:"«Ebreo» qui significa nato in una famiglia ebraica. Alcuni erano religiosi, altri no. Einstein, Salk, Chagall, Kafka e Gershwin sono nella sezione Persone. È una scelta, non una classifica, e ogni popolo potrebbe scrivere il proprio elenco."},
 el:{nav:"Καινοτομία και τέχνη",h:"Από το τηλέφωνο στην τσέπη ως τη μουσική στα αυτιά",p:"Είκοσι πέντε πράγματα που Εβραίοι βοήθησαν να δοθούν στον κόσμο, το καθένα με την πηγή του. Κανείς εδώ δεν δούλεψε μόνος: κάθε εφεύρεση στηρίζεται στη δουλειά άλλων, από κάθε λαό και πίστη. Ο κατάλογος δείχνει τι μπορούν να δώσουν οι άνθρωποι όταν τους ανοίγουν οι πόρτες.",r:"Πηγή",g:{t:"Το τηλέφωνο και ο υπολογιστής",d:"Καθημερινή ζωή",m:"Ιατρική",a:"Τέχνη και κόμικς",s:"Μουσική"},i:{
 eisler:["Το τυπωμένο κύκλωμα","Πάουλ Άισλερ","Είναι η λεπτή πλακέτα που κρατά και συνδέει τα τσιπ ενός τηλεφώνου. Στη Βιέννη, επειδή ήταν Εβραίος, ο Άισλερ δεν έβρισκε δουλειά ως μηχανικός. Πήγε στο Λονδίνο και εκεί ανέπτυξε την ιδέα."],
@@ -259,7 +267,8 @@ goodman:["Η τζαζ στο Κάρνεγκι Χολ","Μπένι Γκούντμ
 berlin:["White Christmas","Ίρβινγκ Μπερλίν","Ένα από τα πιο αγαπημένα χριστουγεννιάτικα τραγούδια το έγραψε ένας Εβραίος μετανάστης από τη Ρωσική Αυτοκρατορία. Ο Μπινγκ Κρόσμπι το τραγούδησε πρώτη φορά στο ραδιόφωνο ανήμερα τα Χριστούγεννα του 1941."],
 bernstein:["West Side Story","Λέοναρντ Μπερνστάιν και Στίβεν Σόντχαϊμ","Ο Ρωμαίος και η Ιουλιέτα μεταφέρονται στους δρόμους της Νέας Υόρκης: δύο συμμορίες, ένας έρωτας και μια έκκληση για ανοχή. Ο Μπερνστάιν έγραψε τη μουσική και ο Σόντχαϊμ τους στίχους."],
 dylan:["Ένας τραγουδοποιός παίρνει το Νόμπελ Λογοτεχνίας","Μπομπ Ντίλαν","Γεννήθηκε ως Ρόμπερτ Ζίμερμαν σε εβραϊκή οικογένεια στη Μινεσότα. Το 2016 τιμήθηκε με το Νόμπελ Λογοτεχνίας για την ποίηση που έφερε στο αμερικανικό τραγούδι."]},
-w:"Πέντε από αυτούς ξέφυγαν από τους διωγμούς των ναζί ή των φασιστών, ή επέζησαν κρυμμένοι: ο Βιτέρμπι, ο Φρόμαν, ο Μπίρο, ο Μπάερ και ο Τσέιν. Τι θα μπορούσαν να είχαν δώσει όσοι δολοφονήθηκαν, κανείς δεν μπορεί να ξέρει.",
+w:"Πέντε από αυτούς ξέφυγαν από τους διωγμούς των ναζί ή των φασιστών, ή επέζησαν κρυμμένοι: ο Βιτέρμπι, ο Φρόμαν, ο Μπίρο, ο Μπάερ και ο Τσέιν.",
+e:"Πώς θα ήταν ο κόσμος με έξι εκατομμύρια Εβραίους ακόμη, και με τα παιδιά και τα εγγόνια τους; Ίσως να υπήρχαν περισσότερα φάρμακα και περισσότερα τραγούδια. Σίγουρα θα υπήρχαν περισσότεροι ράφτες, δασκάλες και παππούδες. Ο καθένας τους ήταν ένας ολόκληρος κόσμος. (Μισνά, Σανχεντρίν 4:5)",
 n:"«Εβραίος» εδώ σημαίνει γεννημένος σε εβραϊκή οικογένεια. Κάποιοι ήταν θρησκευόμενοι και κάποιοι όχι. Ο Αϊνστάιν, ο Σολκ, ο Σαγκάλ, ο Κάφκα και ο Γκέρσουιν βρίσκονται στην ενότητα με τα πρόσωπα. Είναι μια επιλογή, όχι κατάταξη, και κάθε λαός θα μπορούσε να γράψει τον δικό του κατάλογο."},
 ja:{nav:"革新と芸術",h:"ポケットの電話から、耳に届く音楽まで",p:"ユダヤ人が世界に届けるのに一役買った25のものを、それぞれ出典つきで紹介します。ここにいる誰も、一人で成し遂げたわけではありません。どの発明も、あらゆる民族と信仰の人々の仕事の上に成り立っています。このリストが示すのは、扉が開かれたとき、人が何を差し出せるかということです。",r:"出典",g:{t:"電話とコンピューター",d:"日々の暮らし",m:"医学",a:"美術とコミック",s:"音楽"},i:{
 eisler:["プリント基板","パウル・アイスラー","電話の中でチップを支え、つないでいる薄い板です。ウィーンでは、ユダヤ人であるために技術者の職に就けませんでした。アイスラーはロンドンに移り、そこでこの着想を形にしました。"],
@@ -287,7 +296,8 @@ goodman:["カーネギー・ホールのジャズ","ベニー・グッドマン"
 berlin:["ホワイト・クリスマス","アービング・バーリン","もっとも愛されているクリスマスソングの一つは、ロシア帝国から来たユダヤ人移民が書きました。1941年のクリスマスの日、ビング・クロスビーがラジオで初めて歌いました。"],
 bernstein:["ウエスト・サイド・ストーリー","レナード・バーンスタインとスティーブン・ソンドハイム","ロミオとジュリエットの舞台を、ニューヨークの街に移した作品です。二つのギャング、一つの恋、そして寛容への訴え。作曲はバーンスタイン、作詞はソンドハイムです。"],
 dylan:["ノーベル文学賞を受けたシンガーソングライター","ボブ・ディラン","本名はロバート・ジマーマン。ミネソタ州のユダヤ人の家庭に生まれました。2016年、アメリカの歌にもたらした詩によって、ノーベル文学賞を受けました。"]},
-w:"このうち5人、ビタビ、フローマン、ビーロー、ベア、チェーンは、ナチスやファシストの迫害を逃れたか、隠れて生き延びました。殺された人々が何を差し出せたのか、それは誰にもわかりません。",
+w:"このうち5人、ビタビ、フローマン、ビーロー、ベア、チェーンは、ナチスやファシストの迫害を逃れたか、隠れて生き延びました。",
+e:"あと600万人のユダヤ人と、その子や孫たちが生きていたら、世界はどんな姿だったでしょうか。薬や歌が、もっとあったかもしれません。仕立屋や教師や祖父たちは、間違いなくもっといたはずです。その一人ひとりが、一つの完全な世界でした。（ミシュナ、サンヘドリン 4:5）",
 n:"ここでいう「ユダヤ人」は、ユダヤ人の家庭に生まれた人を指します。信仰のあつい人も、そうでない人もいました。アインシュタイン、ソーク、シャガール、カフカ、ガーシュウィンは「人物」の章に登場します。これは一部を選んだもので、順位ではありません。どの民族も、自分たちのリストを書けるはずです。"},
 ko:{nav:"혁신과 예술",h:"주머니 속 전화기에서 귓가의 음악까지",p:"유대인이 세상에 전하는 데 힘을 보탠 스물다섯 가지를 출처와 함께 소개합니다. 여기 있는 누구도 혼자 해내지 않았습니다. 모든 발명은 온갖 민족과 신앙을 가진 사람들의 노력 위에 서 있습니다. 이 목록은 문이 열렸을 때 사람이 무엇을 내놓을 수 있는지를 보여 줍니다.",r:"출처",g:{t:"전화기와 컴퓨터",d:"일상생활",m:"의학",a:"미술과 만화",s:"음악"},i:{
 eisler:["인쇄 회로 기판","파울 아이슬러","전화기 안에서 칩을 붙들고 이어 주는 얇은 판입니다. 빈에서 아이슬러는 유대인이라는 이유로 기술자 일자리를 얻지 못했습니다. 그는 런던으로 옮겨 가 그곳에서 이 아이디어를 발전시켰습니다."],
@@ -315,6 +325,7 @@ goodman:["카네기 홀의 재즈","베니 굿먼","재즈는 미국 흑인들�
 berlin:["화이트 크리스마스","어빙 벌린","가장 사랑받는 크리스마스 노래 가운데 하나는 러시아 제국에서 온 유대인 이민자가 썼습니다. 1941년 크리스마스 날 빙 크로스비가 라디오에서 처음 불렀습니다."],
 bernstein:["웨스트 사이드 스토리","레너드 번스타인과 스티븐 손드하임","로미오와 줄리엣이 뉴욕의 거리로 옮겨 갑니다. 두 패거리와 하나의 사랑, 그리고 관용을 향한 호소입니다. 번스타인이 곡을, 손드하임이 가사를 썼습니다."],
 dylan:["노벨 문학상을 받은 싱어송라이터","밥 딜런","본명은 로버트 지머먼으로, 미네소타주의 유대인 가정에서 태어났습니다. 2016년 미국 노래에 불어넣은 시로 노벨 문학상을 받았습니다."]},
-w:"이 가운데 비터비, 프로만, 비로, 베어, 체인 다섯 사람은 나치나 파시스트의 박해를 피해 달아났거나 숨어서 살아남았습니다. 살해된 사람들이 무엇을 내놓을 수 있었을지는 아무도 알 수 없습니다.",
+w:"이 가운데 비터비, 프로만, 비로, 베어, 체인 다섯 사람은 나치나 파시스트의 박해를 피해 달아났거나 숨어서 살아남았습니다.",
+e:"유대인 600만 명이 더 살아 있고 그 자녀와 손주들까지 있다면 세상은 어떤 모습일까요? 약과 노래가 더 많았을지도 모릅니다. 재단사와 교사와 할아버지는 틀림없이 더 많았을 것입니다. 그 한 사람 한 사람이 하나의 온전한 세계였습니다. (미슈나, 산헤드린 4:5)",
 n:"여기서 ‘유대인’은 유대인 가정에서 태어난 사람을 뜻합니다. 신앙이 깊은 사람도 있었고 그렇지 않은 사람도 있었습니다. 아인슈타인, 소크, 샤갈, 카프카, 거슈윈은 ‘인물’ 장에 나옵니다. 이것은 고른 목록일 뿐 순위가 아니며, 어느 민족이든 자기만의 목록을 쓸 수 있습니다."}
 }};
