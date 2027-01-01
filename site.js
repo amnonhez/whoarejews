@@ -88,4 +88,15 @@ au.forEach(v=>{v.removeAttribute("muted");["play","pause","volumechange"].forEac
 const wake=e=>{if(e.target.closest&&e.target.closest(".fb"))return off();if(!hush&&last&&!last.paused&&last.muted)last.muted=false;off()},off=()=>["click","touchend","keydown"].forEach(k=>removeEventListener(k,wake,true));["click","touchend","keydown"].forEach(k=>addEventListener(k,wake,true));
 document.addEventListener("click",e=>{if(e.target.closest("[data-film]")&&last){last.pause();last=null;vis.clear()}})}
 const stop=()=>{if(calm())qa("video").forEach(v=>v.pause())};addEventListener("acc",stop);
+
+/* visit counter: totals only, no identifiers. Does not run on test copies, for robots, or when the browser asks not to be counted */
+if(location.hostname==="whoarejews.com"&&!navigator.webdriver&&!navigator.globalPrivacyControl&&navigator.doNotTrack!=="1"&&!/bot|crawl|spider|slurp|preview|headless|lighthouse/i.test(navigator.userAgent)&&q("main")&&q("#langs")){
+const go=()=>{const NS="t2k-9m4xq7",hit=k=>{const i=new Image;i.referrerPolicy="no-referrer";i.src=`https://abacus.jasoncameron.dev/hit/${NS}/${k.replace(/[^\w.-]/g,".").slice(0,64)}/shield`};
+const d=new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Jerusalem"});let first=true;try{first=localStorage.getItem("day")!==d;localStorage.setItem("day",d)}catch(e){}
+const p=location.pathname.split("/").filter(x=>x&&x!==L).join(".")||"home";hit("v-"+d);hit("p-"+p);
+if(first){const r=document.referrer,u=navigator.userAgent;let h="";try{h=r?new URL(r).hostname:""}catch(e){}
+const s=/Instagram/.test(u)||/instagram/.test(h)?"instagram":/FBAN|FBAV/.test(u)||/facebook/.test(h)?"facebook":/whatsapp/.test(h)?"whatsapp":/threads/.test(h)?"threads":/google/.test(h)?"google":/bing|duckduckgo|yahoo|yandex/.test(h)?"search":/^t\.co$|twitter|(^|\.)x\.com/.test(h)?"x":/linkedin/.test(h)?"linkedin":/youtu/.test(h)?"youtube":/tiktok/.test(h)?"tiktok":h&&h!==location.hostname?"other":"direct";
+let z="";try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(e){}
+hit("u-"+d);hit("s-"+s);hit("sd-"+s+"-"+d);hit("l-"+L);if(z)hit("z-"+z)}};
+document.prerendering?document.addEventListener("prerenderingchange",go,{once:true}):go()}
 }
