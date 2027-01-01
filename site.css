@@ -223,3 +223,5 @@ html.acc a{text-decoration:underline}html.acc .ph:hover img,html.acc .lie:hover{
 .wf{display:grid;gap:36px;grid-template-columns:minmax(0,330px) minmax(0,1fr);align-items:start;margin-top:32px}.wf>.fk{position:sticky;top:20px}.wf .art .band:first-child{padding-top:0!important}
 .vf{display:grid;gap:14px;grid-template-columns:repeat(3,minmax(0,1fr))}.vf .ph{aspect-ratio:4/5}.vf h2{font-size:24px;line-height:1.16}
 @media(max-width:900px){.wf{grid-template-columns:minmax(0,1fr)}.wf>.fk{position:relative;top:0;max-width:420px;justify-self:center}.vf{grid-template-columns:repeat(2,minmax(0,1fr))}.vf h2{font-size:18px}.lw .lie.im{padding-top:130px}}
+.xtra .xp{max-width:72ch;margin:0 0 18px}.xtra .grid+.sub,.xt+.sub{margin-top:44px}.xt{overflow-x:auto;margin:0 0 18px;border-radius:12px}.xt:focus-visible{outline:3px solid var(--navy);outline-offset:2px}.xt table{min-width:min(100%,520px)}.art .band.xtra:first-child{margin-bottom:30px}
+:lang(ja) .xtra :is(h2,h3){word-break:auto-phrase}:lang(ko) .xtra :is(h2,h3,p,td){word-break:keep-all}
